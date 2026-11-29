@@ -1,8 +1,8 @@
 ---
-title: "AFM for Non-Resident Property Buyers in Greece (UK & US Guide, 2026)"
+title: "Greek AFM for Non-Resident Property Buyers (2026)"
 description: "How UK and US buyers get a Greek AFM remotely, what to file after buying (E9, ENFIA, rent), and the 15% transfer tax for non-EU tax residents from July 2027."
 pubDate: 2026-10-13
-updatedDate: 2026-11-16
+updatedDate: 2026-11-29
 category: "afm"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -44,7 +44,7 @@ Holding an AFM does not make you a Greek tax resident. That depends on where you
 
 Since late 2023 (decision A.1185/2023), the AFM and your TAXISnet credentials (the "Authentication Key") are issued together, exclusively online, through the ["TIN & Authentication Key" application in myAADE](https://aade.gr/en/greeks-abroad-non-residents/registration-tax-register/issuance-tax-identification-number-and-authentication-key-and-appointment). Since 18 April 2024 the application has an English version. There is no fee.
 
-You enter your details, confirm your email with a one-time code, and choose how to be identified: by **video call** through myAADElive, showing your original documents on camera, or **in person** at a Greek tax office. A foreign national needs a valid passport (EU citizens can use a national ID card); any other foreign public document, such as a marriage certificate, must be apostilled and officially translated into Greek. The form takes minutes; the identification slot is the slow step.
+You enter your details, confirm your email with a one-time code, and choose how to be identified: by **video call** through myAADElive, showing your original documents on camera, or **in person** at a Greek tax office, booked through AADE's My Appointments application (Τα Ραντεβού μου). A foreign national needs a valid passport (EU citizens can use a national ID card); any other foreign public document, such as a marriage certificate, must be apostilled and officially translated into Greek. The form takes minutes; the identification slot is the slow step.
 
 ### The power-of-attorney route
 
@@ -54,7 +54,7 @@ The application can also be filed by an authorised third party with their own AF
 
 Until 2024, non-residents had to appoint a tax representative in Greece. [Decision A.1069/2024](https://www.aade.gr/sites/default/files/2024-05/a1069_2024.pdf), in force since 9 September 2024, made this optional for individuals. If you decline, you declare your foreign address, foreign tax identification number and an email address, and accept in writing that the tax office serves notices there.
 
-Our advice is still to appoint one. ENFIA assessments, E9 corrections and queries from the tax office arrive in Greek, on short deadlines, and penalties are applied automatically. The appointment is a sworn statement via gov.gr or a citizens' service centre (KEP), plus the representative's acceptance; the full procedure is in our guide to [fiscal representation in Greece](/guides/fiscal-representation-greece/).
+Our advice is still to appoint one. ENFIA assessments, E9 corrections and queries from the tax office arrive in Greek, on short deadlines, and penalties are applied automatically. The appointment is a sworn statement via gov.gr or a citizens' service centre (KEP), plus the representative's acceptance; the full procedure is in our guide to the [fiscal representative in Greece](/guides/fiscal-representation-greece/).
 
 ## What you must file after the purchase
 
@@ -134,6 +134,6 @@ Yes, it is now law. Under article 16 of Law 5355/2026, individuals who are tax r
 
 ## What we charge
 
-taxomade prepares and files the annual obligations for non-resident owners: the E9 declaration, the ENFIA review, the income tax return where there is rental income, and, under a power of attorney, the AFM application and tax representative appointment. The service is quoted individually, based on the number of properties and whether they are let. Message us on WhatsApp with the property details for a quote, or use the contact form. If you also work from Greece, see [our monthly bookkeeping](/greece/ongoing-bookkeeping/).
+At taxomade we prepare and file the annual obligations for non-resident owners: the E9 declaration, the ENFIA review, the income tax return where there is rental income, and, under a power of attorney, the AFM application and tax representative appointment. The service is quoted individually, based on the number of properties and whether they are let. Message us on WhatsApp with the property details for a quote, or use the contact form. If you also work from Greece, see [our monthly bookkeeping](/greece/ongoing-bookkeeping/).
 
 *Rules as of November 2026 (sources: AADE decisions A.1185/2023 and A.1069/2024, Law 5246/2025, Law 5100/2024, Income Tax Code art. 33; Law 4446/2016, art. 111, as amended by Law 5313/2026 (ΦΕΚ Α' 102/25.6.2026), art. 5; joint ministerial decision 225563 ΕΞ 2025; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 16 and 17).*

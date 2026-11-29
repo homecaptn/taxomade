@@ -1,8 +1,8 @@
 ---
-title: "Greek Social Security (EFKA) for Freelancers in 2026: From About €160/Month"
+title: "Greek Social Security (EFKA) for Freelancers in 2026"
 description: "EFKA for freelancers in Greece in 2026: €250.77/month regular class, the €150.46 reduced class for new freelancers, what it covers, remote employees."
 pubDate: 2026-07-14
-updatedDate: 2026-11-11
+updatedDate: 2026-11-29
 category: "bookkeeping"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
@@ -38,7 +38,7 @@ Unlike in many other European countries, your EFKA contributions in Greece **are
 
 ### The regular classes
 
-There are six regular classes. In 2026 they range from **€250.77 per month** (class 1) to **€675.87** (class 6); higher classes build a higher state pension. Whether you earn €20,000 or €200,000 a year, your contribution is set by your class, not your income. If you don't choose a class when you register, EFKA normally places you in class 1. Changing class is optional: you apply on e-EFKA by 31 January, and the new class applies for that whole year. If you do nothing, you stay in last year's class.
+There are six regular classes. In 2026 they range from **€250.77 per month** (class 1) through €300.93, €360.63, €433.47 and €519.45 to **€675.87** (class 6); higher classes build a higher state pension. Whether you earn €20,000 or €200,000 a year, your contribution is set by your class, not your income. If you don't choose a class when you register, EFKA normally places you in class 1. Changing class is optional: you apply on e-EFKA by 31 January, and the new class applies for that whole year. If you do nothing, you stay in last year's class.
 
 The amounts are adjusted every year in line with consumer price inflation. For 2026 they rose by 2.5% ([e-EFKA circular 6/2026](https://www.taxheaven.gr/circulars/52023/egkyklios-e-efka-6-2026)).
 
@@ -92,6 +92,6 @@ Usually yes, if they physically work in Greece full-time: the EU rule is that yo
 
 ## How we can help
 
-EFKA registration, the application for the reduced class and keeping track of the monthly payment notices are part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 per month, with myDATA, VAT returns and the annual tax return included: we prepare and file, in English, German or Greek. Late EFKA payments carry surcharges, so it's worth having someone watch the dates. Send us a message via WhatsApp or our contact form for a free compliance check.
+EFKA registration, the application for the reduced class and keeping track of the monthly payment notices are part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included: we prepare and file, in English, German or Greek. Late EFKA payments carry surcharges, so it's worth having someone watch the dates. Send us a message via WhatsApp or our contact form for a free compliance check.
 
-*Rules as of November 2026 (sources: Law 4387/2016 art. 39, e-EFKA circulars 6/2026 and 14/2022, Regulations 883/2004 and 987/2009).*
+*Rules as of November 2026 (sources: Law 4387/2016 art. 39, ministerial decision Δ.15/Δ'/1865/23.01.2026, e-EFKA circulars 6/2026 and 14/2022, Regulations 883/2004 and 987/2009).*

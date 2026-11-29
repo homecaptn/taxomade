@@ -1,8 +1,8 @@
 ---
-title: "Selling Property in Greece as a Non-Resident: Taxes and Costs (2026)"
+title: "Selling Property in Greece as a Non-Resident: Taxes & Costs 2026"
 description: "Selling Greek property from abroad: the 15% capital gains tax suspended to end-2027, seller costs, certificates, getting paid and tax in your home country."
 pubDate: 2026-11-08
-updatedDate: 2026-11-16
+updatedDate: 2026-11-29
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -69,7 +69,7 @@ This takes most of the time. Start before you accept an offer.
 
 You already have an AFM from the purchase or inheritance ([what a Greek AFM is](/guides/what-is-greek-afm-number/)). What owners abroad often lack is working Taxisnet access.
 
-A tax representative is no longer required. Since 9 September 2024, non-residents can instead accept notices at their registered contact details ([decision A.1069/2024](https://aade.gr/sites/default/files/2024-05/A1069_2024_FEK.pdf)). Keep your email and address in myAADE current.
+A tax representative is no longer required. Since 9 September 2024, non-residents can instead accept notices at their registered contact details ([decision A.1069/2024](https://aade.gr/sites/default/files/2024-05/A1069_2024_FEK.pdf)). Keep your email and address in myAADE current. How to appoint or remove a representative is in our guide to the [fiscal representative in Greece](/guides/fiscal-representation-greece/).
 
 You do not have to travel: your lawyer can sign under a power of attorney made at a Greek consulate or before a local notary with an apostille.
 

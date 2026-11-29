@@ -2,7 +2,7 @@
 title: "Rental Income Tax in Greece for Foreign Property Owners (2026)"
 description: "How Greece taxes rent from long-term leases and Airbnb in 2026: the 15–45% scale, form E2, ENFIA, short-term rental rules and tax credit at home."
 pubDate: 2026-11-05
-updatedDate: 2026-11-23
+updatedDate: 2026-11-29
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -100,7 +100,7 @@ ENFIA, the annual property tax, is assessed on every property you own on 1 Janua
 
 ## Residents vs non-residents
 
-The rent is taxed the same way. **Non-residents** need an [AFM](/guides/what-is-greek-afm-number/) and file a Greek return only because of the rent; a tax representative is optional if your contact details in myAADE are up to date, but AADE's notices arrive in Greek and on short deadlines. **Greek tax residents** file one return for all their income, including foreign rent, with credit for foreign tax paid. Who counts as resident: [tax residency and the 183-day rule](/guides/tax-residency-greece-183-days/).
+The rent is taxed the same way. **Non-residents** need an [AFM](/guides/what-is-greek-afm-number/) and file a Greek return only because of the rent; a tax representative is optional if your contact details in myAADE are up to date, but AADE's notices arrive in Greek and on short deadlines. Who needs one and how to appoint one: [fiscal representative in Greece](/guides/fiscal-representation-greece/). **Greek tax residents** file one return for all their income, including foreign rent, with credit for foreign tax paid. Who counts as resident: [tax residency and the 183-day rule](/guides/tax-residency-greece-183-days/).
 
 ## Tax credit at home
 
