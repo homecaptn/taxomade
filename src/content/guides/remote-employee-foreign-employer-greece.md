@@ -1,7 +1,8 @@
 ---
-title: "Working in Greece for a Foreign Employer: Tax, Payroll and EFKA (2026)"
+title: "Working in Greece for a Foreign Employer: Tax & EFKA 2026"
 description: "Employed abroad, living in Greece: when you become tax resident, who withholds tax, EFKA for foreign employers, A1 certificates, PE risk and the E1."
 pubDate: 2026-11-16
+updatedDate: 2026-11-30
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -43,14 +44,14 @@ From then on, Greece taxes your worldwide income. Double tax treaties follow the
 
 Greek payroll withholding is an obligation of payers with a presence in Greece. Under [Article 61 of the Income Tax Code](https://www.taxheaven.gr/law/4172/2013/arthro/61), a foreign company is a withholding agent only through a Greek permanent establishment. Without an entity, branch or PE here, it withholds nothing. That leaves two set-ups:
 
-1. **No Greek withholding.** Your employer pays gross. You declare the salary in the [E1 tax return](/guides/greek-tax-return-e1-foreigners/) between 15 March and 15 July of the following year, as employment income from abroad, and Greece assesses the tax on the normal scale.
+1. **No Greek withholding.** Your employer pays gross. You declare the salary in the [E1 tax return](/guides/greek-tax-return-e1-foreigners/) by 15 July of the following year, as employment income from abroad, and Greece assesses the tax on the normal scale.
 2. **Greek payroll through a provider or Employer of Record.** The employer appoints a Greek payroll provider, or moves you onto a Greek Employer of Record, which runs a Greek payslip with monthly withholding. Cleaner, but it costs a monthly fee, and an EoR becomes your legal employer.
 
 ### What the first assessment looks like
 
 Greek advance tax (προκαταβολή φόρου) is calculated only on business income under [Article 69 of the Income Tax Code](https://www.taxheaven.gr/law/4172/2013/arthro/69). Salary is not. But without withholding, nothing has been paid during the year. On €60,000 of taxable salary (after employee EFKA; single, no children, over 30), the tax for one year is about €16,700 on the 2026 scale: the employee tax credit has fully phased out at that income. It is assessed in one go after you file. You can pay in eight monthly instalments from the end of July, or get the early-filing discount (4% if filed by 15 May, 3% by 15 June, 2% by 15 July) if you pay in full by the end of July.
 
-Freelance side income does carry advance tax: 55% of the tax on it (halved in the first year), 50% from the tax year 2027 return under Law 5355/2026 (art. 12).
+Only business income carries advance tax. If you also freelance on the side, it is 55% of the tax on that income (halved in the first year you earn business income), falling to 50% from tax year 2027 under Law 5355/2026 (art. 12). Rental income does not trigger it.
 
 The e-payment rule applies too: spend at least 30% of your income (capped at €20,000 of spending) by card or electronic payment, or the shortfall is taxed at 22%.
 
@@ -132,4 +133,4 @@ It can. Greece follows the OECD rules: a home office the employer effectively re
 
 Most problems here come from the first year: double withholding, an EFKA registration nobody filed, and an E1 that surprises you in July. We prepare and file the Greek returns and keep track of the deadlines as part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/); send us a WhatsApp message or use the form for a free compliance check.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 4, 6, 15, 16, 61, 67 and 69; Regulations 883/2004 and 987/2009; US–Greece social security agreement; Law 5246/2025; Law 5297/2026, art. 249; EU–UK TCA Protocol on Social Security Coordination; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 21; e-EFKA circular 4/2026).*
+*Rules as of November 2026 (sources: Income Tax Code arts. 4, 5C, 6, 15, 16, 61, 67 and 69; Regulations 883/2004 and 987/2009; US–Greece social security agreement; Law 5246/2025; Law 5297/2026, art. 249; EU–UK TCA Protocol on Social Security Coordination; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 21; e-EFKA circular 4/2026).*

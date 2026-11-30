@@ -1,8 +1,8 @@
 ---
-title: "Inheriting Property in Greece as a Foreigner: Tax, AFM and Deadlines (2026)"
+title: "Inheriting Property in Greece as a Foreigner (2026)"
 description: "Greek inheritance tax for foreign heirs in 2026: categories A, B and C, the 9-month and 1-year deadlines, AFM, acceptance, costs and renouncing."
 pubDate: 2026-11-07
-updatedDate: 2026-11-16
+updatedDate: 2026-11-30
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -26,7 +26,7 @@ Buying rather than inheriting? See [the AFM guide for property buyers](/guides/a
 
 ## The short answer
 
-- **Greek property is always taxed in Greece**, whatever your nationality or residence.
+- **Greek property is taxed in Greece**, whatever your nationality or residence.
 - **Close family pays little:** spouses, children, grandchildren and parents have €150,000 tax-free each, then 1% to 10%. A spouse or civil partner of at least five years and minor children get €400,000 tax-free.
 - **Siblings, nieces, nephews:** €30,000 tax-free, then 5% to 20%. **Everyone else:** €6,000, then 20% to 40%.
 - **Deadline:** nine months from the death, or one year if the deceased died abroad or you lived abroad.
@@ -55,7 +55,7 @@ A spouse or civil partner (at least five years) and minor children get **€400,
 
 **Example:** two adult children inherit a flat with an objective value of €360,000. Each takes €180,000: 1% on the €30,000 above the threshold, so **€300 each**. A friend inheriting the same flat alone would owe €108,900.
 
-Spouses and children who are Greek or EU/EEA citizens and own no suitable home may also claim a first-residence exemption of €200,000 (single) or €250,000 (married), plus extra per child, if the property is in a place of more than 3,000 inhabitants and they keep it for five years ([art. 76](https://www.taxheaven.gr/law/5219/2025/arthro/76)).
+Spouses and children who are Greek or EU/EEA citizens and own no suitable home may also claim a first-residence exemption of €200,000 (single) or €250,000 (married), plus €25,000 for each of the first two children and €30,000 from the third, if neither they, their spouse nor their minor children already have a home that covers the family's housing needs in a place of more than 3,000 inhabitants ([art. 76](https://www.taxheaven.gr/law/5219/2025/arthro/76)).
 
 ## Deadline and filing
 
@@ -85,7 +85,7 @@ Paying the tax does not make you the owner of record. You need:
 
 Typical documents: death certificate, certificate of next of kin or the published will, court certificates on wills and renunciations, and the inheritance tax certificate. Foreign documents need an apostille and a Greek translation.
 
-Who inherits what follows the Greek Civil Code, reformed by Law 5303/2026 for deaths from 16 September 2026: a spouse inheriting alongside one child now takes one third instead of one quarter (still one quarter alongside two or more children), and the forced share of children, parents and spouse is now a money claim against the heirs rather than a share of the property itself.
+Who inherits what follows the Greek Civil Code, reformed by Law 5303/2026 for deaths from 16 September 2026: a spouse inheriting alongside one child now takes one third instead of one quarter (still one quarter alongside two or more children), and the forced share of children, parents and spouse is now a money claim rather than a share of the property itself.
 
 **Costs:** the notary's fee is set by ministerial decision (a percentage of the value, under 1% and falling for larger estates) plus 24% VAT; add Cadastre fees, certificates and, usually, a lawyer. Ask the notary and lawyer for written quotes before you start.
 
