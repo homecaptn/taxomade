@@ -98,7 +98,7 @@ If you move from an EU/EEA country or a country with a tax cooperation agreement
 
 A common first-year problem: the Greek partner's accountant files the family return, but your freelance books and foreign income sit elsewhere. The joint return ends up late, or your side is filed on estimates. Decide early who keeps the books and who files. A local accountant typically charges **€30–60 a month**, with extras billed separately; full-service firms for internationals charge **€100–200**. Our [accountant cost guide](/guides/accountant-cost-greece/) breaks this down, and [switching accountants](/guides/switching-accountants-greece/) takes about a week.
 
-At taxomade we keep your books and prepare and file your VAT returns and annual return, joint or separate, in English, German or Greek, from €89/month with our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/). For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818).
+At taxomade we keep your books and prepare and file your VAT returns and annual return, joint or separate, in English, German, Spanish or Greek, from €89/month with our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/). For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818).
 
 ## Frequently asked questions
 

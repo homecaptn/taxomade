@@ -95,7 +95,7 @@ Tax residence can pay off through a special regime:
 
 All dates: [Greek tax deadlines calendar](/guides/greek-tax-deadlines-calendar-2026/).
 
-At taxomade we prepare and file your E9 updates, ENFIA checks and Greek tax returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German or Greek, from €89/month. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
+At taxomade we prepare and file your E9 updates, ENFIA checks and Greek tax returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German, Spanish or Greek, from €89/month. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
 
 ## Frequently asked questions
 

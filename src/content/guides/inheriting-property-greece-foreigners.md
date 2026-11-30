@@ -122,7 +122,7 @@ Greece has inheritance tax treaties with very few countries; AADE lists the **Un
 
 ## Getting help
 
-The deed is for a notary and often a lawyer. The tax side keeps going: myAADE notices in Greek, ENFIA, and a [tax return](/guides/greek-tax-return-e1-foreigners/) if you let the property. At taxomade we prepare and file the inheritance tax return, E9 corrections and your annual returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German or Greek, from €89/month. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
+The deed is for a notary and often a lawyer. The tax side keeps going: myAADE notices in Greek, ENFIA, and a [tax return](/guides/greek-tax-return-e1-foreigners/) if you let the property. At taxomade we prepare and file the inheritance tax return, E9 corrections and your annual returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German, Spanish or Greek, from €89/month. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
 
 ## Frequently asked questions
 

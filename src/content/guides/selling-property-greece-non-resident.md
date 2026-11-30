@@ -107,7 +107,7 @@ A related change for buyers: from 1 July 2027, Law 5355/2026 raises the transfer
 
 myPROPERTY updates your E9 from the deed; check it. ENFIA for the year of sale is still yours (it is assessed on 1 January). Rent up to the sale goes on your last Greek return ([rental income tax for foreign owners](/guides/rental-income-tax-greece-foreign-owners/)).
 
-At taxomade we prepare and file your E9 corrections, ENFIA matters and Greek tax returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German or Greek, from €89/month. For a free compliance check before you sell, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
+At taxomade we prepare and file your E9 corrections, ENFIA matters and Greek tax returns as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German, Spanish or Greek, from €89/month. For a free compliance check before you sell, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
 
 ## Frequently asked questions
 

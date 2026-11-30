@@ -103,7 +103,7 @@ If both countries still tax the same income, Article XX lets you ask your reside
 
 ## Your first Greek return
 
-The Greek return for the move year is where credits are claimed and where most mistakes show up a year later. If you want someone to prepare and file it alongside your monthly books, taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/) starts from €89/month, in English or German. Send us a WhatsApp message or use the form for a free compliance check.
+The Greek return for the move year is where credits are claimed and where most mistakes show up a year later. If you want someone to prepare and file it alongside your monthly books, taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/) starts from €89/month, in English, German, Spanish or Greek. Send us a WhatsApp message or use the form for a free compliance check.
 
 ## Frequently asked questions
 

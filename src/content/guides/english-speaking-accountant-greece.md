@@ -38,7 +38,7 @@ When something goes wrong, it goes wrong in writing: a notice from AADE (the Gre
 
 You need an accountant who can *explain* these things to you, not just translate them. The difference between "we speak English" and "we work in your language" is whether your questions get answered before the deadline or after it.
 
-And English is only part of the story: many internationals in Greece are German-speaking or Greek diaspora returnees. An accountant who works in **English, German and Greek** covers the conversation with you, your clients and the Greek authorities — without anything getting lost in between.
+And English is only part of the story: many internationals in Greece speak German or Spanish, or are Greek diaspora returnees. An accountant who works in **English, German, Spanish and Greek** covers the conversation with you, your clients and the Greek authorities — without anything getting lost in between.
 
 ## What to look for
 
@@ -101,6 +101,6 @@ Usually about a week. The new accountant takes over your TAXISnet authorisations
 ## How we can help
 
 **Looking for an accountant who ticks every box above?**
-Our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/) covers myDATA, VAT declarations and your annual tax return at one fixed monthly rate, from €89 per month, in English, German or Greek, with written confirmations as standard.
+Our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/) covers myDATA, VAT declarations and your annual tax return at one fixed monthly rate, from €89 per month, in English, German, Spanish or Greek, with written confirmations as standard.
 
 *Rules as of November 2026 (Tax Procedure Code art. 53, Law 5104/2024; AADE decisions A.1049/2025, A.1140/2026 and A.1011/2026; EFKA circular 6/2026).*

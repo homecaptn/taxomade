@@ -112,7 +112,7 @@ For services, the invoice is due **by the 15th of the month after the service is
 
 ## Getting it right from the first invoice
 
-Most of these mistakes happen once, in the setup: wrong default invoice type, wrong exemption code, no Φ4. At taxomade, we set up your invoice templates and exemption codes with you, then prepare and file your VAT returns, Φ4 statements and annual return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check of your current invoices.
+Most of these mistakes happen once, in the setup: wrong default invoice type, wrong exemption code, no Φ4. At taxomade, we set up your invoice templates and exemption codes with you, then prepare and file your VAT returns, Φ4 statements and annual return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check of your current invoices.
 
 ## Frequently asked questions
 

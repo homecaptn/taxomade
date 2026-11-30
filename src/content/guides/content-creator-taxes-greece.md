@@ -130,7 +130,7 @@ If you move your tax residence to Greece, [Article 5C](/guides/50-percent-tax-br
 
 ## How we help
 
-At taxomade we prepare and file your VAT returns, recapitulative statements, myDATA invoices and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German or Greek. [Send us a message on WhatsApp](https://wa.me/491743426818) for a free check of your creator setup.
+At taxomade we prepare and file your VAT returns, recapitulative statements, myDATA invoices and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. [Send us a message on WhatsApp](https://wa.me/491743426818) for a free check of your creator setup.
 
 ## Frequently asked questions
 

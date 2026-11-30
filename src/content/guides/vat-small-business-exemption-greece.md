@@ -110,7 +110,7 @@ This matters mainly if you sell to **private clients** in other EU countries whe
 
 Run the numbers before you register, not after. Once you are in the normal regime, the earliest move back is the next calendar year.
 
-At taxomade, we check which regime fits your client mix, then prepare and file the Δ211 declarations, Φ4 statements and VAT returns as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
+At taxomade, we check which regime fits your client mix, then prepare and file the Δ211 declarations, Φ4 statements and VAT returns as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
 
 ## FAQ
 

@@ -115,7 +115,7 @@ Keep the Greek assessment notice (ekkatharistiko) and proof of payment for your 
 
 With one long-term lease, many owners file the E2 themselves in myAADE. It gets harder with short-term lets, co-ownership, a return in Greek as a non-resident, or a third Airbnb that turns into a business. A local accountant typically charges **€30–60 a month**, with extras billed separately; full-service firms for internationals charge **€100–200**. See our [accountant cost guide](/guides/accountant-cost-greece/).
 
-At taxomade we prepare and file your E2 and annual return, short-term stay declarations and, for short-term rental businesses, books and VAT returns, in English, German or Greek, from €89/month with our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/). For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818).
+At taxomade we prepare and file your E2 and annual return, short-term stay declarations and, for short-term rental businesses, books and VAT returns, in English, German, Spanish or Greek, from €89/month with our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/). For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818).
 
 ## Frequently asked questions
 

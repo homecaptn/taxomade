@@ -94,7 +94,7 @@ For **Article 5B**, if you receive a foreign pension and were not Greek tax resi
 
 ## How we can help
 
-At taxomade, we prepare and file the Greek side: tax and business registration, the 5C or 5B application, and [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month** with myDATA, VAT returns and your annual tax return included, in English, German or Greek. The Swiss exit stays with your Treuhänder; we share the Greek documents they need, such as the confirmation for reclaiming withholding tax on a lump sum. Send us a message on WhatsApp or via the contact form for a free check.
+At taxomade, we prepare and file the Greek side: tax and business registration, the 5C or 5B application, and [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month** with myDATA, VAT returns and your annual tax return included, in English, German, Spanish or Greek. The Swiss exit stays with your Treuhänder; we share the Greek documents they need, such as the confirmation for reclaiming withholding tax on a lump sum. Send us a message on WhatsApp or via the contact form for a free check.
 
 ## Frequently asked questions
 

@@ -121,7 +121,7 @@ Sind Sie vor Monaten umgezogen und haben weder den Wegzug noch die griechische A
 
 ## Unsere Preise
 
-Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Englisch) ab **89 €/Monat**, inklusive myDATA, Mehrwertsteuerabrechnungen und Jahressteuererklärung, auf Deutsch, Englisch oder Griechisch. Den Schweizer Wegzug begleitet Ihr Treuhänder; wir liefern ihm die griechischen Unterlagen, etwa die Bestätigung für die Rückforderung der Quellensteuer. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
+Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Englisch) ab **89 €/Monat**, inklusive myDATA, Mehrwertsteuerabrechnungen und Jahressteuererklärung, auf Deutsch, Englisch, Spanisch oder Griechisch. Den Schweizer Wegzug begleitet Ihr Treuhänder; wir liefern ihm die griechischen Unterlagen, etwa die Bestätigung für die Rückforderung der Quellensteuer. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
 
 ## Häufige Fragen
 

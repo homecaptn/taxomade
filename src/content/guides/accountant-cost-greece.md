@@ -55,7 +55,7 @@ Each employee adds roughly €15–€35 per month on Greek price lists, dependi
 
 ## What we charge at taxomade
 
-Full transparency, since that's the point of this article: our [ongoing bookkeeping for freelancers](/greece/ongoing-bookkeeping/) is **from €89 per month**, depending on invoice volume, with all core filings included: myDATA handling, VAT declarations and your annual tax return. We prepare and file them, handled by our state-certified Greek accountant, in English, German or Greek. No per-declaration extras. Company bookkeeping is quoted individually based on volume.
+Full transparency, since that's the point of this article: our [ongoing bookkeeping for freelancers](/greece/ongoing-bookkeeping/) is **from €89 per month**, depending on invoice volume, with all core filings included: myDATA handling, VAT declarations and your annual tax return. We prepare and file them, handled by our state-certified Greek accountant, in English, German, Spanish or Greek. No per-declaration extras. Company bookkeeping is quoted individually based on volume.
 
 ## Frequently asked questions
 

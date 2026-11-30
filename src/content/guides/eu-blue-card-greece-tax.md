@@ -92,7 +92,7 @@ Spouses and children get their own [family residence permits](https://en.mitos.g
 
 ## Getting the first year right
 
-Most mistakes happen in year one: a late 5C application, an ERGANI entry with the wrong start date, or a first E1 that forgets foreign income. At taxomade we prepare and file the 5C application and your annual return, in English, German or Greek; if you add self-employed income later, our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) starts from €89/month. For a free check, [send us a message on WhatsApp](https://wa.me/491743426818) or use the [contact form](/greece/ongoing-bookkeeping/#contact-form).
+Most mistakes happen in year one: a late 5C application, an ERGANI entry with the wrong start date, or a first E1 that forgets foreign income. At taxomade we prepare and file the 5C application and your annual return, in English, German, Spanish or Greek; if you add self-employed income later, our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) starts from €89/month. For a free check, [send us a message on WhatsApp](https://wa.me/491743426818) or use the [contact form](/greece/ongoing-bookkeeping/#contact-form).
 
 ## Frequently asked questions
 

@@ -92,6 +92,6 @@ Usually yes, if they physically work in Greece full-time: the EU rule is that yo
 
 ## How we can help
 
-EFKA registration, the application for the reduced class and keeping track of the monthly payment notices are part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included: we prepare and file, in English, German or Greek. Late EFKA payments carry surcharges, so it's worth having someone watch the dates. Send us a message via WhatsApp or our contact form for a free compliance check.
+EFKA registration, the application for the reduced class and keeping track of the monthly payment notices are part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included: we prepare and file, in English, German, Spanish or Greek. Late EFKA payments carry surcharges, so it's worth having someone watch the dates. Send us a message via WhatsApp or our contact form for a free compliance check.
 
 *Rules as of November 2026 (sources: Law 4387/2016 art. 39, ministerial decision Δ.15/Δ'/1865/23.01.2026, e-EFKA circulars 6/2026 and 14/2022, Regulations 883/2004 and 987/2009).*

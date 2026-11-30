@@ -129,7 +129,7 @@ Expenses with a proper invoice in your business's name reduce taxable profit: la
 
 ## How we help
 
-At taxomade we prepare and file your VAT returns, recapitulative statements, e-invoices and myDATA submissions and your annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German or Greek. For a free check of your developer setup, [send us a message on WhatsApp](https://wa.me/491743426818) or use the [contact form](/greece/ongoing-bookkeeping/#contact-form).
+At taxomade we prepare and file your VAT returns, recapitulative statements, e-invoices and myDATA submissions and your annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. For a free check of your developer setup, [send us a message on WhatsApp](https://wa.me/491743426818) or use the [contact form](/greece/ongoing-bookkeeping/#contact-form).
 
 ## Frequently asked questions
 

@@ -126,6 +126,6 @@ Nach unserer Erfahrung dauert eine saubere Übergabe meist etwa eine Woche, soba
 
 ## Unsere Preise
 
-Die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) bei taxomade kostet ab 89 €/Monat. myDATA, Umsatzsteuererklärungen und die jährliche Steuererklärung sind inklusive: Wir erstellen Ihre Erklärungen und reichen sie ein, auf Deutsch, Englisch oder Griechisch. Die Übergabe mit Ihrem alten Buchhalter koordinieren wir. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen Ihre Buchhaltung kostenlos.
+Die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) bei taxomade kostet ab 89 €/Monat. myDATA, Umsatzsteuererklärungen und die jährliche Steuererklärung sind inklusive: Wir erstellen Ihre Erklärungen und reichen sie ein, auf Deutsch, Englisch, Spanisch oder Griechisch. Die Übergabe mit Ihrem alten Buchhalter koordinieren wir. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen Ihre Buchhaltung kostenlos.
 
 *Stand der Regeln: November 2026 (Quellen: Art. 53 Gesetz 5104/2024; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43; Menübezeichnungen in myAADE können sich ändern).*

@@ -127,7 +127,7 @@ If AADE later finds that your residence changed, the International Tax Relations
 
 ## Getting the register and returns right
 
-The certificate is only as good as the record behind it: correct residence status, a Greek address and filed returns. With taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month in English, German or Greek, we check your registry entry and prepare and file the residence change and your annual returns, so nothing in the record blocks the application. Send us a WhatsApp message or use the form for a free compliance check.
+The certificate is only as good as the record behind it: correct residence status, a Greek address and filed returns. With taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month in English, German, Spanish or Greek, we check your registry entry and prepare and file the residence change and your annual returns, so nothing in the record blocks the application. Send us a WhatsApp message or use the form for a free compliance check.
 
 ## Frequently asked questions
 

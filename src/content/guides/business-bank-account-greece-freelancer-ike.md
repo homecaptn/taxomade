@@ -120,7 +120,7 @@ Bring client contracts or invoices and explain your money flows in two or three 
 
 ## Where taxomade fits
 
-We set up the paperwork side as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month: we prepare and file the professional account declaration, check your KAD codes against the card and IRIS rules, and keep your myDATA, VAT and annual returns in line with your bank statements, in English, German or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
+We set up the paperwork side as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month: we prepare and file the professional account declaration, check your KAD codes against the card and IRIS rules, and keep your myDATA, VAT and annual returns in line with your bank statements, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
 
 ## FAQ
 

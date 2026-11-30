@@ -105,7 +105,7 @@ Germany, for its residents, generally exempts Greek income but uses it to set th
 
 ## Getting the Greek side right
 
-At taxomade, we prepare and file your Greek returns, including foreign income and treaty credits, as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month**, all inclusive, in English or German. Message us on WhatsApp for a free compliance check.
+At taxomade, we prepare and file your Greek returns, including foreign income and treaty credits, as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month**, all inclusive, in English, German, Spanish or Greek. Message us on WhatsApp for a free compliance check.
 
 ## Frequently asked questions
 

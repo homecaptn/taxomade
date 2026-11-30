@@ -101,7 +101,7 @@ The rollout is phased: businesses with revenue above €1 million came first on 
 
 ## What we charge at taxomade
 
-Ongoing bookkeeping for freelancers is **from €89 per month** (all-in, depending on volume), and cross-border invoicing is exactly what it's built for: myDATA transmission, VAT returns (monthly or quarterly), VIES registration and recapitulative statements, and your annual income tax return — we prepare and file all of it, in English, German or Greek.
+Ongoing bookkeeping for freelancers is **from €89 per month** (all-in, depending on volume), and cross-border invoicing is exactly what it's built for: myDATA transmission, VAT returns (monthly or quarterly), VIES registration and recapitulative statements, and your annual income tax return — we prepare and file all of it, in English, German, Spanish or Greek.
 
 If you're setting up now, or your current accountant hasn't mentioned half the obligations on this page, see what's included in our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/) or [send us a message](https://wa.me/491743426818) for a free check.
 

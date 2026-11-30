@@ -121,7 +121,7 @@ Keep the Greek assessment notice (ekkatharistiko) and proof of payment for your 
 
 ## How we help
 
-At taxomade we prepare and file your stay declarations, climate fee returns and annual Greek return with form E2, in English, German or Greek, as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month. [Send us a message on WhatsApp](https://wa.me/491743426818) for a free compliance check of your holiday rental.
+At taxomade we prepare and file your stay declarations, climate fee returns and annual Greek return with form E2, in English, German, Spanish or Greek, as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month. [Send us a message on WhatsApp](https://wa.me/491743426818) for a free compliance check of your holiday rental.
 
 ## Frequently asked questions
 

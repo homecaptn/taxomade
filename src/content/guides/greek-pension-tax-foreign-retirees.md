@@ -129,7 +129,7 @@ A pension from e-EFKA, for example for earlier work in Greece, is Greek-source i
 
 Everything ends up on your annual return; see [filing the E1 as a foreigner](/guides/greek-tax-return-e1-foreigners/). Whether Greece taxes you at all depends on [tax residence and the 183-day rule](/guides/tax-residency-greece-183-days/).
 
-At taxomade we run this comparison with your actual pension statements and prepare and file your Article 5B application and annual return as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free check.
+At taxomade we run this comparison with your actual pension statements and prepare and file your Article 5B application and annual return as part of [ongoing bookkeeping](/greece/ongoing-bookkeeping/), in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free check.
 
 ## FAQ
 

@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
 
 // BDAE partner links (Orga-Nr. T258845, tracking code M258845)
@@ -108,6 +109,8 @@ const faqSchema = {"@context": "https://schema.org", "@type": "FAQPage", "mainEn
       </section>
     </article>
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <GoogleReviews />
 
     <RelatedGuides
       category="tax"

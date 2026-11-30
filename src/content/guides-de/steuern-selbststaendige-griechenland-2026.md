@@ -145,6 +145,6 @@ Mit der Steuererklärung zahlen Sie zugleich eine Vorauszahlung auf die Steuer d
 
 ## Was wir übernehmen
 
-Bei taxomade bereiten wir Ihre myDATA-Meldungen, Umsatzsteuererklärungen und die jährliche Steuererklärung vor und reichen sie ein, auf Deutsch, Englisch oder Griechisch, als Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) ab 89 € im Monat (Seite auf Englisch). Dabei behalten wir Ihre EFKA-Klasse, die Umsatzsteuerzeiträume und die Vorauszahlung im Blick, damit Sie nichts davon überrascht. Schreiben Sie uns – wir prüfen Ihr Setup kostenlos.
+Bei taxomade bereiten wir Ihre myDATA-Meldungen, Umsatzsteuererklärungen und die jährliche Steuererklärung vor und reichen sie ein, auf Deutsch, Englisch, Spanisch oder Griechisch, als Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) ab 89 € im Monat (Seite auf Englisch). Dabei behalten wir Ihre EFKA-Klasse, die Umsatzsteuerzeiträume und die Vorauszahlung im Blick, damit Sie nichts davon überrascht. Schreiben Sie uns – wir prüfen Ihr Setup kostenlos.
 
 *Stand der Regeln: November 2026 (Quellen: Gesetz 5246/2025; Gesetz 5162/2024; Einkommensteuergesetz Art. 28A–29 und 69; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43 und 44a; EFKA-Rundschreiben 6/2026; Gesetz 5297/2026 Art. 249; AADE-Entscheidungen A.1049/2025, A.1011/2026 und A.1140/2026; Art. 53 Gesetz 5104/2024; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 8 und 12).*

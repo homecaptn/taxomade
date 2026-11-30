@@ -119,6 +119,6 @@ Das hängt von Ihrem Gewinn und Ihren Plänen ab. Die IKE begrenzt die Haftung u
 
 ## Unsere Preise
 
-Gründung und Buchhaltung einer IKE kalkulieren wir bei taxomade **auf Anfrage**, denn der Aufwand hängt von Tätigkeit, Gesellschaftern, Personal und Rechnungsvolumen ab. Wir erstellen die Gründungsunterlagen und reichen sie ein, richten Umsatzsteuer, myDATA und EFKA ein und übernehmen die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) – auf Deutsch, Englisch oder Griechisch. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen kostenlos, ob eine IKE für Sie sinnvoll ist.
+Gründung und Buchhaltung einer IKE kalkulieren wir bei taxomade **auf Anfrage**, denn der Aufwand hängt von Tätigkeit, Gesellschaftern, Personal und Rechnungsvolumen ab. Wir erstellen die Gründungsunterlagen und reichen sie ein, richten Umsatzsteuer, myDATA und EFKA ein und übernehmen die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) – auf Deutsch, Englisch, Spanisch oder Griechisch. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen kostenlos, ob eine IKE für Sie sinnvoll ist.
 
 *Stand der Regeln: November 2026 (Quellen: Gesetz 4072/2012; Gründungsverfahren der zentralen Gründungsstelle auf gov.gr; Einkommensteuergesetz Art. 58, 68 und 71; Gesetz 5162/2024; Gesetz 3986/2011 Art. 31; AADE-Entscheidung A.1197/2026; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 14 und 31; die Senkung der Steuervorauszahlung für Gesellschaften ist eine Ankündigung, noch kein Gesetz).*

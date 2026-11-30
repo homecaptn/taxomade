@@ -129,7 +129,7 @@ The fine is issued automatically, without a warning. Late payment adds interest.
 
 With only a Greek salary, you can often just confirm the pre-filled return. With foreign income, rent, a business or 5C, it takes real work. Local accountants typically charge **€30–60 a month**, extras often billed separately; full-service firms for internationals **€100–200 a month** ([accountant costs in Greece](/guides/accountant-cost-greece/)).
 
-At taxomade we prepare and file your E1, E2 and E3 as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from €89/month, in English, German or Greek. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
+At taxomade we prepare and file your E1, E2 and E3 as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from €89/month, in English, German, Spanish or Greek. For a free compliance check, send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form.
 
 ## Frequently asked questions
 
