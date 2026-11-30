@@ -103,7 +103,7 @@ The business route covers an individual business only, not a company such as an 
 
 ### 4. Applying while on a Digital Nomad Visa
 
-As explained above, the Digital Nomad Visa rules out the employment and business conditions, so the application fails. Non-EU citizens need a residence permit that allows Greek employment or self-employment before they register; EU citizens need no visa at all.
+As explained above, the Digital Nomad Visa rules out the employment and business conditions, so the application fails. Non-EU citizens need a residence permit that allows Greek employment or self-employment before they register; EU citizens need no visa at all. Non-EU professionals hired by a Greek company on an EU Blue Card usually meet the employment condition; see [the EU Blue Card tax guide](/guides/eu-blue-card-greece-tax/).
 
 ### 5. Billing your former employer without thinking it through
 

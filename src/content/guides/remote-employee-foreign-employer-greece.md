@@ -89,7 +89,7 @@ Greece applies the OECD rules through the treaties and Article 6 of the Income T
 
 ## Article 5C and the Digital Nomad Visa
 
-Article 5C exempts 50% of employment income for seven years if you were **not Greek tax resident in 5 of the previous 6 years** and move from an EU/EEA or tax-cooperation country. But the employment route requires a job with a **Greek legal entity or the Greek permanent establishment** of a foreign company. A purely foreign employer does not meet that, and AADE has published no guidance on Employer-of-Record set-ups. The details are in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/).
+Article 5C exempts 50% of employment income for seven years if you were **not Greek tax resident in 5 of the previous 6 years** and move from an EU/EEA or tax-cooperation country. But the employment route requires a job with a **Greek legal entity or the Greek permanent establishment** of a foreign company. A purely foreign employer does not meet that, and AADE has published no guidance on Employer-of-Record set-ups. The details are in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/). Non-EU professionals who take a job with a Greek company on an EU Blue Card are in a different position: see [the EU Blue Card tax guide](/guides/eu-blue-card-greece-tax/).
 
 **Digital Nomad Visa holders are not 5C-eligible.** The visa forbids work for Greek employers and business activity in Greece, which is exactly what 5C requires ([why the DNV rules out 5C](/guides/5c-vs-digital-nomad-visa/)). Tax residency works as for everyone else: after more than 183 days, or with your main home here, you file Greek returns on worldwide income. The visa does not settle social security; the rules above still apply.
 
