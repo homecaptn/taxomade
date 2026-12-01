@@ -1,8 +1,8 @@
 ---
-title: "Greece Digital Nomad Visa: Requirements, Fees and Process (2026)"
+title: "Greece Digital Nomad Visa 2026: Requirements and Fees"
 description: "Greece Digital Nomad Visa in 2026: the €3,500 income rule, consulate-only applications, documents, fees, renewal and why the DNV excludes Article 5C."
 pubDate: 2026-03-31
-updatedDate: 2026-11-18
+updatedDate: 2026-12-01
 category: "dnv"
 image: "/images/guides/dnv_guide_hero.png"
 faq:
@@ -11,9 +11,9 @@ faq:
   - question: "Is the €3,500 DNV income requirement gross or net?"
     answer: "Net. For employment and freelance income alike, the law refers to €3,500 a month after the taxes due in the country where you work."
   - question: "Can I apply for the Greek Digital Nomad Visa from inside Greece?"
-    answer: "Since Law 5275/2026, applications go through a Greek consulate or embassy before you travel; the earlier in-country route via a Schengen stay is no longer used in practice. Confirm the current procedure with your consulate."
+    answer: "No. Law 5275/2026 abolished the in-country route after a visa-free or Schengen entry. You first get the national Type-D digital nomad visa from a Greek consulate or embassy, then apply in Greece for the residence permit before the visa expires."
   - question: "How long is the Greek Digital Nomad Visa valid?"
-    answer: "The national (Type-D) visa is valid for up to 12 months. Before it expires you apply in Greece for the digital nomad residence permit (type I.8), valid for two years and renewable."
+    answer: "The national (Type-D) visa is valid for up to 12 months. Before it expires you apply in Greece for the digital nomad residence permit (type Z.1), valid for two years and renewable."
   - question: "Can I work for Greek clients on a Digital Nomad Visa?"
     answer: "No. The DNV is for work for employers or clients outside Greece; you declare that you won't work for an employer based in Greece, and the permit doesn't allow business activity here."
   - question: "Do digital nomads pay tax in Greece?"
@@ -28,7 +28,7 @@ The **Greece Digital Nomad Visa (DNV)** lets non-EU/EEA and non-Swiss citizens l
 
 - **Who:** non-EU/EEA/Swiss citizens working for employers or clients outside Greece.
 - **Income:** at least €3,500 a month net (employees and freelancers), +20% for a spouse, +15% per child.
-- **Process:** apply at a Greek consulate before travelling (Law 5275/2026), then apply in Greece for a two-year, renewable residence permit.
+- **Process:** apply at a Greek consulate before travelling (Law 5275/2026), then apply in Greece for a two-year, renewable residence permit (type Z.1).
 - **Fees:** €75 visa fee and €1,000 permit fee, plus consular and card charges.
 - **Tax:** after more than 183 days you are usually Greek tax resident and file a Greek return on worldwide income.
 - **No 5C:** DNV holders cannot use the 50% tax break.
@@ -50,7 +50,7 @@ With family the threshold rises by **20%** for a spouse or partner (€4,200 in 
 
 ## The 2026 change: apply at the consulate
 
-[Law 5275/2026](https://www.taxheaven.gr/law/5275/2026) (Government Gazette A' 17, 6 February 2026) changed immigration procedures. In practice, the earlier route of entering on a 90-day Schengen stay and applying for the digital nomad permit inside Greece is no longer available. Applications now start with a national Type-D visa at the Greek consulate or embassy in your country of residence, before you travel. Confirm the current procedure with your consulate, as practice can vary.
+[Law 5275/2026](https://www.taxheaven.gr/law/5275/2026) (Government Gazette A' 17, 6 February 2026) repealed the provision of the Migration Code that let digital nomads enter visa-free or on a Schengen visa and apply for the permit inside Greece. Applications now start with a national Type-D visa at the Greek consulate or embassy in your country of residence, before you travel. Document lists and appointment systems vary between consulates, so check yours.
 
 Once you hold the Type-D visa, you enter Greece and apply for the residence permit before the visa expires.
 
@@ -67,7 +67,7 @@ The main documents are:
 
 ## Validity, timelines and fees
 
-**Validity.** The Type-D visa is valid for up to 12 months. The residence permit for digital nomads (type I.8) is valid for **two years** and can be renewed for further two-year periods. File the renewal before the permit expires; Law 5275/2026 introduced a fee for late renewals. After five years of legal residence, longer-term residence statuses can become available.
+**Validity.** The Type-D visa is valid for up to 12 months. The residence permit for digital nomads (type Z.1) is valid for **two years** and can be renewed for further two-year periods. File the renewal before the permit expires: under Law 5275/2026 a late renewal is still accepted up to three months after expiry, but with a €100 fine for each month of delay. After five years of legal residence, longer-term residence statuses can become available.
 
 **Timelines.** The consulate must respond within 10 days of a complete application; in practice, allow about a month. There is no fixed legal deadline for the permit decision; it typically takes several weeks to a few months.
 
@@ -78,7 +78,7 @@ The main documents are:
 
 ## What the DNV means for your taxes
 
-A residence permit and tax residence are separate questions. You become Greek tax resident when your main home or centre of life is in Greece, or after more than 183 days within any 12 months, in which case residence counts from your first day in the country (see [the 183-day rule](/guides/tax-residency-greece-183-days/)). From then on you need a Greek tax number ([AFM](/guides/what-is-greek-afm-number/)), file an annual Greek return on your worldwide income on the normal scale of 9% to 44%, and rely on the tax treaty with your home country to avoid double taxation. Social security depends on your situation and your home country's agreements with Greece.
+A residence permit and tax residence are separate questions. You become Greek tax resident when your main home or centre of life is in Greece, or after more than 183 days within any 12 months, in which case residence counts from your first day in the country (see [the 183-day rule](/guides/tax-residency-greece-183-days/)). From then on you need a Greek tax number ([AFM](/guides/what-is-greek-afm-number/)), file an annual [Greek tax return (E1)](/guides/greek-tax-return-e1-foreigners/) on your worldwide income on the normal scale of 9% to 44%, and rely on the tax treaty with your home country to avoid double taxation. Social security depends on your situation and your home country's agreements with Greece. Employees of a foreign company should also read [working in Greece for a foreign employer](/guides/remote-employee-foreign-employer-greece/); for budgeting, see [cost of living for nomads](/guides/cost-of-living-greece-nomads/).
 
 **Article 5C is not available.** The 50% exemption requires employment with a Greek employer or your own business in Greece, which the DNV rules out. More in [why the DNV rules out Article 5C](/guides/5c-vs-digital-nomad-visa/), and for comparison with a short stay, [DNV vs tourist visa](/guides/dnv-vs-tourist-visa/).
 
@@ -114,11 +114,11 @@ Net. For employment and freelance income alike, the law refers to €3,500 a mon
 
 ### Can I apply for the Greek Digital Nomad Visa from inside Greece?
 
-Since Law 5275/2026, applications go through a Greek consulate or embassy before you travel; the earlier in-country route via a Schengen stay is no longer used in practice. Confirm the current procedure with your consulate.
+No. Law 5275/2026 abolished the in-country route after a visa-free or Schengen entry. You first get the national Type-D digital nomad visa from a Greek consulate or embassy, then apply in Greece for the residence permit before the visa expires.
 
 ### How long is the Greek Digital Nomad Visa valid?
 
-The national (Type-D) visa is valid for up to 12 months. Before it expires you apply in Greece for the digital nomad residence permit (type I.8), valid for two years and renewable.
+The national (Type-D) visa is valid for up to 12 months. Before it expires you apply in Greece for the digital nomad residence permit (type Z.1), valid for two years and renewable.
 
 ### Can I work for Greek clients on a Digital Nomad Visa?
 
@@ -136,4 +136,4 @@ No. The DNV does not allow work for Greek employers or clients or business activ
 
 As a resident digital nomad you file a Greek return every year, and your foreign income has to be declared correctly against the treaty with your home country. We prepare and file the Greek return and the related registrations as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/); for the visa itself, see our [Digital Nomad Visa service](/greece/digital-nomad-visa/). Send us a message for a free check.
 
-*Rules as of November 2026 (sources: Law 5038/2023 art. 68, Law 5275/2026, Income Tax Code art. 4).*
+*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) arts. 12 and 68, as amended by Law 5275/2026 (ΦΕΚ Α' 17/06.02.2026); Income Tax Code arts. 4 and 5C; AADE guide on tax incentives for new tax residents).*

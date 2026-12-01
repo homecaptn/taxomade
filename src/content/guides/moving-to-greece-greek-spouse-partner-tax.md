@@ -1,8 +1,8 @@
 ---
-title: "Moving to Greece With a Greek Spouse or Partner: Tax Guide (2026)"
-description: "Moving to Greece with a Greek spouse or partner? Tax residency, your own AFM, joint or separate returns, and registering as a freelancer in 2026."
+title: "Moving to Greece With a Greek Spouse: Tax Guide 2026"
+description: "Moving to Greece with a Greek spouse or partner: tax residency, your own AFM, joint or separate returns, EFKA family cover and Article 5C in 2026."
 pubDate: 2026-11-04
-updatedDate: 2026-11-07
+updatedDate: 2026-12-01
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -16,11 +16,11 @@ faq:
     answer: "Not automatically, but it weighs heavily. Greece looks at your permanent or main home and your centre of vital interests, and family is a central part of that. If you live with your Greek spouse in Greece, or stay more than 183 days, you will usually be Greek tax resident."
   - question: "Can the foreign spouse of a Greek citizen use the 50% tax break (Article 5C)?"
     answer: "Yes, if they qualify in their own right: they must not have been Greek tax resident in 5 of the 6 years before the move, must work for a Greek employer or run a business in Greece, and must stay at least two years. Holders of the Digital Nomad Visa are not eligible."
+  - question: "Can my Greek spouse cover me under their EFKA health insurance?"
+    answer: "Yes, if your spouse is insured with EFKA and you have no insurance of your own. Your spouse registers you as a dependent family member online through gov.gr; you need your own AMKA. Once you register as a freelancer or employee in Greece, you are insured in your own right."
 ---
 
 If you move to Greece with a Greek spouse or partner, the tax system treats you as a couple from your first return: one joint return, your own AFM, and your freelance income on the same form as your partner's salary or business.
-
-Moving back with Greek roots yourself? See our [Article 5C guide for returning Greeks and the diaspora](/guides/article-5c-returning-greeks-diaspora/).
 
 ## The short answer
 
@@ -29,7 +29,8 @@ Moving back with Greek roots yourself? See our [Article 5C guide for returning G
 - **Joint return by default:** married couples file one joint return. Each spouse's tax is still assessed separately and each pays their own.
 - **Separate returns:** either spouse can opt out by notifying AADE by **28 February** of the filing year. The choice binds both of you.
 - **Cohabitation agreement:** registered partners can file jointly or separately, no notification needed.
-- **Working as a freelancer:** standard rules. EFKA from about **€150.46/month** in the first five years, VAT usually quarterly, every invoice reported to myDATA.
+- **Both spouses can use Article 5C** if each qualifies in their own right, including a Greek partner who has lived abroad.
+- **Working as a freelancer:** standard rules. EFKA from **€150.46/month** in the first five years, VAT returns monthly (quarterly on request after 24 months), every invoice reported to myDATA.
 
 ## Tax residency: why family matters
 
@@ -44,6 +45,8 @@ Residents are taxed on **worldwide income**, with foreign tax credited up to the
 Every adult needs their own tax number, spouses included. You need it for the joint return, a lease, a bank account and your business registration.
 
 An AFM issued before the move usually registers you as non-resident. Update your status once you live in Greece. How the number works is explained in [what an AFM is and why you need it](/guides/what-is-greek-afm-number/).
+
+You also need an **AMKA** (social security number) for EFKA, healthcare and any job or business registration. If you are a non-EU citizen, your residence document as the family member of a Greek citizen comes from the immigration authorities; it is a separate process from your tax registration.
 
 ## Joint or separate return?
 
@@ -82,17 +85,28 @@ Partners in a registered cohabitation agreement (σύμφωνο συμβίωση
 Marriage to a Greek citizen does not change how you register or are taxed as self-employed; see [setting up as a freelancer in Greece](/guides/freelancer-setup-greece/).
 
 - **Registration:** start of business activity with AADE, with the right activity codes (KAD).
-- **EFKA:** new freelancers can apply for the reduced class of **€150.46/month** for their first five years ([Article 39, Law 4387/2016](https://www.taxheaven.gr/law/4387/2016/arthro/39)). The lowest regular class is €250.77. See [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
-- **VAT:** usually quarterly returns for freelancers on single-entry books. If your Greek turnover stays at or under **€10,000**, you can opt for the small business exemption (AADE decision A.1011/2026). Foreign clients have their own rules: [VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
+- **EFKA:** new freelancers can apply for the reduced class of **€150.46/month** for their first five years ([Article 39, Law 4387/2016](https://www.taxheaven.gr/law/4387/2016/arthro/39)), plus a €10 unemployment contribution for most freelancers. The lowest regular class is €250.77. See [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
+- **VAT:** as a new business with simple books (activity started since 1 January 2024), you file **monthly**; after 24 months of activity you can switch to quarterly on request ([AADE decision A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). If your Greek turnover stays at or under **€10,000**, you can opt for the [small business exemption](/guides/vat-small-business-exemption-greece/) (AADE decision A.1011/2026). Foreign clients have their own rules: [VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
 - **Invoicing:** every invoice is reported to [myDATA](/guides/mydata-greece-explained/). Since 2 November 2026, [e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece) is mandatory for invoices to Greek businesses and to businesses outside the EU, with a transition period until 31 January 2027 only for businesses that declared their invoicing method in time. Invoices to the public sector have been covered since 1 September 2025.
 - **Advance tax:** with each return you pay **55%** of your income tax as an advance on next year (**50%** from the tax year 2027 return, filed in 2028, under Law 5355/2026, art. 12), halved in your first year with business income. See [the hidden costs of moving](/guides/hidden-costs-moving-to-greece-advance-tax/).
 - **Penalties:** late or missing filings are fined automatically, with no warning letter first: €100 for a late VAT return with nothing to pay, €250 or €500 (depending on your books) if tax is due ([Article 53, Law 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)).
 
 Rates and brackets: [freelancer taxes in 2026](/guides/freelancer-taxes-greece-2026/).
 
-## The 50% tax break for the foreign spouse
+## Health cover through your spouse's EFKA
 
-If you move from an EU/EEA country or a country with a tax cooperation agreement with Greece and were **not Greek tax resident in 5 of the 6 years** before the move, you may qualify for [Article 5C](/guides/50-percent-tax-break-article-5c/): 50% of your Greek employment or business income exempt from income tax for seven years. Your spouse's citizenship plays no role; each spouse qualifies in their own right. A Greek partner who has lived in Greece in recent years will usually not qualify, and holders of the Digital Nomad Visa are [not eligible for 5C](/guides/5c-vs-digital-nomad-visa/), because the visa is tied to working for employers and clients outside Greece.
+Until you work in Greece yourself, you may not have Greek insurance. If your spouse is insured with EFKA, they can register you as a dependent family member (έμμεσα ασφαλισμένο μέλος) online through gov.gr or via myKEPlive. It is free, you need your own AMKA, and it gives you access to public healthcare. Children are registered the same way. Once you register as a freelancer or take a job, you are insured in your own right. More on [health insurance in Greece](/greece/health-insurance/).
+
+## The 50% tax break for both of you
+
+If you move from an EU/EEA country or a country with a tax cooperation agreement with Greece and were **not Greek tax resident in 5 of the 6 years** before the move, you may qualify for [Article 5C](/guides/50-percent-tax-break-article-5c/): 50% of your Greek employment or business income exempt from income tax for seven tax years. You must work for a Greek employer (or a foreign company's Greek branch) or run your own business in Greece, and declare that you will stay at least two years.
+
+- **Citizenship plays no role.** Each spouse qualifies in their own right, on their own income.
+- **A Greek partner who lived abroad with you** can claim 5C too, on the same terms; see [Article 5C for returning Greeks](/guides/article-5c-returning-greeks-diaspora/). A Greek partner who has lived in Greece in recent years will usually not qualify.
+- **Deadline:** start work by 2 July and apply by 31 December of that year; start later and apply by 31 December of the following year.
+- **Not for Digital Nomad Visa holders:** the visa is tied to employers and clients outside Greece, so DNV holders are [not eligible for 5C](/guides/5c-vs-digital-nomad-visa/).
+
+A foreign pension is a different case: see [the 7% flat tax for retirees](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 ## One household, one file
 
@@ -122,4 +136,8 @@ Not automatically, but it weighs heavily. Greece looks at your permanent or main
 
 Yes, if they qualify in their own right: they must not have been Greek tax resident in 5 of the 6 years before the move, must work for a Greek employer or run a business in Greece, and must stay at least two years. Holders of the Digital Nomad Visa are not eligible.
 
-*Rules as of November 2026 (Income Tax Code arts. 4, 5C and 67, Law 4172/2013; AADE FAQ on separate spousal returns; EFKA: art. 39 Law 4387/2016; penalties: art. 53 Law 5104/2024; VAT small business exemption: AADE decision A.1011/2026).*
+### Can my Greek spouse cover me under their EFKA health insurance?
+
+Yes, if your spouse is insured with EFKA and you have no insurance of your own. Your spouse registers you as a dependent family member online through gov.gr; you need your own AMKA. Once you register as a freelancer or employee in Greece, you are insured in your own right.
+
+*Rules as of December 2026 (sources: Income Tax Code arts. 4, 5C, 67 and 69, Law 4172/2013; AADE FAQ and myAADE guidance on separate spousal returns; AADE decisions A.1087/2021 as amended, A.1049/2025 and A.1011/2026; EFKA: art. 39 Law 4387/2016, gov.gr service for dependent family members; Law 5355/2026, art. 12; penalties: art. 53 Law 5104/2024).*

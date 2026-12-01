@@ -2,6 +2,7 @@
 title: "Article 5C for Returning Greeks and the Diaspora (2026 Guide)"
 description: "Article 5C for returning Greeks and the diaspora: the 5-of-6-year test, proving foreign tax residence with a Greek AFM, deadlines and who qualifies."
 pubDate: 2026-10-31
+updatedDate: 2026-12-01
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -40,9 +41,9 @@ This guide covers the points that are specific to the diaspora. For the general 
 
 If you live outside the EU/EEA, check that your country is covered by condition 2 before you plan around 5C.
 
-Since 28 July 2025 the job no longer has to be a newly created position: [Law 5222/2025](https://kpmg.com/gr/el/insights/2025/08/tax-updates-06082025.html) removed that requirement, including for applications pending on that date.
+Since 28 July 2025 the job no longer has to be a newly created position: Law 5222/2025 repealed that requirement (par. 6 of Article 5C), including for applications pending on that date. Since May 2026, people who move back to work for the Greek State under the public-sector pay rules can apply too ([AADE decision A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026)).
 
-Don't confuse 5C with Articles 5A and 5B (investors and pensioners); returning retirees should look at [the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+Don't confuse 5C with Articles 5A and 5B (investors and pensioners; see [5C vs the non-dom regime](/guides/article-5c-vs-non-dom-regime/)); returning retirees should look at [the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/). Moving with a non-Greek spouse? Each of you qualifies separately; see [moving to Greece with a Greek spouse](/guides/moving-to-greece-greek-spouse-partner-tax/).
 
 ## The 5-of-6-year test for people who left Greece
 
@@ -119,4 +120,4 @@ No. The Digital Nomad Visa does not allow work for Greek employers or Greek busi
 
 Check your six-year window and order foreign tax residence certificates before you start work in Greece. taxomade reviews your residence history and prepares and files the 5C application through our [50% tax break service](/greece/50-percent-tax-break/); message us on WhatsApp for a free check.
 
-*Rules as of October 2026 (Income Tax Code art. 4 and 5C, A.1087/2021 as amended by A.1138/2025).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 4 and 5C, Law 4172/2013, as amended by Law 5222/2025; AADE decisions A.1087/2021 as amended by A.1138/2025, and A.1096/2026; AADE 5C FAQ).*
