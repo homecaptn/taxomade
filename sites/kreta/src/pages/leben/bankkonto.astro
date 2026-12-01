@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import Partner from '../../components/Partner.astro';
+import { TAXOMADE } from '../../data/site';
+
+const faq = [
+  { q: 'Brauche ich auf Kreta überhaupt ein griechisches Bankkonto?', a: 'Für ein paar Wochen nicht. Wer dauerhaft auf Kreta lebt, sollte eins haben. Miete muss überwiesen werden, Steuern und Sozialversicherung zahlen Sie am einfachsten von einem griechischen Konto, und beim Hauskauf läuft der Kaufpreis in der Praxis über ein griechisches Konto.' },
+  { q: 'Welche Unterlagen brauche ich für ein Konto in Griechenland?', a: 'Personalausweis oder Reisepass, die griechische Steuernummer AFM, einen Wohnsitznachweis wie Mietvertrag oder Stromrechnung und einen Nachweis über Ihr Einkommen, zum Beispiel Rentenbescheid, Arbeitsvertrag oder Kontoauszüge. Eine griechische Handynummer macht das Online-Banking deutlich einfacher.' },
+  { q: 'Kann ich das Konto online von Deutschland aus eröffnen?', a: 'Meistens nicht. Die Apps der großen Banken sind für Griechen mit griechischer Nummer und Taxisnet-Zugang gebaut. Ausländer scheitern oft an der Identitätsprüfung. Planen Sie einen Termin in einer Filiale auf Kreta ein.' },
+  { q: 'Was kostet ein Konto bei einer griechischen Bank?', a: 'Einige Banken verlangen 2026 für Basis-Pakete rund 0,60 bis 0,80 € im Monat, oft entfällt die Gebühr bei Gehalts- oder Rentengutschrift. Geldabheben an Automaten griechischer Banken ist kostenlos, Überweisungen im Inland kosten höchstens 0,50 €.' },
+  { q: 'Reicht Revolut oder Wise auf Kreta?', a: 'Als Zweitkonto ja, vor allem für Karte und Euro-Überweisungen. Als einziges Konto nicht ideal: Sie bekommen keine griechische IBAN, und manche Vermieter, Ämter und Firmen machen damit Probleme, auch wenn das in der EU eigentlich nicht erlaubt ist.' },
+];
+---
+<Base
+  image="chania-gasse"
+  imageAlt="Gasse in der Altstadt von Chania"
+  title="Bankkonto in Griechenland eröffnen: so klappt es auf Kreta"
+  description="Bankkonto in Griechenland eröffnen: Unterlagen, Ablauf in der Filiale, Kosten 2026, Revolut und Wise und warum die 30-%-Regel die griechische Karte wichtig macht."
+  h1="Bankkonto in Griechenland eröffnen"
+  lead="Ein griechisches Konto klingt nach Formalität. In der Praxis ist es oft der Schritt, an dem Auswanderer am längsten hängen. Hier steht, was Sie mitbringen müssen, was es kostet und wie Sie sich unnötige Wege sparen."
+  crumbs={[{ href: '/leben/', label: 'Leben auf Kreta' }, { href: '/leben/bankkonto/', label: 'Bankkonto eröffnen' }]}
+  faq={faq}
+>
+  <div class="box"><p><strong>Kurz gesagt:</strong> Erst die Steuernummer AFM, dann Mietvertrag, dann zur Bank. Rechnen Sie mit ein bis zwei Stunden in der Filiale und einem Stapel Papier. Das Konto kostet wenig, ist aber Pflicht, sobald Sie Miete zahlen, und spart Ihnen Ärger mit dem Finanzamt. Ihr deutsches Konto behalten Sie trotzdem.</p></div>
+
+  <h2>Brauchen Sie wirklich ein griechisches Konto?</h2>
+  <p>Wenn Sie nur überwintern: nein. Wenn Sie auf Kreta leben: ja. Drei Gründe machen es praktisch zur Pflicht.</p>
+  <ul>
+    <li><strong>Miete:</strong> Seit 2026 muss Miete in Griechenland per Überweisung bezahlt werden, Bargeld zählt nicht mehr. Der Vermieter hinterlegt dafür sein Konto beim Finanzamt. Bar gezahlte Miete ist für Sie und den Vermieter steuerlich verloren.</li>
+    <li><strong>Steuern und Kartenzahlungen:</strong> Wer in Griechenland steuerpflichtig ist, muss 30 % seines Einkommens elektronisch ausgeben. Was fehlt, wird mit 22 % zusätzlich besteuert. Zahlungen mit einer griechischen Karte meldet die Bank automatisch ans Finanzamt (mehr dazu unten).</li>
+    <li><strong>Behörden und Verträge:</strong> Strom, Internet, Sozialversicherung, Kfz-Steuer: Mit griechischer IBAN geht alles per Lastschrift oder e-Banking. Mit deutscher IBAN gibt es immer wieder Rückfragen.</li>
+  </ul>
+  <p>Wer ein Haus kauft, braucht das Konto sowieso. Der Kaufpreis wird in der Praxis über ein griechisches Konto bezahlt, damit die Herkunft des Geldes nachweisbar ist. Mehr unter <a href="/leben/haus-kaufen/">Haus kaufen</a>.</p>
+
+  <h2>Die Reihenfolge: AFM, Wohnung, Bank</h2>
+  <p>Der häufigste Fehler: Leute stehen in der Bank, bevor sie eine AFM haben. Ohne griechische Steuernummer eröffnet Ihnen auf Kreta praktisch keine Bank ein Konto. Die AFM beantragen Sie online über myAADE, das geht schon von Deutschland aus. Danach brauchen Sie eine Adresse auf Kreta, idealerweise einen Mietvertrag, den der Vermieter beim Finanzamt registriert hat. Erst dann lohnt sich der Termin bei der Bank. Die ganze Reihenfolge steht in der <a href="/checkliste/">Checkliste in 10 Schritten</a>.</p>
+
+  <h2>Diese Unterlagen sollten Sie mitbringen</h2>
+  <table>
+    <thead><tr><th>Unterlage</th><th>Worauf es ankommt</th></tr></thead>
+    <tbody>
+      <tr><td>Personalausweis oder Reisepass</td><td>Gültig, am besten beides dabeihaben. Manche Filialen wollen den Pass sehen.</td></tr>
+      <tr><td>AFM (Steuernummer)</td><td>Der Ausdruck aus myAADE mit Ihrer Adresse. Ohne geht nichts.</td></tr>
+      <tr><td>Wohnsitznachweis auf Kreta</td><td>Registrierter Mietvertrag oder Strom-, Wasser- oder Telefonrechnung auf Ihren Namen.</td></tr>
+      <tr><td>Einkommensnachweis</td><td>Rentenbescheid, Arbeitsvertrag, Gehaltsabrechnungen, Steuerbescheid oder Kontoauszüge der letzten Monate.</td></tr>
+      <tr><td>Griechische Handynummer</td><td>Für Online-Banking und SMS-Codes. Prepaid-Karte vorher im Kiosk oder Handyladen holen.</td></tr>
+      <tr><td>Anmeldebescheinigung (falls vorhanden)</td><td>Nicht immer Pflicht, aber sie beschleunigt die Prüfung deutlich.</td></tr>
+    </tbody>
+  </table>
+  <p>Ehrlich gesagt: Jede Filiale legt die Regeln etwas anders aus. Die eine will eine Übersetzung des Rentenbescheids, die andere nicht. Nehmen Sie lieber zu viele Papiere mit, in Kopie und im Original. Wenn eine Filiale nein sagt, probieren Sie eine andere derselben Bank. Das ist auf Kreta normal und kein schlechtes Zeichen.</p>
+
+  <h2>Welche Bank auf Kreta?</h2>
+  <p>Es gibt vier große Banken mit Filialen in Heraklion, Chania, Rethymno, Agios Nikolaos und in den größeren Orten: <strong>Piraeus Bank, National Bank of Greece (Ethniki), Eurobank und Alpha Bank</strong>. Im Alltag unterscheiden sie sich weniger, als man denkt. Wichtiger als die Bank ist die Filiale:</p>
+  <ul>
+    <li><strong>Nähe:</strong> Nehmen Sie die Filiale, die Sie im Alltag erreichen. Für manche Dinge müssen Sie später persönlich hin.</li>
+    <li><strong>Englisch:</strong> In Chania, Heraklion und Rethymno sprechen die Berater meist gut Englisch, in kleinen Orten nicht immer.</li>
+    <li><strong>App:</strong> Die Apps sind gut, aber oft nur teilweise auf Englisch. Lassen Sie sich das e-Banking direkt in der Filiale einrichten, solange Sie dort sitzen.</li>
+    <li><strong>Kreditkarte:</strong> Eine Debitkarte bekommen Sie sofort. Eine echte Kreditkarte gibt es für Neuankömmlinge ohne griechisches Einkommen oft erst nach einiger Zeit.</li>
+  </ul>
+
+  <h2>So läuft der Termin ab</h2>
+  <p>Viele Filialen arbeiten mit Terminen, die Sie telefonisch, über die Website oder direkt am Schalter vereinbaren. Ohne Termin warten Sie oft Stunden oder werden auf einen anderen Tag vertröstet. Banken haben meist von 8 bis 14:30 Uhr geöffnet, freitags etwas kürzer. Kommen Sie früh.</p>
+  <p>Im Termin füllt der Berater mit Ihnen einen Fragebogen zur Herkunft Ihres Geldes aus. Das ist Pflicht wegen der Geldwäsche-Regeln und nichts Persönliches. Sagen Sie klar, wovon Sie leben und wie viel Geld ungefähr im Monat aufs Konto kommt. Rechnen Sie mit ein bis zwei Stunden. Das Konto ist oft sofort oder innerhalb weniger Tage aktiv, die Karte kommt per Post oder liegt in der Filiale zum Abholen.</p>
+  <p>Online von Deutschland aus klappt die Eröffnung bei Ausländern meist nicht. Die Apps verlangen eine Identitätsprüfung, die auf Griechen mit griechischer Nummer ausgelegt ist. Versuchen können Sie es, aber planen Sie den Filialbesuch fest ein.</p>
+  <p><strong>Wenn alle ablehnen:</strong> Als EU-Bürger mit Wohnsitz in der EU haben Sie Anspruch auf ein Basiskonto mit den wichtigsten Funktionen. Eine Bank darf Ihnen das nicht ohne Grund verweigern. Fragen Sie ausdrücklich danach und lassen Sie sich eine Ablehnung schriftlich geben.</p>
+
+  <h2>Was das Konto 2026 kostet</h2>
+  <table>
+    <thead><tr><th>Posten</th><th>Kosten 2026</th></tr></thead>
+    <tbody>
+      <tr><td>Kontoführung (Basis-Paket)</td><td>0 bis 0,80 € im Monat, oft gratis mit Gehalts- oder Rentengutschrift</td></tr>
+      <tr><td>Geldabheben an Automaten griechischer Banken</td><td>kostenlos, auch bei fremden Banken</td></tr>
+      <tr><td>Geldabheben an freien Automaten (Euronet und Co.)</td><td>bis 1,50 €</td></tr>
+      <tr><td>Überweisung im Inland (bis 5.000 € am Tag)</td><td>höchstens 0,50 €</td></tr>
+      <tr><td>IRIS-Zahlung per Handy an Privatpersonen</td><td>kostenlos, bis 1.000 € am Tag</td></tr>
+      <tr><td>Rechnungen für Strom, Wasser, Steuern per e-Banking</td><td>kostenlos</td></tr>
+    </tbody>
+  </table>
+  <p>Die Gebühren sind also kein Grund, auf ein griechisches Konto zu verzichten. Teurer wird es eher, wenn Sie Pakete mit Versicherungen oder Zusatzkarten unterschreiben, die Sie nicht brauchen. Lesen Sie, was Sie unterschreiben, und fragen Sie nach dem einfachsten Konto.</p>
+  <p><strong>IRIS</strong> ist übrigens das griechische Gegenstück zu Wero oder PayPal: Geld per Handynummer senden, sofort und kostenlos. Viele Handwerker, Vermieter und kleine Läden auf Kreta nehmen IRIS lieber als Karte. Allein dafür lohnt sich das Konto.</p>
+
+  <h2>Revolut, Wise und das deutsche Konto</h2>
+  <p>Behalten Sie Ihr deutsches Konto, mindestens für die ersten Jahre. Rente, Versicherungen, Daueraufträge und alte Verträge laufen dort weiter, und Sie brauchen es, wenn Sie in Deutschland etwas regeln müssen. Für Euro-Überweisungen zwischen deutschem und griechischem Konto zahlen Sie innerhalb der EU nichts extra.</p>
+  <p>Revolut und Wise sind gut als Zweitkonto: schnell eröffnet, gute Karte, günstige Fremdwährungen. Das Problem ist die IBAN. Sie bekommen eine litauische oder belgische IBAN, keine griechische. Nach EU-Recht müsste jeder Empfänger und Zahler in Griechenland jede EU-IBAN akzeptieren. In der Praxis sagen manche Vermieter, Arbeitgeber und Ämter trotzdem nein, und Sie haben keine Lust, darüber zu streiten. Ein griechisches Konto erspart Ihnen das.</p>
+
+  <h2>Die 30-%-Regel: warum die griechische Karte zählt</h2>
+  <p>Diese Regel kennt in Deutschland kaum jemand. Wer in Griechenland steuerpflichtig ist, muss mindestens 30 % seines Einkommens elektronisch ausgeben, also per Karte, e-Banking oder IRIS. Angerechnet werden höchstens 20.000 € im Jahr. Miete, Kredite, Steuern, Immobilien und Autos zählen nicht mit, Einkäufe, Strom, Arzt, Werkstatt und Restaurant schon.</p>
+  <p>Ein Beispiel: Sie haben 30.000 € Einkommen und müssten 9.000 € elektronisch ausgeben, haben aber nur 6.000 €. Auf die fehlenden 3.000 € zahlen Sie 22 % extra, also 660 €. Das ist kein Bußgeld auf dem Papier, das steht in Ihrem Steuerbescheid.</p>
+  <p>Zahlungen mit griechischen Karten landen automatisch beim Finanzamt. Zahlungen mit deutscher Karte oder Revolut werden nicht automatisch erfasst. Unser Rat: Zahlen Sie den Alltag auf Kreta mit der griechischen Karte. Ab 500 € dürfen Sie in Griechenland ohnehin nicht bar bezahlen.</p>
+  <Partner href={TAXOMADE.kreta} title="Auswandern nach Kreta: Steuern &amp; Anmeldung 2026">
+    Wann Sie in Griechenland steuerpflichtig werden und was das für Rente, Gehalt und die 30-%-Regel bedeutet, erklärt taxomade ausführlich.
+  </Partner>
+
+  <h2>Praktische Tipps aus dem Alltag</h2>
+  <ul>
+    <li><strong>Bargeld bleibt wichtig:</strong> In Bergdörfern, an Marktständen und in kleinen Tavernen zahlen Sie oft noch bar. Den Automaten Ihrer Bank nutzen, das kostet nichts.</li>
+    <li><strong>Viber installieren:</strong> Banken und Berater melden sich auf Kreta oft per Viber, nicht per E-Mail.</li>
+    <li><strong>Adresse aktuell halten:</strong> Ziehen Sie um, sagen Sie es der Bank. Sonst kann das Konto bei der nächsten Prüfung eingeschränkt werden.</li>
+    <li><strong>Jährliche Prüfung:</strong> Banken fragen regelmäßig nach aktuellen Unterlagen. Reagieren Sie schnell, sonst wird das Konto gesperrt, bis alles da ist.</li>
+    <li><strong>Gemeinsames Konto:</strong> Paare eröffnen am besten gleich ein Gemeinschaftskonto. Beide brauchen dafür eine eigene AFM.</li>
+  </ul>
+
+  <p>Weiterlesen: <a href="/checkliste/">Checkliste in 10 Schritten</a> · <a href="/leben/wohnung-mieten/">Wohnung mieten</a> · <a href="/leben/lebenshaltungskosten/">Lebenshaltungskosten</a> · <a href="/behoerden-steuern/">Behörden & Steuern</a></p>
+</Base>

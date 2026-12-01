@@ -42,6 +42,7 @@ export const LEBEN = [
   { href: '/leben/vor-und-nachteile/', label: 'Vor- und Nachteile', kurz: 'Was auf Kreta wirklich gut ist und was nervt' },
   { href: '/leben/wohnung-mieten/', label: 'Wohnung mieten', kurz: 'Mietpreise, Vertrag, Kaution, typische Fallen' },
   { href: '/leben/haus-kaufen/', label: 'Haus kaufen', kurz: 'Ablauf, Nebenkosten, Prüfungen vor dem Kauf' },
+  { href: '/leben/bankkonto/', label: 'Bankkonto eröffnen', kurz: 'Unterlagen, Ablauf, Kosten, Revolut und die 30-%-Regel' },
   { href: '/leben/lebenshaltungskosten/', label: 'Lebenshaltungskosten', kurz: 'Was ein Monat auf Kreta kostet, mit Beispielbudget' },
   { href: '/leben/aerzte-krankenversicherung/', label: 'Ärzte & Krankenversicherung', kurz: 'EOPYY, S1, private Versicherung, Krankenhäuser' },
   { href: '/leben/schulen-kinder/', label: 'Schulen & Kinder', kurz: 'Schulpflicht, griechische und private Schulen' },
