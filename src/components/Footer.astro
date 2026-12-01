@@ -1,25 +1,31 @@
 ---
 import { getCollection } from 'astro:content';
 
-// Language switcher: counterpart page for the other language
+// Language switcher: counterpart pages for the other languages
 const { lang = 'en', alternates = [] } = Astro.props;
 const isDe = lang === 'de';
+const isEs = lang === 'es';
+const isEn = !isDe && !isEs;
 const path = Astro.url.pathname;
-let altHref = alternates.find((a) => a.lang !== lang)?.href;
-if (!altHref) {
-  if (isDe) {
-    altHref = path.startsWith('/de/ratgeber/') ? '/guides/' : '/';
-  } else {
-    altHref = '/de/';
-    const m = path.match(/^\/guides\/([^/]+)\/?$/);
-    if (m) {
-      const de = (await getCollection('guides-de')).find((g) => g.data.translationOf === m[1]);
-      if (de) altHref = `/de/ratgeber/${de.id}/`;
-    }
+const altFor = (l) => alternates.find((a) => a.lang === l)?.href;
+
+// English: own page, else the en alternate, else the matching EN index
+let enHref = isEn ? path : altFor('en');
+if (!enHref) enHref = path.startsWith('/de/ratgeber/') ? '/guides/' : '/';
+
+// German: own page, else the de alternate, else the translated guide or the German homepage
+let deHref = isDe ? path : altFor('de');
+if (!deHref) {
+  deHref = '/de/';
+  const m = isEn && path.match(/^\/guides\/([^/]+)\/?$/);
+  if (m) {
+    const de = (await getCollection('guides-de')).find((g) => g.data.translationOf === m[1]);
+    if (de) deHref = `/de/ratgeber/${de.id}/`;
   }
 }
-const enHref = isDe ? altHref : path;
-const deHref = isDe ? path : altHref;
+
+// Spanish: own page, else the es alternate, else the Spanish homepage (no Spanish subpages yet)
+const esHref = isEs ? path : (altFor('es') || '/es/');
 const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-200';
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
@@ -51,13 +57,16 @@ const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
         </div>
 
         <!-- Language switcher -->
-        <nav aria-label={isDe ? 'Sprache wählen' : 'Choose language'} class="mt-6">
+        <nav aria-label={isDe ? 'Sprache wählen' : isEs ? 'Elegir idioma' : 'Choose language'} class="mt-6">
           <div class="inline-flex items-center gap-1 rounded-full bg-slate-100 p-1 border border-slate-200/70">
-            <a href={enHref} lang="en" hreflang="en" data-lang-switch aria-label="English" title="English" aria-current={!isDe ? 'true' : undefined} class={`${pill} ${!isDe ? active : inactive}`}>
+            <a href={enHref} lang="en" hreflang="en" data-lang-switch aria-label="English" title="English" aria-current={isEn ? 'true' : undefined} class={`${pill} ${isEn ? active : inactive}`}>
               <svg class="w-[18px] h-[13px] rounded-[3px] shadow-[0_0_0_1px_rgba(15,23,42,0.08)] shrink-0" viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true"><clipPath id="fl-gb-c"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#fl-gb-c)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>
             </a>
             <a href={deHref} lang="de" hreflang="de" data-lang-switch aria-label="Deutsch" title="Deutsch" aria-current={isDe ? 'true' : undefined} class={`${pill} ${isDe ? active : inactive}`}>
               <svg class="w-[18px] h-[13px] rounded-[3px] shadow-[0_0_0_1px_rgba(15,23,42,0.08)] shrink-0" viewBox="0 0 5 3" preserveAspectRatio="none" aria-hidden="true"><rect width="5" height="1" y="0" fill="#000"/><rect width="5" height="1" y="1" fill="#DD0000"/><rect width="5" height="1" y="2" fill="#FFCE00"/></svg>
+            </a>
+            <a href={esHref} lang="es" hreflang="es" data-lang-switch aria-label="Español" title="Español" aria-current={isEs ? 'true' : undefined} class={`${pill} ${isEs ? active : inactive}`}>
+              <svg class="w-[18px] h-[13px] rounded-[3px] shadow-[0_0_0_1px_rgba(15,23,42,0.08)] shrink-0" viewBox="0 0 4 3" preserveAspectRatio="none" aria-hidden="true"><rect width="4" height="3" fill="#AA151B"/><rect width="4" height="1.5" y="0.75" fill="#F1BF00"/></svg>
             </a>
           </div>
         </nav>

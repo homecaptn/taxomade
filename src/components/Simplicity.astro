@@ -1,31 +1,32 @@
 ---
 const { lang = 'en' } = Astro.props;
 const de = lang === 'de';
+const es = lang === 'es';
 ---
 <section class="py-24 bg-white border-b border-slate-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
       
       <div>
-        <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">{de ? <>Ganz <span class="text-blue-800">einfach</span>.</> : <>
+        <h2 class="text-3xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">{de ? <>Ganz <span class="text-blue-800">einfach</span>.</> : es ? <>Así de <span class="text-blue-800">sencillo</span>.</> : <>
           Keep it <span class="text-blue-800">simple</span>.
         </>}</h2>
-        <p class="text-lg text-slate-600 mb-8 max-w-lg">{de ? <>Keine verwirrenden Portale, keine Bürokratie. Wir regeln alles über die Kanäle, die Sie ohnehin täglich nutzen.</> : <>
+        <p class="text-lg text-slate-600 mb-8 max-w-lg">{de ? <>Keine verwirrenden Portale, keine Bürokratie. Wir regeln alles über die Kanäle, die Sie ohnehin täglich nutzen.</> : es ? <>Sin portales confusos ni burocracia. Lo gestionamos todo por los canales que ya usas a diario.</> : <>
           No confusing portals, no bureaucracy. We manage everything through the tools you already use every day.
         </>}</p>
         
         <ul class="space-y-4">
           <li class="flex items-center">
             <svg class="w-6 h-6 text-slate-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-            <span class="text-slate-700 font-medium">{de ? <>Direkter Kontakt per WhatsApp oder E-Mail</> : <>Direct communication via WhatsApp or email</>}</span>
+            <span class="text-slate-700 font-medium">{de ? <>Direkter Kontakt per WhatsApp oder E-Mail</> : es ? <>Contacto directo por WhatsApp o email</> : <>Direct communication via WhatsApp or email</>}</span>
           </li>
           <li class="flex items-center">
             <svg class="w-6 h-6 text-slate-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-            <span class="text-slate-700 font-medium">{de ? <>Unterlagen 100 % digital und papierlos</> : <>Seamless 100% digital and paperless document handling</>}</span>
+            <span class="text-slate-700 font-medium">{de ? <>Unterlagen 100 % digital und papierlos</> : es ? <>Documentos 100&nbsp;% digitales y sin papel</> : <>Seamless 100% digital and paperless document handling</>}</span>
           </li>
           <li class="flex items-center">
             <svg class="w-6 h-6 text-slate-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-            <span class="text-slate-700 font-medium">{de ? <>Schnelle Antworten von Ihrem festen Team</> : <>Instant answers from our dedicated team</>}</span>
+            <span class="text-slate-700 font-medium">{de ? <>Schnelle Antworten von Ihrem festen Team</> : es ? <>Respuestas rápidas de tu equipo de siempre</> : <>Instant answers from our dedicated team</>}</span>
           </li>
         </ul>
       </div>
@@ -36,17 +37,17 @@ const de = lang === 'de';
           <!-- Chat mockup -->
           <div class="flex items-end justify-end">
             <div class="bg-blue-800 rounded-2xl rounded-br-sm p-4 max-w-[80%] text-white">
-              <p class="text-sm">{de ? <>Gute Nachrichten! Ihre griechische Steuernummer (AFM) ist da und ab sofort aktiv. 🎉</> : <>Great news! We just received your Greek tax number (AFM). It's fully active now. 🎉</>}</p>
+              <p class="text-sm">{de ? <>Gute Nachrichten! Ihre griechische Steuernummer (AFM) ist da und ab sofort aktiv. 🎉</> : es ? <>¡Buenas noticias! Tu número fiscal griego (AFM) ya está listo y activo. 🎉</> : <>Great news! We just received your Greek tax number (AFM). It's fully active now. 🎉</>}</p>
             </div>
           </div>
           <div class="flex items-end">
             <div class="bg-slate-100 rounded-2xl rounded-bl-sm p-4 max-w-[80%]">
-              <p class="text-sm text-slate-900">{de ? <>Super! Heißt das, ich kann jetzt endlich den Mietvertrag unterschreiben?</> : <>Awesome! Does this mean I can finally sign the lease for the apartment?</>}</p>
+              <p class="text-sm text-slate-900">{de ? <>Super! Heißt das, ich kann jetzt endlich den Mietvertrag unterschreiben?</> : es ? <>¡Genial! ¿Entonces ya puedo firmar el contrato de alquiler?</> : <>Awesome! Does this mean I can finally sign the lease for the apartment?</>}</p>
             </div>
           </div>
           <div class="flex items-end justify-end">
             <div class="bg-blue-800 rounded-2xl rounded-br-sm p-4 max-w-[80%] text-white">
-              <p class="text-sm">{de ? <>Genau! Schicken Sie dem Vermieter einfach Ihre AFM. Sagen Sie Bescheid, wenn wir Ihnen als Nächstes beim Bankkonto helfen sollen.</> : <>Exactly! You can send the landlord your AFM. Let us know if you need help opening the bank account next.</>}</p>
+              <p class="text-sm">{de ? <>Genau! Schicken Sie dem Vermieter einfach Ihre AFM. Sagen Sie Bescheid, wenn wir Ihnen als Nächstes beim Bankkonto helfen sollen.</> : es ? <>¡Exacto! Envía tu AFM al propietario. Avísanos si quieres que te ayudemos después con la cuenta bancaria.</> : <>Exactly! You can send the landlord your AFM. Let us know if you need help opening the bank account next.</>}</p>
             </div>
           </div>
         </div>

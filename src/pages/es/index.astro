@@ -1,0 +1,93 @@
+---
+// Spanish homepage: same components, order and effects as the German homepage (src/pages/de/index.astro),
+// rendered with lang="es". The Spanish FAQ (+ FAQPage schema) sits before the guides.
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import WhatWeDo from '../../components/WhatWeDo.astro';
+import Timeline from '../../components/Timeline.astro';
+import GeneralProcess from '../../components/GeneralProcess.astro';
+import AboutUs from '../../components/AboutUs.astro';
+import Configurator from '../../components/Configurator.astro';
+import Simplicity from '../../components/Simplicity.astro';
+import Trust from '../../components/Trust.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import Contact from '../../components/Contact.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+
+const alternates = [
+  { lang: 'en', href: '/' },
+  { lang: 'de', href: '/de/' },
+  { lang: 'es', href: '/es/' },
+];
+
+const faq = [
+  {
+    question: '¿Necesito un contable como autónomo en Grecia?',
+    answer: 'En la práctica, sí. Los autónomos deben comunicar cada factura a la AADE (Hacienda griega) a través de myDATA, presentar declaraciones de IVA (si empezaste tu actividad a partir del 1/1/2024 y llevas libros simplificados, son mensuales; trimestrales solo a petición tras 24 meses) y hacer cada año la declaración de la renta. Quien presenta tarde paga una multa automática, sin aviso previo. Por eso la mayoría de los autónomos trabaja con un contable colegiado.',
+  },
+  {
+    question: '¿Cuánto cuesta un contable que hable español en Grecia?',
+    answer: 'Los contables locales suelen cobrar entre 30 y 60 € al mes, y los extras se facturan aparte. Los servicios completos para extranjeros suelen costar entre 100 y 200 € al mes. En taxomade, la contabilidad mensual cuesta desde 89 €/mes, con myDATA, declaraciones de IVA y declaración anual de la renta incluidas. La gestión de una IKE tiene precio a consultar.',
+  },
+  {
+    question: '¿Quién puede acogerse a la reducción fiscal del 50 % del artículo 5C?',
+    answer: 'El artículo 5C se aplica a quienes trasladan su residencia fiscal a Grecia. No puedes haber sido residente fiscal en Grecia en 5 de los últimos 6 años. Además, tienes que empezar a trabajar en Grecia por cuenta ajena o por cuenta propia. Los titulares del visado de nómada digital no pueden acogerse al 5C. Comprobamos si cumples los requisitos en la revisión gratuita.',
+  },
+  {
+    question: '¿Tengo que estar en Grecia en persona para la contabilidad?',
+    answer: 'No. Con una autorización en myAADE preparamos y presentamos tus declaraciones. Intercambiamos los documentos en formato digital. Te escribimos por WhatsApp y email, en español, inglés, alemán o griego.',
+  },
+  {
+    question: '¿Puedo cambiar de contable en Grecia a mitad de año?',
+    answer: 'Sí. El cambio suele tardar alrededor de una semana: revocas la autorización anterior, concedes la nueva en myAADE y el contable anterior entrega la documentación. Lo mejor es cambiar justo después de cerrar un periodo de IVA.',
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": faq.map(item => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+};
+
+---
+<Layout title="Contable e impuestos en Grecia en español | taxomade" description="Contabilidad desde 89 €/mes, solicitud 5C y declaración de la renta en Grecia para autónomos, trabajadores remotos y empresas. En español y 100 % online." image="/og-default.jpg" lang="es" alternates={alternates}>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+  <main class="min-h-screen">
+    <Hero lang="es" />
+    <WhatWeDo lang="es" />
+    <Timeline lang="es" />
+    <GeneralProcess lang="es" />
+    <AboutUs lang="es" />
+    <Configurator lang="es" />
+    <Simplicity lang="es" />
+
+    <Trust lang="es" />
+    <GoogleReviews lang="es" />
+    <Contact lang="es" />
+
+    <!-- FAQ (no EN equivalent on the homepage; kept for the Spanish FAQPage schema) -->
+    <section id="faq" class="py-20 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-10 text-center">Preguntas frecuentes</h2>
+        <div class="space-y-4">
+          {faq.map((item) => (
+            <details class="group bg-white border border-slate-200 rounded-2xl p-6">
+              <summary class="cursor-pointer list-none flex justify-between items-start gap-4 font-bold text-slate-900 text-lg">
+                <h3>{item.question}</h3>
+                <span class="text-blue-800 transition-transform group-open:rotate-45 text-2xl leading-none" aria-hidden="true">+</span>
+              </summary>
+              <p class="mt-4 text-slate-600 leading-relaxed">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <RelatedGuides lang="es" title="De nuestro centro de guías" subtitle="Nuestras guías más recientes (en inglés) sobre impuestos, contabilidad y mudarse a Grecia." />
+  </main>
+</Layout>

@@ -1,4 +1,6 @@
 ---
+// The client-countries line is hidden on /greece/tax-number-afm/ (house rule: that page must not change).
+const showClientCountries = !Astro.url.pathname.startsWith('/greece/tax-number-afm');
 ---
 <section class="py-12 md:py-24 bg-white border-t border-slate-100">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -110,8 +112,8 @@
               <span class="text-slate-400 text-sm">Every filing handled by our licensed experts.</span>
             </div>
           </div>
-          <div class="text-center pt-6 border-t border-slate-800">
-            <span class="text-slate-300 text-sm font-medium">🗣️ We speak <strong class="text-white">English, German, Spanish and Greek</strong>.</span>
+          <div class={showClientCountries ? "text-center pt-6 border-t border-slate-800 flex flex-col items-center gap-2" : "text-center pt-6 border-t border-slate-800"}>
+            <span class="text-slate-300 text-sm font-medium">🗣️ We speak <strong class="text-white">English, German, Spanish and Greek</strong>.</span>{showClientCountries && <span class="text-slate-300 text-sm font-medium">🌍 Our clients come from <strong class="text-white">Germany, the UK, the US, Australia, the Netherlands, Sweden, Spain, Italy and France</strong>.</span>}
           </div>
         </div>
       </div>
