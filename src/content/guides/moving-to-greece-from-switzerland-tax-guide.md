@@ -2,7 +2,7 @@
 title: "Moving to Greece from Switzerland: Tax and Setup Guide 2026"
 description: "Moving from Switzerland to Greece: tax residence, the 1983 treaty, AHV and pension fund money, pillar 3a, health insurance and the Greek tax setup."
 pubDate: 2026-10-23
-updatedDate: 2026-11-28
+updatedDate: 2026-12-02
 category: "tax"
 translationOf: "umzug-griechenland-aus-der-schweiz-steuern"
 image: "/images/guides/tax_residency_hero.png"
@@ -90,7 +90,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 
 If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (IKE profits do not qualify; a salary from a Greek company counts as employment income and goes through the employment route; a salary from your Swiss company does not count). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B. **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)). Estimate the effect with the [5C calculator](/greece/5c-tax-calculator/).
 
-For **Article 5B**, if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years, unless a tax treaty exempts it. Move by 2 July and you can apply by 31 October of that year; move later and it starts the following year ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)). AHV, private-law pension fund and pillar 3a pensions are taxed in Greece, not in Switzerland, so the 7% applies to them in full. Income the treaty leaves to Switzerland alone (pensions and lump sums from Swiss public employers and public-law pension funds, unless you are a Greek national) is not taxed in Greece, so the 7% does not reach it. Where both countries may tax, such as Swiss rent, dividends or interest, Swiss tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). The 7% is paid in one payment by the last working day of December.
+For **Article 5B**, if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years, unless a tax treaty exempts it. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)). AHV, private-law pension fund and pillar 3a pensions are taxed in Greece, not in Switzerland, so the 7% applies to them in full. Income the treaty leaves to Switzerland alone (pensions and lump sums from Swiss public employers and public-law pension funds, unless you are a Greek national) is not taxed in Greece, so the 7% does not reach it. Where both countries may tax, such as Swiss rent, dividends or interest, Swiss tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). The 7% is paid in one payment by the last working day of December.
 
 ## How we can help
 
@@ -118,4 +118,4 @@ No. Under the EU–Switzerland free movement agreement, Swiss citizens can live 
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of November 2026 (sources: DBG art. 3, 8 and 209; Switzerland–Greece tax treaty of 16 June 1983, SR 0.672.937.21, with 2010 protocol; EU–Switzerland Agreement on the Free Movement of Persons; EU Regulation 883/2004; FZG art. 5 and 25f; AHV leaflet 10.02; Sicherheitsfonds BVG, cash payment after departure; cantonal leaflets on withholding tax on private-law pension benefits, 2025; Greek Income Tax Code art. 5B/5C; AADE decisions A.1049/2025 and A.1192/2026; Law 5355/2026, art. 12).*
+*Rules as of December 2026 (sources: DBG art. 3, 8 and 209; Switzerland–Greece tax treaty of 16 June 1983, SR 0.672.937.21, with 2010 protocol; EU–Switzerland Agreement on the Free Movement of Persons; EU Regulation 883/2004; FZG art. 5 and 25f; AHV leaflet 10.02; Sicherheitsfonds BVG, cash payment after departure; cantonal leaflets on withholding tax on private-law pension benefits, 2025; Greek Income Tax Code art. 5B/5C; AADE decisions A.1049/2025 and A.1192/2026; Law 5355/2026, art. 12).*

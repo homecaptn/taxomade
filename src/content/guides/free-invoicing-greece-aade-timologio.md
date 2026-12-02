@@ -1,8 +1,8 @@
 ---
-title: "How to Invoice Clients as a Greek Freelancer (Free AADE timologio Guide)"
-description: "Invoicing as a freelancer in Greece with AADE's free timologio app: myDATA, MARK, VAT codes for foreign clients and the November 2026 e-invoicing rules."
+title: "AADE timologio: Free Invoicing for Greek Freelancers (2026)"
+description: "Invoice as a freelancer in Greece with AADE's free timologio app: myDATA, MARK, VAT codes for foreign clients and e-invoicing from 2 November 2026."
 pubDate: 2026-07-07
-updatedDate: 2026-11-13
+updatedDate: 2026-12-02
 category: "bookkeeping"
 image: "/images/guides/timologio_hero.png"
 faq:
@@ -34,7 +34,7 @@ Greece requires every business transaction to be reported electronically to **my
 
 As a freelancer in Greece, every invoice you issue must be transmitted to myDATA. This generates a MARK number (the unique myDATA registration number) and a QR code on your invoice, proving it is registered with the state. With timologio, transmission happens the moment you issue the invoice.
 
-In many countries freelancers pay €10 to €30 a month for invoicing software such as Xero, QuickBooks or sevDesk. In Greece, the basic tool is free.
+Elsewhere, freelancers often pay a monthly subscription for invoicing software. In Greece, the basic tool is free.
 
 ## Enter timologio (the free state app)
 
@@ -46,9 +46,9 @@ timologio is a free, web-based application provided directly by AADE, designed f
 
 1. **It is free.** No subscription fees, no setup costs.
 2. **Direct myDATA integration.** The moment you click "Issue", the invoice is transmitted to the tax authority and the MARK number and QR code are added to the PDF.
-3. **Greek interface, English invoices.** The app itself is in Greek, but once your templates are set up the workflow is a few clicks, and since the [April 2026 update](https://aade.gr/sites/default/files/2026-04/dt_21.04.2026.pdf) (version 2.0, live from 22 April) the invoice document itself can be issued in English for foreign clients.
-4. **Handles cross-border VAT.** You pick the myDATA invoice type that matches the client: 2.1 for Greek clients, 2.2 for services to EU businesses, 2.3 for services to clients outside the EU. For business clients abroad you select the "no VAT, Article 18 VAT Code" exemption (place of supply of services outside Greece; Article 14 under the old VAT Code, now Law 5144/2024). For EU clients, this is the reverse-charge case: you need a VIES registration, the client's valid VAT ID on the invoice and a monthly recapitulative statement. For US or UK clients the service is outside Greek VAT scope: same code, no reverse-charge wording. Details in our [VAT guide for freelancers with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
-5. **Works with the small-business VAT exemption.** If your Greek turnover stays at or below €10,000 in both the current and the previous year, you can opt for the [small-business exemption](https://www.taxheaven.gr/circulars/51970/a-1011-2026) (Article 44a VAT Code, Law 5144/2024; joint decision A.1011/2026) and invoice Greek clients without VAT, citing that exemption. New freelancers choose it in their Δ211 registration declaration; existing ones file an application through "My Requests" (Τα Αιτήματά μου) in myAADE together with a Δ211 change declaration.
+3. **Greek interface, English invoices.** The app itself is in Greek, but once your templates are set up the workflow is a few clicks, and since the [April 2026 update](https://aade.gr/sites/default/files/2026-04/dt_21.04.2026.pdf) (version 2.0.0, live from 22 April) the invoice document itself can be issued in English for foreign clients.
+4. **Handles cross-border VAT.** You pick the myDATA invoice type that matches the client: 2.1 for Greek clients, 2.2 for services to EU businesses, 2.3 for services to clients outside the EU. For business clients abroad you select the "no VAT, Article 18 VAT Code" exemption (place of supply of services outside Greece; Article 14 under the old VAT Code, now Law 5144/2024). For EU clients, this is the reverse-charge case: you need a VIES registration, the client's valid VAT ID on the invoice and a monthly recapitulative statement. For US or UK clients the service is outside Greek VAT scope: same code, no reverse-charge wording. Details in our [VAT guide for freelancers with foreign clients](/guides/vat-freelancers-greece-foreign-clients/) and [invoicing foreign clients](/guides/invoicing-foreign-clients-greece/).
+5. **Works with the small-business VAT exemption.** If your Greek turnover stays at or below €10,000 in both the current and the previous year, you can opt for the [small-business exemption](/guides/vat-small-business-exemption-greece/) (Article 44a VAT Code, Law 5144/2024; [decision A.1011/2026](https://aade.gr/sites/default/files/2026-01/A_1011_2026_ada.pdf)) and invoice Greek clients without VAT, citing that exemption. New freelancers choose it in their Δ211 registration declaration; existing ones file an application through "My Requests" (Τα Αιτήματά μου) in myAADE together with a Δ211 change declaration.
 
 ### What timologio is not
 
@@ -71,7 +71,7 @@ To use timologio, you need your Greek TAXISnet credentials, the login details fo
 
 ## What about remote employees?
 
-If you live in Greece but are employed by a foreign company (or via an Employer of Record), none of this applies to you. You receive a payslip, you do not run a Greek business and you do not issue invoices.
+If you live in Greece but are [employed by a foreign company](/guides/remote-employee-foreign-employer-greece/) (or via an Employer of Record), none of this applies to you. You receive a payslip, you do not run a Greek business and you do not issue invoices.
 
 If you are [setting up as a freelancer](/guides/freelancer-setup-greece/) to claim the [50% tax break](/guides/50-percent-tax-break-article-5c/) (if you were not a Greek tax resident in 5 of the previous 6 years; Digital Nomad Visa holders don't qualify), timologio is the tool you will use most.
 
@@ -95,6 +95,6 @@ MARK (Μοναδικός Αριθμός Καταχώρησης) is the unique re
 
 ## How taxomade can help
 
-timologio is free, but the first invoice is where the mistakes happen: wrong activity code (KAD), wrong VAT exemption reason, missing VIES check. In our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 per month, we set up your timologio profile and exemption codes with you and handle the myDATA and VAT side from there.
+timologio is free, but the first invoice is where the mistakes happen: wrong activity code (KAD), wrong VAT exemption reason, missing VIES check. In our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, we set up your timologio profile and exemption codes with you and handle the myDATA and VAT side from there.
 
-*Rules as of November 2026 (sources: joint decision A.1128/2025 as amended by A.1197/2026, A.1129/2025, A.1011/2026, AADE circular E.2004/2026, VAT Code (Law 5144/2024) arts. 18 and 44a, Tax Procedure Code (Law 5104/2024) art. 57, AADE announcement of 21.04.2026 on timologio 2.0).*
+*Rules as of December 2026 (sources: joint decision A.1128/2025 as amended by [A.1197/2026](https://aade.gr/egkyklioi-kai-apofaseis/1197-30-09-2026) (Gov. Gazette B' 5905/30.09.2026), A.1129/2025, [A.1011/2026](https://aade.gr/sites/default/files/2026-01/A_1011_2026_ada.pdf), AADE circular E.2004/2026, VAT Code (Law 5144/2024) arts. 18 and 44a, Tax Procedure Code (Law 5104/2024) art. 57, [AADE announcement of 21.04.2026](https://aade.gr/sites/default/files/2026-04/dt_21.04.2026.pdf) on timologio 2.0.0).*

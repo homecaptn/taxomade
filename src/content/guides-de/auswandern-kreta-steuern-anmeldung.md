@@ -2,6 +2,7 @@
 title: "Auswandern nach Kreta: Steuern & Anmeldung 2026"
 description: "Auswandern nach Kreta: AFM, Anmeldebescheinigung, Steuerwohnsitz, Selbstständigkeit, 5C, Firmengründung und Hauskauf – was Deutsche wissen müssen."
 pubDate: 2026-11-23
+updatedDate: 2026-12-02
 category: "tax"
 faq:
   - question: "Wo beantrage ich auf Kreta eine griechische Steuernummer (AFM)?"
@@ -15,7 +16,7 @@ faq:
   - question: "Welche Steuern zahle ich beim Hauskauf auf Kreta?"
     answer: "Die Grunderwerbsteuer beträgt 3,09 % vom höheren Wert aus Kaufpreis und Einheitswert. Danach folgen die Erklärung E9 und jährlich die Immobiliensteuer ENFIA. Für die Hauptwohnung von Steueransässigen in Orten mit bis zu 1.500 Einwohnern wird die ENFIA 2026 halbiert und entfällt ab 2027, wenn der Wert 400.000 € nicht übersteigt."
   - question: "Gilt der 7-%-Steuersatz für Rentner auch auf Kreta?"
-    answer: "Ja. Die Pauschalsteuer nach Artikel 5B gilt in ganz Griechenland: 7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang, wenn Sie eine ausländische Rente beziehen und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Der Antrag ist bis zum 31. Oktober zu stellen. Deutsche Beamtenpensionen bleiben in Deutschland steuerpflichtig."
+    answer: "Ja. Die Pauschalsteuer nach Artikel 5B gilt in ganz Griechenland: 7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang, wenn Sie eine ausländische Rente beziehen und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Den Antrag stellen Sie bis 31. Oktober des Zuzugsjahres oder des Folgejahres, bei Zuzug nach dem 2. Juli bis 31. Oktober des Folgejahres (A.1192/2026). Deutsche Beamtenpensionen bleiben in Deutschland steuerpflichtig."
 ---
 
 Steuerlich ist Kreta keine Sonderzone: Es gelten dieselben Gesetze wie in Athen. Unterschiede gibt es bei den zuständigen Ämtern, bei der Immobiliensteuer für Dorfhäuser und bei der Gewerbeabgabe für Firmen. Dieser Ratgeber ordnet Behördenwege, Steuern und Gründung. Für das Leben auf der Insel (Regionen, Wohnen, Alltag) siehe [kreta-auswandern.de](https://kreta-auswandern.de/).
@@ -25,7 +26,7 @@ Steuerlich ist Kreta keine Sonderzone: Es gelten dieselben Gesetze wie in Athen.
 - **AFM (Steuernummer):** online über myAADE, mit Videoidentifikation.
 - **Anmeldebescheinigung:** bei mehr als drei Monaten Aufenthalt, spätestens drei Monate nach der Einreise, persönlich bei der Polizei; Gebühr 0,50 €.
 - **Steuerwohnsitz:** mehr als 183 Tage in zwölf Monaten oder Lebensmittelpunkt auf Kreta, dann zählt Ihr Welteinkommen.
-- **Selbstständige:** EFKA ab rund 150 € im Monat, jede Rechnung über myDATA, Umsatzsteuer für Neugründer in den ersten 24 Monaten monatlich, danach vierteljährlich.
+- **Selbstständige:** EFKA ab rund 150 € im Monat, jede Rechnung über myDATA, Umsatzsteuer für Neugründer monatlich, frühestens nach 24 Monaten auf Antrag vierteljährlich.
 - **Artikel 5C:** sieben Jahre lang wird nur die Hälfte Ihrer Einkünfte aus Arbeit oder Unternehmen besteuert, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Nicht für Inhaber des Digital Nomad Visa.
 - **Immobilien:** 3,09 % Grunderwerbsteuer, danach jährlich ENFIA; in Dörfern mit bis zu 1.500 Einwohnern entfällt sie auf die Hauptwohnung ab 2027.
 
@@ -92,7 +93,7 @@ Mehr in [AFM und Pflichten für Immobilienkäufer](/guides/afm-greece-property-b
 
 ## 6. Als Rentner nach Kreta
 
-Ihre deutsche gesetzliche Rente wird nach dem deutsch-griechischen Doppelbesteuerungsabkommen in Griechenland besteuert, Beamtenpensionen bleiben in Deutschland. Zuzügler mit ausländischer Rente können die **Pauschalsteuer nach Artikel 5B** wählen: **7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang**, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Der Antrag ist bis zum **31. Oktober** zu stellen, gezahlt wird in einer Summe bis Ende Dezember. Bei kleinen Renten ist der Vorteil gering, rechnen Sie vorher nach. Details: [Ruhestand in Griechenland: die 7-%-Pauschalsteuer](/guides/retiring-to-greece-7-percent-flat-tax/) (Englisch).
+Ihre deutsche gesetzliche Rente wird nach dem deutsch-griechischen Doppelbesteuerungsabkommen in Griechenland besteuert, Beamtenpensionen bleiben in Deutschland. Zuzügler mit ausländischer Rente können die **Pauschalsteuer nach Artikel 5B** wählen: **7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang**, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Bei Zuzug bis 2. Juli stellen Sie den Antrag bis **31. Oktober** desselben Jahres oder des Folgejahres, bei Zuzug nach dem 2. Juli bis 31. Oktober des Folgejahres (A.1192/2026); gezahlt wird in einer Summe bis Ende Dezember. Bei kleinen Renten ist der Vorteil gering, rechnen Sie vorher nach. Details: [Ruhestand in Griechenland: die 7-%-Pauschalsteuer](/guides/retiring-to-greece-7-percent-flat-tax/) (Englisch).
 
 ## Wer Ihnen auf Kreta hilft
 
@@ -122,6 +123,6 @@ Die Grunderwerbsteuer beträgt 3,09 % vom höheren Wert aus Kaufpreis und Einhei
 
 ### Gilt der 7-%-Steuersatz für Rentner auch auf Kreta?
 
-Ja. Die Pauschalsteuer nach Artikel 5B gilt in ganz Griechenland: 7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang, wenn Sie eine ausländische Rente beziehen und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Der Antrag ist bis zum 31. Oktober zu stellen. Deutsche Beamtenpensionen bleiben in Deutschland steuerpflichtig.
+Ja. Die Pauschalsteuer nach Artikel 5B gilt in ganz Griechenland: 7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang, wenn Sie eine ausländische Rente beziehen und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Den Antrag stellen Sie bis 31. Oktober des Zuzugsjahres oder des Folgejahres, bei Zuzug nach dem 2. Juli bis 31. Oktober des Folgejahres (A.1192/2026). Deutsche Beamtenpensionen bleiben in Deutschland steuerpflichtig.
 
-*Stand der Regeln: November 2026 (Quellen: AADE-Entscheidungen A.1185/2023 und A.1049/2025, Liste der Finanzämter Juli 2026, AADE-Mitteilung zu Art. 5B vom 25.09.2026; Anmeldebescheinigung auf mitos.gov.gr; Einkommensteuergesetz Art. 4, 5B, 5C; Umsatzsteuergesetz Art. 38; EFKA-Rundschreiben 6/2026; Gesetze 5246/2025 und 5355/2026; AADE-FAQ zur Kurzzeitvermietung).*
+*Stand der Regeln: Dezember 2026 (Quellen: AADE-Entscheidungen A.1185/2023 und A.1049/2025, Liste der Finanzämter Juli 2026, AADE-Mitteilung zu Art. 5B vom 25.09.2026; Anmeldebescheinigung auf mitos.gov.gr; Einkommensteuergesetz Art. 4, 5B, 5C; Umsatzsteuergesetz Art. 38; EFKA-Rundschreiben 6/2026; Gesetze 5246/2025 und 5355/2026; AADE-FAQ zur Kurzzeitvermietung).*

@@ -2,6 +2,7 @@
 title: "Moving to Greece from Sweden: Tax and Setup Guide (2026)"
 description: "Moving from Sweden to Greece: ending Swedish tax residency, no tax treaty since 2022, SINK on pensions, the 10-year rule, social security and Greek setup."
 pubDate: 2026-10-25
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -91,7 +92,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 - **Greek side:** you declare the pension in Greece as well, and Greece credits the Swedish tax up to the Greek tax on it. In practice you pay the higher of the two: SINK, or Greek tax on the pension.
 - **Payment:** income pension, premium pension and supplementary pension are [paid wherever you live](https://www.pensionsmyndigheten.se/for-pensionarer/pensionar-utanfor-sverige/du-som-ar-bosatt-utanfor-sverige); the guarantee pension is not. Send the yearly [life certificate](https://www.pensionsmyndigheten.se/for-pensionarer/pensionar-utanfor-sverige/levnadsintyg) on time.
 - **Health:** with a Swedish public pension, you can keep Swedish health cover and apply for form S1 on Mina sidor at Försäkringskassan to register for Greek care. An occupational pension alone does not qualify.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Apply by 31 October of the year you want it for (A.1192/2026); if you arrive after 2 July, it starts the following year. Sweden still withholds SINK on Swedish pensions. With no treaty, that tax is credited against the Greek 7% up to the 7% (A.1192/2026, art. 5), so no Greek tax remains on those pensions, but the higher SINK is not refunded. 5B pays off mainly when most of your income is not Swedish ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Sweden still withholds SINK on Swedish pensions. With no treaty, that tax is credited against the Greek 7% up to the 7% (A.1192/2026, art. 5), so no Greek tax remains on those pensions, but the higher SINK is not refunded. 5B pays off mainly when most of your income is not Swedish ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 Barnbidrag [usually ends](https://www.forsakringskassan.se/privatperson/flytta-jobba-studera-eller-fa-vard-utomlands/flytta-utomlands) when the family moves abroad; Försäkringskassan checks each case.
 
@@ -125,4 +126,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of November 2026 (sources: Swedish Income Tax Act chapter 3, sections 3, 7 and 19; [Skatteverket: SINK on pensions](https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/workinginsweden/sinkspecialincometaxforforeignresidents/specialincometaxforforeignresidentssinkregardingpensions.4.676f4884175c97df4193094.html), SINK Act 1991:586; [Act 2019:1197 on the Sweden–Greece tax treaty](https://lagen.nu/2019:1197), repealed by SFS 2021:573; Pensionsmyndigheten fact sheet PM 7615 on guarantee pension; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026).*
+*Rules as of December 2026 (sources: Swedish Income Tax Act chapter 3, sections 3, 7 and 19; [Skatteverket: SINK on pensions](https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/workinginsweden/sinkspecialincometaxforforeignresidents/specialincometaxforforeignresidentssinkregardingpensions.4.676f4884175c97df4193094.html), SINK Act 1991:586; [Act 2019:1197 on the Sweden–Greece tax treaty](https://lagen.nu/2019:1197), repealed by SFS 2021:573; Pensionsmyndigheten fact sheet PM 7615 on guarantee pension; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026).*

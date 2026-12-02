@@ -2,7 +2,7 @@
 title: "Moving to Greece from the UK: Tax, Residency and Setup Guide (2026)"
 description: "Moving from the UK to Greece: UK tax exit, the 1953 treaty, pensions, ISAs, National Insurance, visas and the Greek setup for freelancers and retirees."
 pubDate: 2026-10-14
-updatedDate: 2026-11-14
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -71,7 +71,7 @@ You become Greek tax resident with your main home or centre of life here, or onc
 
 **Article 5C, the 50% break.** For seven years, half your Greek employment or business income is exempt from income tax, if you were not Greek tax resident in 5 of the last 6 years, take a job with a Greek entity or register a business here, and move from an EU/EEA state or a state with an administrative cooperation agreement with Greece. **The UK meets that condition**: it is party to the OECD Convention on Mutual Administrative Assistance (in force for the UK since 2008, for Greece since 2013), and Article XV of the 1953 treaty provides for exchange of information. Deadlines and the employee side are in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/), the basics in [how the 50% tax break works](/guides/50-percent-tax-break-article-5c/), the numbers in the [5C calculator](/greece/5c-tax-calculator/).
 
-**Article 5B, the 7% retiree rate.** Foreign-source income taxed at a flat 7% for 15 years, for pensioners who were non-resident in 5 of the last 6 years and move from a cooperation state. Since Law 5313/2026 and AADE decision A.1192/2026, you apply by 31 October of the year you want the regime for and pay the 7% once a year by the end of December; details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/). Greek-source income is taxed normally.
+**Article 5B, the 7% retiree rate.** Foreign-source income taxed at a flat 7% for 15 years, for pensioners who were non-resident in 5 of the last 6 years and move from a cooperation state. Since Law 5313/2026 and AADE decision A.1192/2026, you apply by 31 October of the year you move (if you arrive by 2 July) or of the following year, and pay the 7% once a year by the end of December; details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/). Greek-source income is taxed normally.
 
 **Article 5A** (€100,000 lump sum on all foreign income, with a €500,000 investment) only matters for high-net-worth movers; see [5C vs the non-dom regime](/guides/article-5c-vs-non-dom-regime/).
 
@@ -121,7 +121,7 @@ Many UK movers arrive on the 90-day rule, stay, and only ask about tax when a ba
 
 ## What we charge
 
-taxomade handles the Greek side: we prepare and file your tax residency registration, the 5C or 7% application, the freelancer or company setup, and the monthly bookkeeping from €89 per month with myDATA, VAT returns and the annual tax return included. The UK exit (SRT, split year, DT-Individual) is coordinated with your UK adviser or HMRC directly. Message us on WhatsApp for a free check of your situation, or see [our bookkeeping service](/greece/ongoing-bookkeeping/).
+taxomade handles the Greek side: we prepare and file your tax residency registration, the 5C or 7% application, the freelancer or company setup, and the monthly bookkeeping from €89/month with myDATA, VAT returns and the annual tax return included. The UK exit (SRT, split year, DT-Individual) is coordinated with your UK adviser or HMRC directly. Message us on WhatsApp for a free check of your situation, or see [our bookkeeping service](/greece/ongoing-bookkeeping/).
 
 ## Frequently asked questions
 
@@ -149,4 +149,4 @@ You can keep it but you cannot pay in while you are non-UK resident, and you mus
 
 From 6 April 2026, voluntary Class 2 contributions for periods abroad are no longer available to new applicants. Class 3 is possible if you have ten years of UK residence or contributions, at a higher rate. Existing Class 3 payers continue unchanged; if you were already paying Class 2 from abroad, you can apply to move to Class 3 under the old eligibility rules until 6 April 2027.
 
-*Rules as of November 2026 (sources: UK and Greek law as reviewed in October 2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 16).*
+*Rules as of December 2026 (sources: UK and Greek law as reviewed in October 2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 16).*

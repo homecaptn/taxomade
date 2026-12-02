@@ -2,7 +2,7 @@
 title: "Moving to Greece from Germany: Tax and Setup Guide (2026)"
 description: "Moving from Germany to Greece: deregistration, the year of departure, the 1966 tax treaty, social security, pensions and exit tax, plus the Greek setup."
 pubDate: 2026-10-10
-updatedDate: 2026-11-23
+updatedDate: 2026-12-02
 category: "tax"
 translationOf: "umzug-griechenland-aus-deutschland-steuern"
 faq:
@@ -102,7 +102,7 @@ For a new company in Greece, see [setting up an IKE in Greece](/guides/ike-greec
 - **Your pension follows you.** The Deutsche Rentenversicherung pays to a Greek account; [once a year you confirm you are alive](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260602-rente-im-ausland) (Lebensnachweis).
 - **Tax:** statutory and private pensions are taxed in Greece only; German civil service pensions stay in Germany. The [Finanzamt Neubrandenburg](https://www.vlh.de/krankheit-vorsorge/altersbezuege/diese-steuerregeln-gelten-auch-fuer-rentner-im-ausland.html) is responsible for pensioners abroad and may still request a return.
 - **Health insurance:** if you receive only a German pension and were compulsorily insured in Germany, you stay in the German pensioners' scheme after an EU move ([EU rules](https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_en.htm)). Ask your Krankenkasse for the **S1 form**; it registers you with the Greek system (EOPYY), while Germany bears the cost.
-- **Greek side:** you file an annual Greek tax return. Greece also offers a flat-tax regime for foreign pensioners who move their residency here (Article 5B, 7% on foreign income, application by 31 October); whether it beats normal taxation depends on your income. Details in [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+- **Greek side:** you file an annual Greek tax return. Greece also offers a flat-tax regime for foreign pensioners who move their residency here (Article 5B, 7% on foreign income; if you arrive by 2 July, you apply by 31 October of that year or of the following year; if you arrive later, by 31 October of the following year, under A.1192/2026); whether it beats normal taxation depends on your income. Details in [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 ## 8. Health insurance for working-age movers
 
@@ -148,4 +148,4 @@ The exit tax (§6 AStG) applies if you hold at least 1% of a corporation such as
 
 Yes, if you were not Greek tax resident in five of the last six years and either register a business in Greece or take a job with a Greek employer. Germany is an EU country, so the origin condition is met. Remote employees of a purely German employer don't qualify as employees; the self-employed route is the common solution.
 
-*Rules as of October 2026 (EStG, AStG §§2 and 6, Germany–Greece tax treaty 1966, Income Tax Code art. 5B/5C).*
+*Rules as of December 2026 (sources: EStG, AStG §§2 and 6, Germany–Greece tax treaty 1966, Income Tax Code art. 5B/5C).*

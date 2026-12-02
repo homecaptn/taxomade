@@ -2,7 +2,7 @@
 title: "Moving to Greece from the Netherlands: Tax and Setup Guide (2026)"
 description: "Moving from the Netherlands to Greece: BRP deregistration, the M return, the 1981 treaty, AOW, pensions, exit tax and the Greek setup."
 pubDate: 2026-10-19
-updatedDate: 2026-11-22
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -96,7 +96,7 @@ Working permanently from Greece normally puts you under EFKA, and your Dutch emp
 
 **Health insurance.** If you receive a Dutch statutory pension and no longer work, you [register with the CAK](https://hetcak.nl/en/health-insurance-abroad/pension-benefit/registering/procedure), up to 5 months ahead. You receive an S1, which you register in Greece to get state healthcare through EOPYY; the CAK deducts a monthly contribution from your pension.
 
-**Greek side.** Pensioners who were not Greek tax resident in 5 of the last 6 years can apply for a 7% flat tax on foreign income for 15 years, by 31 October of the tax year (AADE decision A.1192/2026 under [Income Tax Code art. 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β)). Otherwise the scale of 9% to 44% applies. Details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+**Greek side.** Pensioners who were not Greek tax resident in 5 of the last 6 years can apply for a 7% flat tax on foreign income for 15 years. If you move by 2 July, you apply by 31 October of that year or of the following year; if you move later, by 31 October of the following year (AADE decision A.1192/2026 under [Income Tax Code art. 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β)). Otherwise the scale of 9% to 44% applies. Details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 ## 8. AOW, benefits and health cover for working-age movers
 
@@ -132,4 +132,4 @@ A protective assessment on pension rights built up with tax relief and, for owne
 
 Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register a business in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of November 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decision A.1192/2026; Law 5355/2026 art. 12; e-EFKA 2026 contribution classes).*
+*Rules as of December 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decision A.1192/2026; Law 5355/2026 art. 12; e-EFKA 2026 contribution classes).*

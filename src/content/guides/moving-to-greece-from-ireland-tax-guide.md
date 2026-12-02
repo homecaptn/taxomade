@@ -2,6 +2,7 @@
 title: "Moving to Greece from Ireland: Tax and Setup Guide (2026)"
 description: "Moving from Ireland to Greece: ending Irish residence, split-year relief, ordinary residence, the 2003 treaty, pensions, PRSI and Greek setup."
 pubDate: 2026-10-26
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -88,7 +89,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 - **Tax:** under treaty Article 18, pensions for past employment are taxed only in the country where you live. Revenue confirms that the [Irish State Pension and private occupational pensions](https://www.revenue.ie/en/life-events-and-personal-circumstances/moving-to-or-from-ireland/leaving-ireland/if-you-have-retired-and-are-moving-abroad.aspx) are then taxed in Greece; for an occupational pension you can ask for a PAYE Exclusion Order so no Irish tax is deducted. Government and local authority pensions stay taxable in Ireland under Article 19. ARF and vested PRSA withdrawals are taxed at source in Ireland regardless of residence.
 - **Payment:** the [State Pension (Contributory)](https://www.gov.ie/SPC) can be paid into an account in the country you live in. Tell the Department of Social Protection when you move abroad permanently.
 - **Health:** with an Irish State Pension, you generally stay covered through Ireland and apply to the HSE for form S1 before you leave, to register for Greek public care.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you can apply by 31 October of that year; move later and it starts the following year (A.1192/2026). Irish government pensions stay taxable only in Ireland under treaty Article 19, and ARF withdrawals are taxed at source there; Irish tax on income inside the regime is credited against the 7% up to the Greek tax on that income where the treaty lets the source country tax it (or there is no treaty), and any excess is not refunded (A.1192/2026, art. 5), so 5B mainly pays off for the State Pension, private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Irish government pensions stay taxable only in Ireland under treaty Article 19, and ARF withdrawals are taxed at source there; Irish tax on income inside the regime is credited against the 7% up to the Greek tax on that income where the treaty lets the source country tax it (or there is no treaty), and any excess is not refunded (A.1192/2026, art. 5), so 5B mainly pays off for the State Pension, private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 Child Benefit requires the child to be ordinarily resident in Ireland and is [generally not paid abroad](https://www.gov.ie/en/department-of-social-protection/publications/operational-guidelines-child-benefit/), unless a parent keeps working in Ireland or is temporarily employed abroad by an Irish employer and pays Irish PRSI. Notify the Department when the family leaves.
 
@@ -122,4 +123,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of October 2026 (Taxes Consolidation Act 1997 ss. 29A and 819–821, Ireland–Greece tax treaty 2003, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
+*Rules as of December 2026 (sources: Taxes Consolidation Act 1997 ss. 29A and 819–821, Ireland–Greece tax treaty 2003, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*

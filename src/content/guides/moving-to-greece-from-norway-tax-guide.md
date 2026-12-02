@@ -2,6 +2,7 @@
 title: "Moving to Greece from Norway: Tax and Setup Guide (2026)"
 description: "Moving from Norway to Greece: ending Norwegian tax residency, exit tax, the 1988 tax treaty, Norwegian pensions, social security and Greek setup."
 pubDate: 2026-10-28
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -88,7 +89,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 - **Tax:** once you are no longer tax resident in Norway, Norwegian payers deduct [15% withholding tax](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/employment-benefits-and-pensions/pension-and-disability-benefit/withholding-tax-on-pensions-and-disability-benefits/resident-abroad/) on National Insurance, occupational and private pensions, with no tax-free amount. You apply for a new tax deduction card with form RF-1290 when you move. As an EEA resident, you can ask to be [taxed like a Norwegian resident](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/employment-benefits-and-pensions/pension-and-disability-benefit/withholding-tax-on-pensions-and-disability-benefits/persons-resident-in-an-eueea-country) if at least 90% of your income is taxable in Norway.
 - **Payment:** you [keep your retirement pension](https://www.nav.no/alderspensjon/en) from National Insurance when you move to another EEA country, at the same amount. Report the move to Nav, and answer a life certificate when Nav asks for one.
 - **Health:** pensioners who settle in another EEA country are no longer members of the National Insurance Scheme. With a Norwegian state pension, you apply to Helfo for [form S1](https://www.helsenorge.no/en/health-rights-living-abroad/pensioners-in-the-eu-eea-and-switzerland/) and register it with EFKA for Greek care; an unregistered S1 gives no rights. While you hold an S1, you keep paying Norwegian National Insurance contributions.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you can apply by 31 October of that year; move later and it starts the following year (A.1192/2026). The treaty does not leave Norwegian pensions, rent or dividends to Norway alone, so they fall under the 7% too. On this reading of the treaty, both countries may tax them, so Norwegian tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). With 15% withheld in Norway, no Greek tax remains on your Norwegian pension, and the extra 8% is lost. 5B pays off mainly when most of your income is not Norwegian ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). The treaty does not leave Norwegian pensions, rent or dividends to Norway alone, so they fall under the 7% too. On this reading of the treaty, both countries may tax them, so Norwegian tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). With 15% withheld in Norway, no Greek tax remains on your Norwegian pension, and the extra 8% is lost. 5B pays off mainly when most of your income is not Norwegian ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 ## 7. Article 5C: the 50% exemption
 
@@ -120,4 +121,4 @@ Generally no. EU Regulation 883/2004 applies to Norway through the EEA Agreement
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of October 2026 (Norwegian Tax Act s. 10-70, Norway–Greece tax treaty 1988 (Law 1924/1991), EU Regulation 883/2004 via the EEA Agreement, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
+*Rules as of December 2026 (sources: Norwegian Tax Act s. 10-70, Norway–Greece tax treaty 1988 (Law 1924/1991), EU Regulation 883/2004 via the EEA Agreement, Greek Income Tax Code art. 5B/5C, A.1192/2026).*

@@ -2,7 +2,7 @@
 title: "Moving to Greece from Belgium: Tax and Setup Guide (2026)"
 description: "Moving from Belgium to Greece: ending Belgian residency, the new exit tax on financial assets, the 2004 treaty, pensions, social security and Greek setup."
 pubDate: 2026-10-24
-updatedDate: 2026-11-23
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -88,7 +88,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 - **Tax:** under treaty Article 18(2), pensions paid under Belgian social security legislation are taxed in Belgium. You declare them in Greece as well, and Greece credits the Belgian tax up to the Greek tax on them. Private and company pensions are taxed only in Greece.
 - **Payment:** the Federal Pensions Service [pays employee, self-employed and civil service pensions abroad](https://diplomatie.belgium.be/en/belgians-abroad/your-belgian-pension-abroad). Return the yearly certificate of life on time.
 - **Health:** with only a Belgian pension, you stay insured through Belgium and [register for Greek care with form S1](https://www.caami-hziv.fgov.be/system/files/documents/europa-F.pdf) from your Belgian health insurance fund.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Apply by 31 October of the year you want it for (A.1192/2026). Belgium keeps taxing statutory pensions; that Belgian tax is credited against the 7% up to the Greek tax on that income where the treaty lets the source country tax it (or there is no treaty), and any excess is not refunded (A.1192/2026, art. 5), so on those pensions 5B rarely saves anything and mainly pays off for private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Belgium keeps taxing statutory pensions; that Belgian tax is credited against the 7% up to the Greek tax on that income where the treaty lets the source country tax it (or there is no treaty), and any excess is not refunded (A.1192/2026, art. 5), so on those pensions 5B rarely saves anything and mainly pays off for private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 Child benefit is regional. In Flanders, the [Groeipakket usually ends](https://www.vlaanderen.be/vlaams-groeipakket/je-gezin-heeft-banden-buiten-vlaanderen) at the end of the month you move abroad, unless a parent keeps working in Flanders or receives a Belgian benefit; the other regions have their own funds.
 
@@ -122,4 +122,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of November 2026 (sources: CIR 92 art. 2 and 3; [FPS Finance: leaving Belgium](https://finance.belgium.be/en/private-individuals/international/leaving-belgium); Law of 6 April 2026 on the capital gains tax on financial assets and its Royal Decrees; [Belgium–Greece tax treaty of 25 May 2004](https://www.aade.gr/dl_assets/dos/Greece-Belgium.pdf), Law 3407/2005; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026; Law 5355/2026 art. 12).*
+*Rules as of December 2026 (sources: CIR 92 art. 2 and 3; [FPS Finance: leaving Belgium](https://finance.belgium.be/en/private-individuals/international/leaving-belgium); Law of 6 April 2026 on the capital gains tax on financial assets and its Royal Decrees; [Belgium–Greece tax treaty of 25 May 2004](https://www.aade.gr/dl_assets/dos/Greece-Belgium.pdf), Law 3407/2005; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026; Law 5355/2026 art. 12).*

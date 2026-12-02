@@ -2,13 +2,14 @@
 title: "Moving to Greece from Denmark: Tax and Setup Guide (2026)"
 description: "Moving from Denmark to Greece: ending full tax liability, exit tax on shares, the 1989 tax treaty, Danish pensions, social security and Greek setup."
 pubDate: 2026-10-27
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "When does my Danish full tax liability end if I move to Greece?"
     answer: "When you give up your home in Denmark: sell it, give notice on your rental, or let it for at least three years on a lease you cannot terminate. A home kept available keeps you fully taxable. Without one, six consecutive months in Denmark make you fully taxable again. If both countries claim you, the 1989 treaty decides, starting with your permanent home."
   - question: "Is there a tax treaty between Denmark and Greece?"
-    answer: "Yes. The convention signed in Copenhagen on 18 May 1989 has been in force since 18 January 1992 and applies from 1 January 1993, modified by the OECD multilateral instrument from 2022. Unlike its treaties with Spain and France, Denmark has not terminated it; it is in force as of October 2026."
+    answer: "Yes. The convention signed in Copenhagen on 18 May 1989 has been in force since 18 January 1992 and applies from 1 January 1993, modified by the OECD multilateral instrument from 2022. Unlike its treaties with Spain and France, Denmark has not terminated it; it is in force as of December 2026."
   - question: "Is my Danish pension taxed in Greece or in Denmark?"
     answer: "Folkepension and other Danish social security payments are taxed only in Denmark, and Denmark also taxes ATP (non-Danish nationals should confirm their ATP treatment with Skattestyrelsen). Labour-market, private and civil service pensions are taxed only in Denmark if you are a Danish national, and only in Greece if you are not."
   - question: "Do I stay in the Danish social security system if I freelance from Greece?"
@@ -35,7 +36,7 @@ You are fully taxable (fuldt skattepligtig) in Denmark while you have a home the
 
 Without a home, you become [fully taxable again](https://skat.dk/en-us/individuals/taxation-in-denmark/tax-liability) after **six consecutive months** in Denmark; short holiday trips abroad do not necessarily break the count.
 
-If you move abroad for more than six months, you [report the move](https://www.borger.dk/bolig-og-flytning/flytning_oversigt/udrejse-fra-danmark-i-mere-end-6-maaneder) to your municipality digitally before you leave; you do not need your Greek address yet. About a week after you are deregistered from the Folkeregister and have left, contact Skattestyrelsen: only it decides your tax liability. Keep a NemKonto, because refunds are paid only to it.
+If you move abroad for more than six months, you [report the move](https://www.borger.dk/bolig-og-flytning/flytning_oversigt/udrejse-fra-danmark-i-mere-end-6-maaneder) to your municipality digitally before you leave. About a week after you are deregistered from the Folkeregister and have left, contact Skattestyrelsen: only it decides your tax liability. Keep a NemKonto, because refunds are paid only to it.
 
 In Greece, you become [tax resident](/guides/tax-residency-greece-183-days/) with your main home or centre of life here, or after 183 days in 12 months. If both countries claim you, the treaty's tie-breaker decides, broadly along OECD lines: permanent home first, then centre of vital interests.
 
@@ -43,7 +44,7 @@ In Greece, you become [tax resident](/guides/tax-residency-greece-183-days/) wit
 
 If your shares have a market value of **DKK 100,000 or more** when your full liability ends, Denmark [taxes the gain as if you had sold them](https://skat.dk/borger/udlandsforhold/du-flytter-fra-danmark/skat-af-aktier-hvis-du-flytter-fra-danmark) on the day you leave (section 38 of the Share Gains Tax Act). All shares count towards the threshold. The rule normally applies only if you were taxable in Denmark for at least seven years in total.
 
-You can **defer the tax** without interest. Moving within the EU, no security is required. While a deferred balance remains, you file form 04.065 by 1 July every year; miss it and the tax falls due. Selling the shares triggers payment; dividends and loans from the company trigger repayments of the deferred balance. Crypto holdings are also treated as sold at market value on the day you leave; deferred tax on crypto carries interest, and at least 1/7 is payable each year.
+You can **defer the tax** without interest and, within the EU, without security. While a deferred balance remains, you file [form 04.065](https://skat.dk/en-us/individuals/shares-and-securities/tax-on-shares-if-you-leave-denmark) by 1 July every year; miss it and the tax falls due. Selling the shares triggers payment; dividends and loans from the company trigger repayments of the deferred balance. [Crypto holdings](https://skat.dk/borger/aktier-og-andre-vaerdipapirer/skat-paa-krypto-kend-reglerne-saa-du-undgaar-et-skattesmaek/hvis-du-flytter-til-og-fra-danmark) are also treated as sold at market value on the day you leave; deferred tax on crypto carries interest, and at least 1/7 is payable each year.
 
 If you close an enkeltmandsvirksomhed, you [deregister it on virk.dk](https://skat.dk/en-us/businesses/own-business/closing-your-business), file a final VAT return, tick "Virksomhedsophør" in your preliminary income assessment so B-tax stops, and report the result up to the closing date, including gains on assets you took out or sold. If you used the business tax scheme (virksomhedsordningen), profits saved in it are taxed as personal income when the business closes or your full liability ends; plan the timing with your adviser.
 
@@ -51,20 +52,20 @@ If you run a Danish ApS alone from Greece, its place of effective management, an
 
 ## 3. The 1989 tax treaty
 
-Denmark terminated its treaties with Spain and France in 2008–2009, but not the one with Greece. The convention signed in Copenhagen on 18 May 1989 ([BKI no. 41 of 1992](https://www.retsinformation.dk/eli/ltc/1992/41), ratified in Greece by Law 1986/1991) entered into force on 18 January 1992 and applies from 1 January 1993. Since 2022 it is modified by the OECD multilateral instrument. As of October 2026 it is in force.
+Denmark terminated its treaties with Spain and France in 2008–2009, but not the one with Greece. The convention signed in Copenhagen on 18 May 1989 ([BKI no. 41 of 1992](https://www.retsinformation.dk/eli/ltc/1992/41), ratified in Greece by [Law 1986/1991](https://www.aade.gr/sites/default/files/2017-03/FEK_DANIA.pdf)) entered into force on 18 January 1992 and applies from 1 January 1993. Both countries list it under the [OECD multilateral instrument](https://www.oecd.org/tax/treaties/beps-mli-position-denmark-instrument-deposit.pdf), which has modified it since 2022. As of December 2026 it is in force.
 
-Its pension article is unusual. Article 18 gives pensions to the country you live in, **unless you are a national of the paying country**: a Danish national's Danish pensions are then taxed only in Denmark. Social security payments are taxed only in the paying country.
+Its pension article is unusual. Article 18 gives pensions to the country you live in, **unless you are a national of the paying country**: a Danish national's Danish pensions are then taxed only in Denmark. Social security payments are taxed only in the paying country. Dividends from a Danish company may be taxed in Denmark at up to 18% (Article 10); gains on shares are taxed only where you live (Article 13(4)).
 
 ## 4. How your income is taxed
 
 | Income | Taxed in |
 |---|---|
-| Freelance work done from Greece | Greece, unless you keep a fixed base in Denmark or work there for more than 183 days in two consecutive calendar years |
+| Freelance work done from Greece | Greece, unless you keep a fixed base in Denmark or spend more than 183 days there in any two consecutive calendar years (Article 14) |
 | Employment | Greece for work done from Greece; Denmark also taxes days worked in Denmark |
 | Rent from Danish property | Denmark; Greece credits |
 | Folkepension and ATP | Denmark (non-Danish nationals: confirm ATP treatment with Skattestyrelsen) |
 | Labour-market, private and civil service pensions | Denmark only if you are a Danish national; otherwise Greece only |
-| Danish dividends | Denmark withholds 27%; you [reclaim the difference] down to 15% for holdings under 10%, or to the treaty's 18% for larger stakes such as your own ApS(https://skat.dk/en-us/businesses/companies-and-foundations/companies-and-foundations/declaring-and-paying-dividends-and-dividend-tax/claiming-refund-of-danish-dividend-tax); Greece credits only up to its own 5% dividend tax |
+| Danish dividends | Denmark withholds 27%; you [reclaim the difference](https://skat.dk/en-us/businesses/companies-and-foundations/companies-and-foundations/declaring-and-paying-dividends-and-dividend-tax/claiming-refund-of-danish-dividend-tax) down to 15% for holdings under 10%, or to the treaty's 18% for larger stakes such as your own ApS; Greece credits only up to its own 5% dividend tax |
 | Danish interest | Not taxed in Denmark; Greece |
 | Sale of Danish property | Denmark; Greece credits |
 | Gains on shares after the move | Greece; deferred Danish exit tax falls due on sale |
@@ -75,18 +76,18 @@ You close your enkeltmandsvirksomhed (CVR, VAT, B-tax), register as a sole trade
 
 - **Danish business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT; the Danish small-business VAT threshold no longer applies ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
 - **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA, from about €150 per month for new freelancers ([EFKA guide](/guides/efka-social-security-freelancers-greece/)). A [Danish A1](https://www.borger.dk/danskere-i-udlandet/Arbejde-i-udlandet/International-social-sikring) from Udbetaling Danmark, valid for up to two years, only helps for temporary work abroad or if you also work substantially in Denmark.
-- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Danish clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) halved only in your first year with business income.
+- **Greek routine:** VAT returns monthly for new businesses with simple books, quarterly only on request after 24 months (AADE A.1049/2025), myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Danish clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) on next year's tax (55%, 50% from tax year 2027 under Law 5355/2026, art. 12), halved in your first year with business income.
 
 Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/guides/freelancer-setup-greece/), [freelancer taxes 2026](/guides/freelancer-taxes-greece-2026/).
 
-**Employees** who keep a Danish contract and work permanently from Greece are taxed in Greece on those workdays and fall under EFKA, so the employer must register in Greece. Many switch to freelancing instead ([5C for EU remote workers](/guides/5c-for-eu-remote-workers/)).
+**Employees** who keep a Danish contract and work permanently from Greece are taxed in Greece on those workdays and fall under EFKA, so the employer must register in Greece ([remote employees of foreign employers](/guides/remote-employee-foreign-employer-greece/)). Many switch to freelancing instead ([5C for EU remote workers](/guides/5c-for-eu-remote-workers/)).
 
 ## 6. Retirees
 
 - **Tax:** folkepension and ATP stay taxable in Denmark, where you have [limited tax liability](https://skat.dk/en-us/individuals/pension-and-early-retirement/danish-pensions-if-you-move-abroad) and pay an average tax rate. Labour-market and private pensions follow Article 18: Denmark only if you are a Danish national, Greece only if you are not. Once full liability ends, you can apply with form 07.058 to stop Danish tax on your pension returns.
 - **Payment:** Udbetaling Danmark keeps paying folkepension when you [live in the EU](https://www.borger.dk/pension-og-efterloen/Dansk-pension-i-udlandet/International-pension-modtage). Report your Greek address, and answer the yearly life certificate (leveattest) by the deadline when asked, or payments stop.
 - **Health:** with a Danish public pension and once deregistered from the Folkeregister, and if you do not work in Greece, you apply to Udbetaling Danmark for [form S1](https://www.borger.dk/aeldre/Pensionist-i-udlandet-og-sygesikring) and take it to EFKA to register for Greek care. Your yellow sundhedskort stops working; with S1 you can order the blue EU card.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years, unless a tax treaty exempts it. Move by 2 July and you can apply by 31 October of that year; move later and it starts the following year (A.1192/2026). Income the treaty leaves to Denmark alone (folkepension and other social security payments, and for Danish nationals all their Danish pensions) is not taxed in Greece, so the 7% does not reach it. Where both countries may tax, such as Danish rent or dividends, Danish tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off mainly when most of your income is not Danish, or when you are not a Danish national and your labour-market pension is taxed only in Greece ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years, unless a tax treaty exempts it. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)). Income the treaty leaves to Denmark alone (folkepension and other social security payments, and for Danish nationals all their Danish pensions) is not taxed in Greece, so the 7% does not reach it. Where both countries may tax, such as Danish rent or dividends, Danish tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off mainly when most of your income is not Danish, or when you are not a Danish national and your labour-market pension is taxed only in Greece ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/), [pension tax for foreign retirees](/guides/greek-pension-tax-foreign-retirees/)).
 
 Børne- og ungeydelse requires you to be [fully taxable in Denmark](https://www.borger.dk/familie-og-boern/Familieydelser-oversigt/Boerne-ungeydelse) and the child to stay there, so it generally ends when the family moves. Tell Udbetaling Danmark straight away.
 
@@ -106,7 +107,7 @@ When you give up your home in Denmark: sell it, give notice on your rental, or l
 
 ### Is there a tax treaty between Denmark and Greece?
 
-Yes. The convention signed in Copenhagen on 18 May 1989 has been in force since 18 January 1992 and applies from 1 January 1993, modified by the OECD multilateral instrument from 2022. Unlike its treaties with Spain and France, Denmark has not terminated it; it is in force as of October 2026.
+Yes. The convention signed in Copenhagen on 18 May 1989 has been in force since 18 January 1992 and applies from 1 January 1993, modified by the OECD multilateral instrument from 2022. Unlike its treaties with Spain and France, Denmark has not terminated it; it is in force as of December 2026.
 
 ### Is my Danish pension taxed in Greece or in Denmark?
 
@@ -120,4 +121,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of October 2026 (Danish Withholding Tax Act ss. 1–2, Share Gains Tax Act s. 38, Denmark–Greece tax treaty 1989, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
+*Rules as of December 2026 (sources: [Skattestyrelsen: leaving Denmark](https://skat.dk/en-us/individuals/cross-border-tax-matters/leaving-denmark), [Danish pensions abroad](https://skat.dk/en-us/individuals/pension-and-early-retirement/danish-pensions-if-you-move-abroad), Danish Withholding Tax Act ss. 1–2, Share Gains Tax Act s. 38, [Denmark–Greece tax treaty 1989](https://www.aade.gr/sites/default/files/2017-03/FEK_DANIA.pdf), EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026, A.1049/2025, Law 5355/2026 art. 12).*

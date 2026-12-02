@@ -2,7 +2,7 @@
 title: "Moving to Greece from the US: Tax and Setup Guide (2026)"
 description: "Moving from the US to Greece: US filing abroad, FEIE vs foreign tax credit, FBAR, the 1950 treaty, Social Security, state tax and the Greek setup."
 pubDate: 2026-10-20
-updatedDate: 2026-11-27
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -93,7 +93,7 @@ You become [Greek tax resident](/guides/tax-residency-greece-183-days/) with you
 
 **Article 5C** exempts 50% of Greek employment or business income for seven years, if you were not Greek tax resident in 5 of the last 6 years and work for a Greek-based employer (or a Greek branch of a foreign company) or start business activity here ([how 5C works](/guides/50-percent-tax-break-article-5c/)). The move must come from a tax cooperation state; for the US that rests on the treaty's information exchange and the FATCA agreement, so confirm it when you apply.
 
-**Article 5B** taxes retirees' foreign income at 7% for 15 years, if you were not Greek tax resident in 5 of the last 6 years; apply by 31 October of the year you want it to start (A.1192/2026) ([7% flat tax guide](/guides/retiring-to-greece-7-percent-flat-tax/)).
+**Article 5B** taxes retirees' foreign income at 7% for 15 years, if you were not Greek tax resident in 5 of the last 6 years; apply by 31 October of the year you move (if you arrive by 2 July) or of the following year (A.1192/2026) ([7% flat tax guide](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 **The US catch.** The foreign tax credit only counts Greek tax actually paid. When 5C lowers Greek tax on foreign-source earnings, your US credit falls too, and the US may collect the difference. US-source pensions and Social Security are taxed by the US either way, so 5B mainly removes the Greek top-up. If you plan to own a Greek company (IKE), check the US side first: US owners of foreign companies usually face extra filings (Form 5471) and can owe US tax on company profits.
 
@@ -123,4 +123,4 @@ Generally yes, if you were not Greek tax resident in 5 of the last 6 years, work
 
 The 1950 treaty has no Social Security article. US citizens stay subject to US tax on up to 85% of benefits, and as a Greek tax resident you also declare them in Greece, which generally credits US tax on US-source income. How this works with the 7% retiree regime needs an individual check.
 
-*Rules as of November 2026 (sources: IRS Publication 54 and Rev. Proc. 2025-32; IRS comparison of Form 8938 and FBAR requirements; US–Greece income tax convention of 20 February 1950, in force 1953, Arts. XI, XIV and XVIII; US–Greece social security agreement of 1994; US–Greece FATCA agreement (Model 1A); California FTB Publication 1031; Greek Income Tax Code arts. 4, 5B and 5C; AADE decisions A.1049/2025 and A.1192/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 16).*
+*Rules as of December 2026 (sources: IRS Publication 54 and Rev. Proc. 2025-32; IRS comparison of Form 8938 and FBAR requirements; US–Greece income tax convention of 20 February 1950, in force 1953, Arts. XI, XIV and XVIII; US–Greece social security agreement of 1994; US–Greece FATCA agreement (Model 1A); California FTB Publication 1031; Greek Income Tax Code arts. 4, 5B and 5C; AADE decisions A.1049/2025 and A.1192/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 16).*

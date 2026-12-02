@@ -2,7 +2,7 @@
 title: "Foreign Pension Tax in Greece: Scale vs 7% (2026)"
 description: "How Greece taxes a foreign pension: the normal 9–44% scale, the 7% regime and treaty rules, with worked numbers, a break-even point and when 7% loses."
 pubDate: 2026-11-10
-updatedDate: 2026-11-24
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -23,7 +23,7 @@ Once you live in Greece, a foreign pension is taxed on the normal scale, at a fl
 ## The short answer
 
 - **Normal scale (2026):** 9% to 44%, minus a pension tax credit of up to €777. No solidarity contribution: it was abolished for all income from 2023.
-- **Article 5B:** 7% flat on all foreign income for 15 years, no tax credit, paid once a year in December.
+- **Article 5B:** 7% flat on all foreign income for 15 years, without the €777 pension tax credit, paid once a year in December.
 - **Break-even:** for a single pensioner, the 7% only wins above roughly **€14,100** of foreign pension a year.
 - **Treaty first:** private and state pensions are usually taxed in Greece; **government pensions** (German Beamte, UK civil service) usually stay in the paying country and are outside both the scale and the 7%.
 - **Foreign tax credit:** only where the treaty lets both countries tax, or there is no treaty; capped at the Greek tax.
@@ -64,7 +64,7 @@ One condition comes with the scale: spend 30% of your salary, pension and busine
 
 ## Step 3: the 7% regime
 
-Under Article 5B you pay 7% on all foreign-source income, once a year by the last working day of December, with no tax credit. Income a treaty taxes differently, such as a government pension taxable only abroad, is excluded; Greek income stays on the scale ([AADE decision A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 5). The regime runs for 15 tax years, and a revocation is final (art. 6).
+Under Article 5B you pay 7% on all foreign-source income, once a year by the last working day of December, without the €777 pension tax credit. Foreign tax is credited only where the treaty lets both countries tax, or there is no treaty (see below). Income a treaty taxes differently, such as a government pension taxable only abroad, is excluded; Greek income stays on the scale ([AADE decision A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 5). The regime runs for 15 tax years, and a revocation is final (art. 6).
 
 ## Worked examples
 
@@ -153,4 +153,4 @@ Yes. Under Article XII of the 1966 Germany–Greece treaty, statutory, company a
 
 Only where the treaty lets both countries tax the pension, or where there is no treaty. Then the foreign tax is credited against the Greek tax on that income, under the normal scale or the 7% regime, but never beyond the Greek tax; the excess is not refunded.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 5B, 9, 15 and 16, as amended by Law 5246/2025 and Law 5313/2026, art. 94; AADE decision A.1192/2026; Germany–Greece treaty of 1966, art. XII; UK–Greece convention of 25 June 1953, arts. VIII and X).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9, 15 and 16, as amended by Law 5246/2025 and Law 5313/2026, art. 94; AADE decision A.1192/2026; Germany–Greece treaty of 1966, art. XII; UK–Greece convention of 25 June 1953, arts. VIII and X).*

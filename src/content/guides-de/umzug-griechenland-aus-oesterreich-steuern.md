@@ -2,6 +2,7 @@
 title: "Umzug nach Griechenland aus Österreich: Steuern 2026"
 description: "Von Österreich nach Griechenland: Abmeldung, Ende der Steuerpflicht, Wegzugsbesteuerung, DBA 2007, Pension, SVS/EFKA und die Anmeldung in Griechenland."
 pubDate: 2026-11-27
+updatedDate: 2026-12-02
 category: "tax"
 translationOf: "moving-to-greece-from-austria-tax-guide"
 faq:
@@ -97,7 +98,7 @@ Behalten Sie Ihren österreichischen Vertrag und arbeiten dauerhaft aus Griechen
 - **Steuer:** Gesetzliche und private Pensionen werden in Griechenland besteuert. Die PVA behält Lohnsteuer ein, bis Sie eine von der griechischen Steuerbehörde bestätigte [Ansässigkeitsbescheinigung auf dem Formular ZS-QU1](https://pv.at/de/flipbooks/PV-504/flipbook.pdf) einreichen. Einmal im Jahr schicken Sie eine Lebensbestätigung.
 - **Beamtenpension:** Sie bleibt nach Art. 19 des Abkommens in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger.
 - **Krankenversicherung:** Wer nur eine österreichische Pension bezieht, bleibt über Österreich versichert und wird mit dem Formular S1 im griechischen System registriert; von der Pension wird ein Krankenversicherungsbeitrag abgezogen.
-- **Artikel 5B:** Wer eine ausländische Pension bezieht und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig war, zahlt 15 Jahre lang 7 % auf ausländische Einkünfte. Bei Umzug bis 2. Juli stellen Sie den Antrag bis 31. Oktober desselben Jahres; bei Umzug nach dem 2. Juli beginnt die Regelung im Folgejahr, mit Antrag bis 31. Oktober des Folgejahres ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)). Was das Abkommen allein Österreich zuweist, etwa Beamtenpensionen, erreicht die 7 % nicht. Ob 5B günstiger ist als die normale Skala von 9 bis 44 %, hängt von Ihrer Pension ab ([7 % Pauschalsteuer](/guides/retiring-to-greece-7-percent-flat-tax/), Englisch).
+- **Artikel 5B:** Wer eine ausländische Pension bezieht und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig war, zahlt 15 Jahre lang 7 % auf ausländische Einkünfte. Bei Umzug bis 2. Juli stellen Sie den Antrag bis 31. Oktober desselben Jahres oder des Folgejahres; bei Umzug nach dem 2. Juli bis 31. Oktober des Folgejahres ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)). Was das Abkommen allein Österreich zuweist, etwa Beamtenpensionen, erreicht die 7 % nicht. Ob 5B günstiger ist als die normale Skala von 9 bis 44 %, hängt von Ihrer Pension ab ([7 % Pauschalsteuer](/guides/retiring-to-greece-7-percent-flat-tax/), Englisch).
 
 ## 9. Artikel 5C: die 50-%-Befreiung
 
@@ -133,4 +134,4 @@ Nein. Nach der EU-Verordnung 883/2004 sind Sie dort versichert, wo Sie arbeiten.
 
 Ja, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren und entweder bei einem griechischen Arbeitgeber anfangen oder in Griechenland ein Einzelunternehmen anmelden. Inhaber eines Digital Nomad Visa sind nicht berechtigt.
 
-*Stand der Regeln: November 2026 (Quellen: EStG §§ 1, 6 Z 6 und 27 Abs. 6; Budgetmaßnahmengesetz 2026, BGBl. I Nr. 43/2026; Zweitwohnsitzverordnung; LStR 2002 Rz 13; DBA Österreich–Griechenland 2007, BGBl. III Nr. 16/2009; PVA-Information PV 504, Jänner 2026; EU-Verordnung 883/2004; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*
+*Stand der Regeln: Dezember 2026 (Quellen: EStG §§ 1, 6 Z 6 und 27 Abs. 6; Budgetmaßnahmengesetz 2026, BGBl. I Nr. 43/2026; Zweitwohnsitzverordnung; LStR 2002 Rz 13; DBA Österreich–Griechenland 2007, BGBl. III Nr. 16/2009; PVA-Information PV 504, Jänner 2026; EU-Verordnung 883/2004; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*

@@ -2,6 +2,7 @@
 title: "Moving to Greece from France: Tax and Setup Guide (2026)"
 description: "Moving from France to Greece: ending French tax residency, exit tax, the 2022 tax treaty, French pensions, social security and Greek setup."
 pubDate: 2026-10-29
+updatedDate: 2026-12-02
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -94,7 +95,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 
 - **Tax:** your CNAV state pension and private-sector pensions are taxed only in Greece. A civil servant's pension stays taxed only in France if you are a French national. The French tax office advises asking each pension body [which type of pension it pays](https://www.impots.gouv.fr/international-particulier/questions/comment-declarer-mes-traitements-salaires-et-pensions-et-comment) (private, social security or public) before applying the treaty.
 - **Health:** you request [form S1](https://www.cleiss.fr/particuliers/partir/retraite/ue-eee-suisse_4.html) from your basic pension fund (CNAV, CARSAT, MSA) or, for state civil and military pensions, from the Centre de gestion des retraites, ideally before you leave, and register it with EFKA for Greek care. With a French S1 and tax residence abroad, France deducts a health contribution of 3.2% on basic pensions and 4.2% on supplementary pensions (7.1% on self-employed pensions).
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you can apply by 31 October of that year; move later and it starts the following year (A.1192/2026). Your CNAV and private-sector pensions are taxed only in Greece, so they fall fully under the 7%, with no French tax to credit. Income the treaty leaves to France alone, such as a French national's public-service pension, falls outside the 7%. Where both countries may tax, such as French rent or dividends, French tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off most for private-sector retirees ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Your CNAV and private-sector pensions are taxed only in Greece, so they fall fully under the 7%, with no French tax to credit. Income the treaty leaves to France alone, such as a French national's public-service pension, falls outside the 7%. Where both countries may tax, such as French rent or dividends, French tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off most for private-sector retirees ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 ## 7. Article 5C: the 50% exemption
 
@@ -126,4 +127,4 @@ Generally no. Under EU Regulation 883/2004 you are insured where you work, so a 
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of October 2026 (CGI art. 4 B and 167 bis, France–Greece tax treaty 2022, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
+*Rules as of December 2026 (sources: CGI art. 4 B and 167 bis, France–Greece tax treaty 2022, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
