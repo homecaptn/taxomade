@@ -1,5 +1,5 @@
 ---
-title: "Moving to Greece from the UK: Tax, Residency and Setup Guide (2026)"
+title: "Moving to Greece from the UK: Tax and Setup Guide (2026)"
 description: "Moving from the UK to Greece: UK tax exit, the 1953 treaty, pensions, ISAs, National Insurance, visas and the Greek setup for freelancers and retirees."
 pubDate: 2026-10-14
 updatedDate: 2026-12-02

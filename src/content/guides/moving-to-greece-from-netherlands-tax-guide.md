@@ -1,5 +1,5 @@
 ---
-title: "Moving to Greece from the Netherlands: Tax and Setup Guide (2026)"
+title: "Moving to Greece from the Netherlands: Tax Guide (2026)"
 description: "Moving from the Netherlands to Greece: BRP deregistration, the M return, the 1981 treaty, AOW, pensions, exit tax and the Greek setup."
 pubDate: 2026-10-19
 updatedDate: 2026-12-02

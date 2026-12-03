@@ -1,8 +1,8 @@
 ---
-title: "Athens vs. Thessaloniki vs. Islands for Digital Nomads (2026)"
+title: "Athens vs Thessaloniki vs Islands for Digital Nomads (2026)"
 description: "Athens, Thessaloniki or Crete for remote work in 2026: rents per m², coworking, internet, transport, winters, and why your Greek taxes stay the same."
 pubDate: 2026-06-16
-updatedDate: 2026-11-22
+updatedDate: 2026-12-03
 category: "lifestyle"
 image: "/images/guides/athens_vs_islands_hero.png"
 faq:
@@ -52,7 +52,7 @@ Athens is where most digital nomads land first. It has the best infrastructure, 
 
 - **The vibe:** busy, gritty, historic, loud. Koukaki, Psyri, Pangrati and Exarcheia are the neighbourhoods where remote workers cluster; Kolonaki is the expensive one (about €14/m² in 2026).
 - **Internet:** fibre to the home is available across much of the centre from Cosmote, Nova and Vodafone, and 5G coverage is good. Speeds depend on the building, not the city, so check which providers serve the address before you sign. Greece's national median fixed download speed was about 72 Mbps at the end of 2025 ([Ookla data via DataReportal](https://datareportal.com/reports/digital-2026-greece)).
-- **Coworking:** plenty of choice. [Impact Hub Athens](https://athens.impacthub.net) in Psyri is the community-focused option with regular events; Stone Soup and The Cube Athens are two other established spaces. In 2026 a hot desk costs about **€90 to €200 per month**, a dedicated desk about €180 to €350 and a day pass **€10 to €25**, with central spaces at the top of the range ([overview, June 2026](https://claratravels.com/best-coworking-spaces-in-athens/)).
+- **Coworking:** plenty of choice. [Impact Hub Athens](https://athens.impacthub.net) in Psyri is the community-focused option with regular events; Stone Soup and The Cube Athens are two other established spaces. In 2026 a hot desk in an independent space costs about **€90 to €200 per month**, a dedicated desk about €180 to €350 and a day pass **€10 to €25** ([overview, June 2026](https://claratravels.com/best-coworking-spaces-in-athens/)). Business-centre chains such as Spaces and Regus list monthly coworking desks at roughly €190 to €400, before VAT ([workin.space listings](https://workin.space/en/greece/athens?d=month&t=coworking)).
 - **Transport:** three metro lines, including a direct line to the airport, plus trams and buses. Public transport is cheap; a monthly pass is in the tens of euros.
 - **Flights:** Athens International Airport (ATH) is the national hub with year-round connections across Europe and beyond, and every domestic island route starts here.
 - **Café culture:** you do not need a coworking space. Working from a café over a freddo espresso is normal, and nobody will move you on.
@@ -64,8 +64,8 @@ Greece's second city sits on the Thermaic Gulf in the north. It is smaller, flat
 - **The vibe:** more relaxed than Athens, more local, cultural. The waterfront promenade is the city's living room.
 - **Rent:** the cheapest of the three on average (€7.7/m² across the regional unit), though the historic centre (€11.4/m²) and the old waterfront (€14/m²) cost more than the Athens average (RE/MAX, 2026). Student demand pushes small flats up every September.
 - **Internet:** same providers and the same fibre rollout as Athens, concentrated in the centre and the eastern districts. Again: check the building.
-- **Coworking:** fewer spaces than Athens but enough. [coho – the coworking home](https://www.onecoworking.com/workspaces/day-pass-at-coho---the-coworking-home), just off the centre, listed day passes **from €19** in 2026; [ToWork](https://towork.gr/en) on Vasilissis Olgas offers hourly, daily and monthly plans. Monthly rates are quoted on request.
-- **Transport:** the [Thessaloniki Metro](https://ec.europa.eu/regional_policy/whats-new/panorama/2024/12/12-11-2024-stop-holding-your-breath-thessaloniki-metro-is-open_en) opened on 30 November 2024 with 13 stations through the centre; the line to Kalamaria followed on 27 August 2026. Most of the centre is walkable anyway.
+- **Coworking:** fewer spaces than Athens but enough. [coho – the coworking home](https://www.onecoworking.com/workspaces/day-pass-at-coho---the-coworking-home) on Napoleontos Zerva lists day passes **from €19**; [ToWork](https://towork.gr/en) on Vasilissis Olgas offers hourly, daily and monthly plans. Monthly rates are quoted on request.
+- **Transport:** the [Thessaloniki Metro](https://ec.europa.eu/regional_policy/whats-new/panorama/2024/12/12-11-2024-stop-holding-your-breath-thessaloniki-metro-is-open_en) opened on 30 November 2024 with 13 stations through the centre; the extension to Kalamaria added five stations on 27 August 2026. Most of the centre is walkable anyway.
 - **Flights:** Thessaloniki Airport (SKG) has year-round links to the main European hubs; many of the direct leisure routes are summer-only, so in winter you may connect through Athens.
 - **The catch (winter):** Thessaloniki gets cold, wet and grey from November to March, with the Vardaris wind coming down from the north. Bring a proper coat and budget for heating.
 
@@ -83,7 +83,7 @@ If your idea of Greece involves the sea, Crete and Rhodes are the two islands la
 People sometimes pick a city on the assumption that one is "better" for tax. There is no local income tax in Greece and no regional variation in the rules:
 
 - You generally become Greek tax resident after [more than 183 days in the country within any 12-month period](/guides/tax-residency-greece-183-days/) (Income Tax Code art. 4), whether those days are in Athens or on Crete.
-- Income tax, [EFKA](/guides/efka-social-security-freelancers-greece/), VAT and myDATA apply nationally. A freelancer in Thessaloniki files the same returns as one in Athens; see [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/).
+- Income tax, [EFKA](/guides/efka-social-security-freelancers-greece/), VAT and myDATA apply nationally. A freelancer in Thessaloniki files the same returns as one in Athens; see [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/) and the [tax deadlines calendar](/guides/greek-tax-deadlines-calendar-2026/).
 - The [Article 5C 50% tax break](/guides/50-percent-tax-break-article-5c/) depends on your tax history and on having a Greek job or business, not on your address. [Digital Nomad Visa holders](/guides/5c-vs-digital-nomad-visa/) are not eligible for it anywhere in Greece.
 - Everything is filed online through myAADE, so your accountant does not need to be in your city. At taxomade we prepare and file the registration, VAT returns and annual return remotely, from €89/month for [ongoing bookkeeping](/greece/ongoing-bookkeeping/), for clients in all three places.
 
@@ -115,4 +115,4 @@ Crete yes: Heraklion and Chania are real cities with coworking spaces and year-r
 
 No. Income tax, EFKA, VAT, the Article 5C tax break and the Digital Nomad Visa rules are national. You generally become Greek tax resident after more than 183 days in Greece within any 12-month period, wherever in Greece you live, and the same filings apply.
 
-*Rules as of November 2026 (sources: [Income Tax Code art. 4](https://www.taxheaven.gr/law/4172/2013/arthro/4) and [art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); rents from RE/MAX 2026 transaction data; internet speeds from Ookla via DataReportal (end of 2025); coworking prices are indicative 2026 ranges).*
+*Rules as of December 2026 (sources: [Income Tax Code art. 4](https://www.taxheaven.gr/law/4172/2013/arthro/4) and [art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); rents from RE/MAX Greece 2026 transaction data; internet speeds from Ookla via DataReportal (end of 2025); Thessaloniki Metro opening dates; coworking prices are indicative 2026 ranges from operator listings).*

@@ -2,7 +2,7 @@
 title: "Article 5C for Employees & Remote Workers (2026)"
 description: "Article 5C for employees: which employers qualify, remote jobs for foreign companies, payroll, public sector, the 2 July deadline and job changes."
 pubDate: 2026-07-02
-updatedDate: 2026-11-21
+updatedDate: 2026-12-03
 category: "tax"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
@@ -112,7 +112,7 @@ You apply after the move, in myAADE (Tax services → Income → "Application fo
 - **Employment is checked automatically** against ERGANI (for the public sector, the Interior Ministry's HR register, per A.1096/2026). If everything matches, the decision is immediate; otherwise the tax office decides within 60 days.
 - **Mandatory fields:** your foreign tax ID and your full last foreign address in Latin characters.
 - **Proof of non-residence** only for years Greek records do not already show, typically a tax residence certificate from your previous country (see [tax residency certificates](/guides/greek-tax-residency-certificate/)).
-- **Missing documents:** the office gives you 30 days. If the application is rejected for missing documents, you can still file them by 31 March of the following year and it is re-examined.
+- **Missing documents:** the office gives you 30 days. If the application is rejected for missing documents, you can still file them by 31 March of the year after the application and it is re-examined.
 - **Separate decisions** are issued per employer and per income category.
 
 An ERGANI mismatch (wrong start date or employer tax number, late declaration) sends the application to manual review, so ask HR to check the entry before you apply.
@@ -125,7 +125,7 @@ The seven years run from your first 5C year and cannot be extended. Within them 
 - **Second job:** you extend the application; the new decision covers only the years left.
 - **Job ends:** you keep the status if, within 12 months, you sign a new employment contract or start a sole proprietorship in Greece.
 - **No new activity within 12 months, or you move your tax residence abroad:** a cessation decision is issued and you are taxed under the normal rules from that tax year onward.
-- **Re-applying:** possible within the original seven-year window. If you stayed Greek tax resident in between, the prior-residence conditions are not re-examined.
+- **Re-applying:** possible at any time within the original seven-year window. If you stayed Greek tax resident in between, the prior-residence conditions are not re-examined; if you left, all conditions are checked again.
 
 Renewing a fixed-term contract with the same employer is not a change of position; the regime continues ([E.2029/2022](https://www.aade.gr/sites/default/files/2022-03/e2029_2022ada.pdf)).
 
@@ -163,4 +163,4 @@ A change of employer is notified to AADE through the online application and the 
 
 If you are moving to Greece with a job offer, or working remotely from here and unsure which route fits, taxomade checks your set-up, then prepares and files the application alongside your [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from €89/month. Message us on WhatsApp for a free check.
 
-*Rules as of November 2026 (sources: [Income Tax Code art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); Law 5222/2025, art. 206(7); AADE decision A.1087/2021 as amended by [A.1138/2025](https://aade.gr/sites/default/files/2025-10/a1138ada_0.pdf) and [A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026); [AADE 5C FAQ of 2 October 2025](https://aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf); circulars [E.2224/2021](https://www.aade.gr/sites/default/files/2021-12/e_2224_2021ada.pdf) and [E.2029/2022](https://www.aade.gr/sites/default/files/2022-03/e2029_2022ada.pdf); [e-EFKA circular 4/2026](https://www.taxheaven.gr/circulars/51989/egkyklios-e-efka-4-2026); Law 5246/2025).*
+*Rules as of December 2026 (sources: [Income Tax Code art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); Law 5222/2025, art. 206(7); AADE decision A.1087/2021 as amended by [A.1138/2025](https://aade.gr/sites/default/files/2025-10/a1138ada_0.pdf) and [A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026); [AADE 5C FAQ of 2 October 2025](https://aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf); circulars [E.2224/2021](https://www.aade.gr/sites/default/files/2021-12/e_2224_2021ada.pdf) and [E.2029/2022](https://www.aade.gr/sites/default/files/2022-03/e2029_2022ada.pdf); [e-EFKA circular 4/2026](https://www.taxheaven.gr/circulars/51989/egkyklios-e-efka-4-2026); Law 5246/2025).*
