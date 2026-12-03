@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Partner from '../components/Partner.astro';
+import PdfDownload from '../components/PdfDownload.astro';
 import { TAXOMADE } from '../data/site';
 const faq = [
   { q: 'Ab wann muss ich in Griechenland Steuern zahlen?', a: 'In der Regel, wenn Sie in Griechenland Ihren Lebensmittelpunkt haben oder sich mehr als 183 Tage im Jahr dort aufhalten. Dann sind Sie mit Ihrem weltweiten Einkommen in Griechenland steuerpflichtig. Das Doppelbesteuerungsabkommen mit Deutschland regelt, welches Land welches Einkommen besteuern darf.' },
@@ -29,6 +30,8 @@ const faq = [
     </tbody>
   </table>
   <p>Die richtige Reihenfolge zeigt unsere <a href="/checkliste/">Checkliste in 10 Schritten</a>.</p>
+
+  <PdfDownload />
 
   <h2>Bankkonto</h2>
   <p>Für ein griechisches Konto brauchen Sie Ausweis, AFM, Wohnsitznachweis und einen Nachweis über Einkommen oder Tätigkeit. Die Prüfung kann bei Ausländern einige Tage dauern. Ein Konto bei einer anderen EU-Bank funktioniert für viele Zahlungen ebenfalls, nicht aber immer für Behörden und Vermieter.</p>

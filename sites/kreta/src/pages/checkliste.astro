@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Partner from '../components/Partner.astro';
+import PdfDownload from '../components/PdfDownload.astro';
 import { TAXOMADE } from '../data/site';
 
 const faq = [
@@ -67,6 +68,8 @@ const faq = [
       <p>Ihr deutscher EU-Führerschein gilt in Griechenland weiter. Ein Auto mit deutschem Kennzeichen dürfen Sie aber nicht dauerhaft fahren: Wer seinen Wohnsitz nach Griechenland verlegt, muss das Fahrzeug innerhalb einer Frist ummelden und dafür Abgaben zahlen. Details: <a href="/leben/auto-fuehrerschein/">Auto & Führerschein</a>.</p>
     </li>
   </ol>
+
+  <PdfDownload />
 
   <Partner href={TAXOMADE.kreta} title="Auswandern nach Kreta: Steuern &amp; Anmeldung 2026">
     AFM, Anmeldung, Steuerpflicht, 50 % Steuervorteil und 7 % für Rentner erklärt taxomade ausführlich.
