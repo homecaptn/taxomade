@@ -31,7 +31,7 @@ const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
 const homeHref = isDe ? '/de/' : isEs ? '/es/' : '/';
 // Bookkeeping has its own DE/ES page; the other service links still point at the EN pages.
-const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
+const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/es/contabilidad-grecia/' : '/greece/ongoing-bookkeeping/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 ---
 <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
@@ -150,7 +150,7 @@ const t = (en, de, es) => (isDe ? de : isEs ? es : en);
     
     <!-- Partners -->
     <div class="border-t border-slate-100 py-8">
-      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">{t('Partners', 'Partner', 'Socios')}</h4>
+      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">{t('Partners', 'Partner', 'Colaboradores')}</h4>
       <div class="flex flex-wrap items-center gap-8 md:gap-12">
         <a href="/greece/health-insurance/" class="shrink-0 flex flex-col items-start opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label={t('BDAE – health insurance partner', 'BDAE – Partner für Krankenversicherung', 'BDAE – socio de seguro médico')}>
           <img src="/images/partners/bdae.svg" alt="BDAE" class="h-8 w-auto" width="120" height="32" loading="lazy" />

@@ -5,7 +5,7 @@ const es = lang === 'es';
 const currentPath = Astro.url.pathname;
 const homeHref = de ? '/de/' : es ? '/es/' : '/';
 // Bookkeeping has its own DE/ES page; AFM and 5C still point at the EN pages.
-const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
+const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/es/contabilidad-grecia/' : '/greece/ongoing-bookkeeping/';
 
 const navLinks = [
   { path: '/greece/tax-number-afm/', label: de ? 'Steuernummer (AFM)' : es ? 'Número fiscal (AFM)' : 'Tax Number (AFM)' },
