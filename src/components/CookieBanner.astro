@@ -1,18 +1,25 @@
 ---
+const { lang = 'en' } = Astro.props;
+const de = lang === 'de';
+const es = lang === 'es';
 ---
 <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-2xl z-50 transform translate-y-full transition-transform duration-500 hidden">
   <div class="max-w-7xl mx-auto px-4 py-6 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
     <div class="text-sm text-slate-600">
-      <p class="font-bold text-slate-900 mb-1">We value your privacy</p>
+      {de ? <><p class="font-bold text-slate-900 mb-1">Ihre Privatsphäre ist uns wichtig</p>
+      Wir verwenden Cookies, um Ihre Nutzung der Website zu verbessern, personalisierte Anzeigen oder Inhalte zu zeigen und unseren Traffic zu analysieren. Mit einem Klick auf „Alle akzeptieren“ stimmen Sie der Verwendung von Cookies zu. Mehr dazu in unserer <a href="/privacy/" class="text-blue-800 hover:underline font-medium">Datenschutzerklärung</a> (Englisch).
+      </> : es ? <><p class="font-bold text-slate-900 mb-1">Respetamos su privacidad</p>
+      Utilizamos cookies para mejorar su experiencia de navegación, mostrarle anuncios o contenidos personalizados y analizar nuestro tráfico. Al hacer clic en «Aceptar todas», usted acepta el uso de cookies. Consulte nuestra <a href="/privacy/" class="text-blue-800 hover:underline font-medium">política de privacidad</a> (en inglés).
+      </> : <><p class="font-bold text-slate-900 mb-1">We value your privacy</p>
       We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read our <a href="/privacy/" class="text-blue-800 hover:underline font-medium">Privacy Policy</a>.
-    </div>
+    </>}</div>
     <div class="flex flex-col sm:flex-row items-center gap-3 shrink-0 w-full sm:w-auto">
-      <button id="cookie-reject" class="w-full sm:w-auto px-5 py-2.5 text-sm font-bold rounded-lg text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-200">
+      <button id="cookie-reject" class="w-full sm:w-auto px-5 py-2.5 text-sm font-bold rounded-lg text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors border border-slate-200">{de ? 'Nur notwendige' : es ? 'Solo esenciales' : <>
         Essential Only
-      </button>
-      <button id="cookie-accept" class="w-full sm:w-auto px-5 py-2.5 text-sm font-bold rounded-lg text-white bg-slate-900 hover:bg-blue-800 transition-colors">
+      </>}</button>
+      <button id="cookie-accept" class="w-full sm:w-auto px-5 py-2.5 text-sm font-bold rounded-lg text-white bg-slate-900 hover:bg-blue-800 transition-colors">{de ? 'Alle akzeptieren' : es ? 'Aceptar todas' : <>
         Accept All
-      </button>
+      </>}</button>
     </div>
   </div>
 </div>

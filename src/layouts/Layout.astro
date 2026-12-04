@@ -112,11 +112,11 @@ const breadcrumbData = crumbs.length > 1 ? {
 		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5WLTNDR"
 		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<!-- End Google Tag Manager (noscript) -->
-		<Header />
+		<Header lang={lang} />
 		<main>
 			<slot />
 		</main>
 		<Footer lang={lang} alternates={alternates} />
-		<CookieBanner />
+		<CookieBanner lang={lang} />
 	</body>
 </html>

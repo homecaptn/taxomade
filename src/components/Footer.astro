@@ -29,16 +29,20 @@ const esHref = isEs ? path : (altFor('es') || '/es/');
 const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-200';
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
+const homeHref = isDe ? '/de/' : isEs ? '/es/' : '/';
+// Bookkeeping has its own DE/ES page; the other service links still point at the EN pages.
+const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
+const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 ---
 <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
       <!-- Logo column -->
       <div class="col-span-1">
-        <a href="/">
+        <a href={homeHref}>
           <img src="/logo.svg" alt="taxomade Logo" class="h-8 w-auto opacity-80 hover:opacity-100 transition-opacity mb-4" />
         </a>
-        <p class="text-sm text-slate-500 pr-4">The Tax Nomad Setup. Your reliable partner for remote worker relocation and tax compliance in Greece.</p>
+        <p class="text-sm text-slate-500 pr-4">{t('The Tax Nomad Setup. Your reliable partner for remote worker relocation and tax compliance in Greece.', 'The Tax Nomad Setup. Ihr verlässlicher Partner für Umzug und Steuerpflichten in Griechenland – speziell für Remote-Arbeiter.', 'The Tax Nomad Setup. Su socio de confianza para mudarse a Grecia como trabajador remoto y cumplir allí con sus obligaciones fiscales.')}</p>
 
         <!-- Social profiles -->
         <div class="flex items-center gap-4 mt-5">
@@ -104,33 +108,33 @@ const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
       
       <!-- Services -->
       <div>
-        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">Services</h4>
+        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Services', 'Leistungen', 'Servicios')}</h4>
         <ul class="space-y-3">
-          <li><a href="/greece/tax-number-afm/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Tax Number (AFM)</a></li>
-          <li><a href="/greece/50-percent-tax-break/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">50% Tax Break</a></li>
-          <li><a href="/greece/ongoing-bookkeeping/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Bookkeeping</a></li>
-          <li><a href="/greece/ongoing-bookkeeping/#companies" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Company Setup</a></li>
-          <li><a href="/greece/health-insurance/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Health Insurance</a></li>
-          <li><a href="/greece/digital-nomad-visa/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Digital Nomad Visa</a></li>
+          <li><a href="/greece/tax-number-afm/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Tax Number (AFM)', 'Steuernummer (AFM)', 'Número fiscal (AFM)')}</a></li>
+          <li><a href="/greece/50-percent-tax-break/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('50% Tax Break', '50-%-Steuervorteil', 'Reducción fiscal del 50 %')}</a></li>
+          <li><a href={bookkeepingHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Bookkeeping', 'Buchhaltung', 'Contabilidad')}</a></li>
+          <li><a href={`${bookkeepingHref}#companies`} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Company Setup', 'Firmengründung', 'Constitución de empresas')}</a></li>
+          <li><a href="/greece/health-insurance/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Health Insurance', 'Krankenversicherung', 'Seguro médico')}</a></li>
+          <li><a href="/greece/digital-nomad-visa/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Digital Nomad Visa', 'Digital-Nomad-Visum', 'Visado de nómada digital')}</a></li>
         </ul>
       </div>
 
       <!-- Resources -->
       <div>
-        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">Resources</h4>
+        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Resources', 'Ressourcen', 'Recursos')}</h4>
         <ul class="space-y-3">
-          <li><a href="/guides/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Knowledge Hub (Guides)</a></li>
-          <li><a href="/greece/5c-tax-calculator/" class="text-sm text-blue-600 font-medium hover:text-blue-800 transition-colors flex items-center">Article 5C Calculator <span class="ml-2 bg-blue-100 text-blue-800 text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded">New</span></a></li>
-          <li><a href="/editorial-standards/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Editorial standards</a></li>
-          <li><a href="/privacy/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Privacy Policy</a></li>
-          <li><a href="/terms/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Terms &amp; Conditions</a></li>
-          <li><a href="/imprint/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">Imprint</a></li>
+          <li><a href={isDe ? '/de/ratgeber/' : '/guides/'} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Knowledge Hub (Guides)', 'Ratgeber', 'Centro de guías (en inglés)')}</a></li>
+          <li><a href="/greece/5c-tax-calculator/" class="text-sm text-blue-600 font-medium hover:text-blue-800 transition-colors flex items-center">{t('Article 5C Calculator', 'Rechner Artikel 5C', 'Calculadora del artículo 5C')} <span class="ml-2 bg-blue-100 text-blue-800 text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded">{t('New', 'Neu', 'Nuevo')}</span></a></li>
+          <li><a href="/editorial-standards/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Editorial standards', 'Redaktionelle Standards', 'Normas editoriales')}</a></li>
+          <li><a href="/privacy/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Privacy Policy', 'Datenschutz', 'Política de privacidad')}</a></li>
+          <li><a href="/terms/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Terms & Conditions', 'AGB', 'Términos y condiciones')}</a></li>
+          <li><a href="/imprint/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Imprint', 'Impressum', 'Aviso legal')}</a></li>
         </ul>
       </div>
 
       <!-- Contact -->
       <div>
-        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">Contact</h4>
+        <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Contact', 'Kontakt', 'Contacto')}</h4>
         <div class="flex flex-col space-y-3 mb-8 md:mb-0">
           <a href="mailto:info@taxomade.com" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">info@taxomade.com</a>
           <a href="https://wa.me/491743426818" target="_blank" rel="noopener noreferrer" class="text-sm text-slate-600 hover:text-emerald-600 transition-colors flex items-center">
@@ -146,23 +150,25 @@ const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
     
     <!-- Partners -->
     <div class="border-t border-slate-100 py-8">
-      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">Partners</h4>
+      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">{t('Partners', 'Partner', 'Socios')}</h4>
       <div class="flex flex-wrap items-center gap-8 md:gap-12">
-        <a href="/greece/health-insurance/" class="shrink-0 flex flex-col items-start opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label="BDAE – health insurance partner">
+        <a href="/greece/health-insurance/" class="shrink-0 flex flex-col items-start opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label={t('BDAE – health insurance partner', 'BDAE – Partner für Krankenversicherung', 'BDAE – socio de seguro médico')}>
           <img src="/images/partners/bdae.svg" alt="BDAE" class="h-8 w-auto" width="120" height="32" loading="lazy" />
-          <span class="mt-1 text-[11px] text-slate-500">Health insurance partner – advice via BDAE</span>
+          <span class="mt-1 text-[11px] text-slate-500">{t('Health insurance partner – advice via BDAE', 'Partner für Krankenversicherung – Beratung über BDAE', 'Socio de seguro médico – asesoramiento a través de BDAE')}</span>
         </a>
-        <a href="https://www.xpatathens.com/living-in-athens/practical-information/retirement-in-greece/item/10631-retiring-to-greece-what-to-sort-out-in-your-first-year" target="_blank" rel="sponsored noopener" class="shrink-0 flex items-center gap-3 opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label="Read our article on XpatAthens">
+        <a href="https://www.xpatathens.com/living-in-athens/practical-information/retirement-in-greece/item/10631-retiring-to-greece-what-to-sort-out-in-your-first-year" target="_blank" rel="sponsored noopener" class="shrink-0 flex items-center gap-3 opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label={t('Read our article on XpatAthens', 'Unser Artikel auf XpatAthens (Englisch)', 'Nuestro artículo en XpatAthens (en inglés)')}>
           <img src="/images/partners/xpatathens.png" alt="XpatAthens" class="h-8 w-auto" width="90" height="32" loading="lazy" />
-          <span class="text-[11px] text-slate-500">Read our article on XpatAthens</span>
+          <span class="text-[11px] text-slate-500">{t('Read our article on XpatAthens', 'Unser Artikel auf XpatAthens (Englisch)', 'Nuestro artículo en XpatAthens (en inglés)')}</span>
         </a>
       </div>
     </div>
 
     <div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-start md:items-center text-xs text-slate-400 gap-4">
-      <p class="mb-2 md:mb-0 w-full text-justify leading-relaxed">
+      <p class="mb-2 md:mb-0 w-full text-justify leading-relaxed">{isEn ? <>
         &copy; {new Date().getFullYear()} taxomade&reg;. All rights reserved. taxomade is an independent private tax advisory and accounting practice, not a government authority or website. We provide professional advice, accounting and bookkeeping services, and administrative assistance with registrations and applications, carried out by our state-certified Greek accountants and licensed attorneys. Government identifiers such as tax numbers (AFM), permits and official approvals are issued exclusively by the competent Greek authorities; our fees cover professional advice, preparation and representation only.
-      </p>
+      </> : isDe ? <>&copy; {new Date().getFullYear()} taxomade&reg;. Alle Rechte vorbehalten. taxomade ist eine unabhängige private Steuerberatungs- und Buchhaltungskanzlei, keine Behörde und keine Website einer Behörde. Wir bieten fachliche Beratung, Buchhaltungsleistungen und administrative Unterstützung bei Registrierungen und Anträgen, ausgeführt von unseren staatlich zertifizierten griechischen Buchhaltern und zugelassenen Rechtsanwälten. Behördliche Kennungen wie Steuernummern (AFM), Genehmigungen und amtliche Bescheide werden ausschließlich von den zuständigen griechischen Behörden erteilt; unsere Honorare decken ausschließlich fachliche Beratung, Vorbereitung und Vertretung ab.
+        </> : <>&copy; {new Date().getFullYear()} taxomade&reg;. Todos los derechos reservados. taxomade es un despacho privado e independiente de asesoría fiscal y contabilidad, no un organismo público ni una web oficial. Ofrecemos asesoramiento profesional, servicios de contabilidad y asistencia administrativa con registros y solicitudes, a cargo de nuestros contables griegos con certificación oficial y abogados colegiados. Los identificadores oficiales, como el número fiscal (AFM), los permisos y las autorizaciones oficiales, los emiten exclusivamente las autoridades griegas competentes; nuestros honorarios cubren únicamente el asesoramiento profesional, la preparación y la representación.
+      </>}</p>
 
     </div>
   </div>

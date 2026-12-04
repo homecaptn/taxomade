@@ -2,6 +2,8 @@
 const { lang = 'en' } = Astro.props;
 const de = lang === 'de';
 const es = lang === 'es';
+// Bookkeeping has its own DE/ES page; other links still point at the EN pages.
+const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
 ---
 <section id="how-it-works" class="py-12 md:py-20 bg-white overflow-hidden border-b border-slate-100">
   <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -82,7 +84,7 @@ const es = lang === 'es';
             Monthly bookkeeping, myDATA and e-invoicing, VAT, EFKA and your annual tax return, handled by our state-certified accountant in English. From €89/month.
           </>}</p>
           <div class="w-full mt-auto flex justify-end">
-            <a href="/greece/ongoing-bookkeeping/" class="inline-flex items-center text-sm font-bold text-purple-700 hover:text-purple-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
+            <a href={bookkeepingHref} class="inline-flex items-center text-sm font-bold text-purple-700 hover:text-purple-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
               Learn more </>}<svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </a>
           </div>
@@ -104,7 +106,7 @@ const es = lang === 'es';
             Starting or running a Greek company? We advise on the right legal form, prepare the setup and take over double-entry books, VAT and annual accounts, in English.
           </>}</p>
           <div class="w-full mt-auto flex justify-end">
-            <a href="/greece/ongoing-bookkeeping/#companies" class="inline-flex items-center text-sm font-bold text-indigo-700 hover:text-indigo-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
+            <a href={`${bookkeepingHref}#companies`} class="inline-flex items-center text-sm font-bold text-indigo-700 hover:text-indigo-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
               Learn more </>}<svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </a>
           </div>
@@ -126,7 +128,7 @@ const es = lang === 'es';
             Employed by a company abroad? You usually only need your yearly Greek tax return. We prepare and file it, and get your tax clearance certificates when you need them.
           </>}</p>
           <div class="w-full mt-auto flex justify-end">
-            <a href="/greece/ongoing-bookkeeping/" class="inline-flex items-center text-sm font-bold text-sky-700 hover:text-sky-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
+            <a href={bookkeepingHref} class="inline-flex items-center text-sm font-bold text-sky-700 hover:text-sky-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
               Learn more </>}<svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </a>
           </div>
