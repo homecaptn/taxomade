@@ -2,7 +2,7 @@
 title: "Retiring to Greece: 7% Flat Tax Under Article 5B (2026)"
 description: "Greece's 7% flat tax for foreign pensioners as of 2026: who qualifies, the 31 October deadline, documents, payment, treaty pitfalls, residence and healthcare."
 pubDate: 2026-10-16
-updatedDate: 2026-11-24
+updatedDate: 2026-12-04
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -56,9 +56,9 @@ Not always. The normal scale comes with a pension tax credit of up to €777, th
 
 Article 94 of Law 5313/2026 and [AADE decision A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf) (AADE is the Greek tax authority) reworked the procedure; AADE summarised it in its [press release of 25 September 2026](https://www.aade.gr/sites/default/files/2026-09/d.t._25.09.2026.pdf).
 
-- **Application:** by **31 October** of the tax year you want the regime for, through myAADE (AADE's online portal, under "My Requests"), by post or courier, or in person. The competent office is KEFODE Attica or KEFODE Thessaloniki, depending on where you live.
-- **Which year:** if you moved your tax residence to Greece **on or before 2 July**, you can choose that year (apply by 31 October of that year) or the following year. If you moved **after 2 July**, only the following year.
-- **Documents:** proof of your pension from the foreign payer, and, for each of the previous years AADE has no record of, a tax residence certificate from your former country (or the treaty residence form, or a copy of your foreign tax assessment or return). Foreign public documents need an apostille or legalisation unless an exemption applies. Missing documents can follow until **30 November**; AADE decides by the last working day of December.
+- **Application:** by **31 October** of the tax year you want the regime for, through myAADE (AADE's online portal, under "My Requests"), by post or courier, or in person. The competent office is KEFODE Attica (Attica plus Kea, Kythnos, Andros and Milos) or KEFODE Thessaloniki (the rest of Greece).
+- **Which year:** if you moved your tax residence to Greece **on or before 2 July**, you can choose that year (apply by 31 October of that year) or the following year (apply by 31 October of the following year). If you moved **after 2 July**, only the following year, with the application due by 31 October of that following year.
+- **Documents:** proof of your pension from the foreign payer, and, for each of the previous years AADE has no record of, a tax residence certificate from your former country (or the treaty residence form, or a copy of your foreign tax assessment or return). Foreign public documents need an apostille or legalisation unless an exemption applies. Missing documents can follow until **30 November** of the year you apply in; AADE examines the application within 60 days and decides by the last working day of December at the latest.
 - **Duration:** the regime covers 15 tax years in total, starting with the year you apply for, and cannot be extended.
 - **Payment:** the 7% is paid **once a year by the last working day of December**. There are no instalments. If you miss the payment, you are out of the regime from that year on and taxed on your worldwide income under the normal rules.
 - **Leaving the regime:** you can revoke by 31 October of a tax year, but a revocation is final; you cannot come back in.
@@ -125,4 +125,4 @@ Once a year, in one payment, by the last working day of December. No instalments
 
 We check whether the 7% regime pays off in your case, prepare and file the Article 5B application and your annual Greek tax return, and handle the Greek side of the treaty paperwork, such as having your DT-Individual form certified by the Greek tax office. If you also earn income in Greece, see our [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Send us a message with your pension details for a free check.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 5B and 9, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 and AADE press release of 25 September 2026; JMD 225679/2024; UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9 and 16, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 and AADE press release of 25 September 2026; Migration Code (Law 5038/2023) and JMD 225679/2024; UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026).*

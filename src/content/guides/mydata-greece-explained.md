@@ -2,7 +2,7 @@
 title: "myDATA & E-Invoicing in Greece Explained (2026)"
 description: "myDATA and B2B e-invoicing in Greece explained: what to report, MARK numbers, timing, who must e-invoice from November 2026 and penalties."
 pubDate: 2026-11-01
-updatedDate: 2026-11-20
+updatedDate: 2026-12-04
 category: "bookkeeping"
 translationOf: "mydata-griechenland-erklaert"
 faq:
@@ -98,7 +98,7 @@ Under A.1138/2020 as currently in force ([taxheaven overview](https://www.taxhea
 
 </div>
 
-myDATA has no single annual deadline. It runs alongside your VAT return cycle, monthly or quarterly. For all dates in one place, see the [Greek tax deadlines calendar](/guides/greek-tax-deadlines-calendar-2026/).
+myDATA has no single annual deadline. It runs alongside your VAT return cycle. Freelancers with simple (single-entry) books who started before 2024 file quarterly. If you started on or after 1 January 2024, that cycle is monthly; quarterly filing is only possible on request once 24 months have passed since you started (AADE decision [A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)), not automatically. Details: our [VAT guide for freelancers](/guides/vat-freelancers-greece-foreign-clients/). For all dates in one place, see the [Greek tax deadlines calendar](/guides/greek-tax-deadlines-calendar-2026/).
 
 ## E-invoicing (B2B) in Greece
 
@@ -160,7 +160,7 @@ One small invoice issued the wrong way can cost more than a compliant setup, esp
 
 1. **Check your clients.** Any Greek or non-EU business clients put you in scope; public-sector clients already require e-invoices.
 2. **Choose a channel.** timologio for low volume, a certified provider for higher volume or software integration.
-3. **Check your declaration.** Filed by 12 November 2026 with a start date no later than 2 November? Then the transition applies; use it to test before February 2027. If not, issue every in-scope invoice through a provider or timologio from now on.
+3. **Check your declaration.** Was it filed by 12 November 2026 with a start date no later than 2 November? Then the transition applies until 31 January 2027; use it to test your setup. If not, every in-scope invoice must already go through a provider, timologio or myDATAapp.
 
 Greece isn't an outlier: Italy has required B2B e-invoicing since 2019 and Belgium since January 2026, and the EU's "VAT in the Digital Age" (ViDA) reforms are set to extend e-invoicing to cross-border B2B transactions from July 2030.
 
@@ -180,7 +180,7 @@ Missing e-invoices are penalised as invoices not issued at all ([penalties above
 
 Missing payroll, depreciation or year-end entries cost €250 (single-entry books) or €500 (double-entry books) per year and breach.
 
-These fines only apply from a start date the Finance Minister has to set by decision. We are not aware of any such decision as of November 2026, so they are law but not yet applied.
+These fines only apply from a start date the Finance Minister has to set by decision. We are not aware of any such decision as of December 2026, so they are law but not yet applied.
 
 The less visible cost is the gap itself: income AADE counts and expenses it won't accept.
 
@@ -228,4 +228,4 @@ In practice your accountant. Expense invoices from Greek suppliers are classifie
 
 AADE cannot assess your income lower than what myDATA shows, and expenses whose documents were not transmitted are not deductible. If a supplier fails to report an invoice, you as the recipient report the omission before your VAT return deadline.
 
-*Rules as of November 2026 (sources: Tax Procedure Code, Law 5104/2024, art. 16, 57 and 58, AADE decision A.1138/2020 as amended, joint decision A.1128/2025 as amended by A.1044/2026 and A.1197/2026, A.1112/2025, A.1129/2025, AADE circular E.2004/2026, AADE announcements of 17.02.2026 and 30.09.2026, aade.gr myDATA pages).*
+*Rules as of December 2026 (sources: Tax Procedure Code, Law 5104/2024, art. 16, 57, 58 and 83(48); AADE decision A.1138/2020 as amended; joint decision A.1128/2025 as amended by A.1044/2026 and A.1197/2026; A.1112/2025; A.1129/2025; AADE decision A.1049/2025; AADE circular E.2004/2026; AADE announcements of 17.02.2026 and 30.09.2026; aade.gr myDATA pages; taxheaven.gr).*
