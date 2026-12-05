@@ -30,8 +30,9 @@ const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs 
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
 const homeHref = isDe ? '/de/' : isEs ? '/es/' : '/';
-// Bookkeeping has its own DE/ES page; the other service links still point at the EN pages.
+// Bookkeeping has its own DE/ES page, 5C its own DE page; the other service links (and 5C on ES) still point at the EN pages.
 const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
+const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 ---
 <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
@@ -111,7 +112,7 @@ const t = (en, de, es) => (isDe ? de : isEs ? es : en);
         <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Services', 'Leistungen', 'Servicios')}</h4>
         <ul class="space-y-3">
           <li><a href="/greece/tax-number-afm/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Tax Number (AFM)', 'Steuernummer (AFM)', 'Número fiscal (AFM)')}</a></li>
-          <li><a href="/greece/50-percent-tax-break/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('50% Tax Break', '50-%-Steuervorteil', 'Reducción fiscal del 50 %')}</a></li>
+          <li><a href={taxBreakHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('50% Tax Break', '50-%-Steuervorteil', 'Reducción fiscal del 50 %')}</a></li>
           <li><a href={bookkeepingHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Bookkeeping', 'Buchhaltung', 'Contabilidad')}</a></li>
           <li><a href={`${bookkeepingHref}#companies`} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Company Setup', 'Firmengründung', 'Constitución de empresas')}</a></li>
           <li><a href="/greece/health-insurance/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Health Insurance', 'Krankenversicherung', 'Seguro médico')}</a></li>
