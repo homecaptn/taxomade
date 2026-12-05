@@ -2,7 +2,7 @@
 title: "Setting up as a Freelancer in Greece: The Complete Guide"
 description: "What a new freelancer in Greece must set up: AFM, EFKA from €150.46/month, myDATA, VAT and income tax for 2026, plus the yearly deadline calendar."
 pubDate: 2026-05-14
-updatedDate: 2026-11-19
+updatedDate: 2026-12-05
 category: "bookkeeping"
 translationOf: "selbststaendig-machen-griechenland"
 image: "/images/guides/freelancer_setup_hero.png"
@@ -130,4 +130,4 @@ For most freelancers, a sole proprietorship is simpler and cheaper. An IKE pays 
 
 At taxomade, we prepare and file your business start, VAT returns and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 per month, with myDATA included. Send us a message for a free check of your setup.
 
-*Rules as of November 2026 (sources: Income Tax Code art. 5C, 29 and 69, VAT Code art. 44a, Tax Procedure Code art. 53 as amended by Law 5301/2026, Law 4387/2016 art. 39, e-EFKA circulars 6/2026 and 14/2022, AADE decisions A.1011/2026, A.1049/2025 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 12, 14 and 31; Law 5297/2026 art. 249; deadlines are extended in some years).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5C, 15, 29 and 69 (scale under Law 5246/2025); VAT Code art. 44a; Tax Procedure Code art. 53 as amended by Law 5301/2026, art. 37; Law 4387/2016 art. 39; e-EFKA circulars 6/2026 and 14/2022; AADE decisions A.1011/2026, A.1049/2025 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 12, 14 and 31; Law 5297/2026 art. 249; gov.gr process catalogue (mitos.gov.gr) on EFKA registration; deadlines are extended in some years).*

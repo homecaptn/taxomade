@@ -2,7 +2,7 @@
 title: "Cost of Living in Greece for Remote Workers (2026)"
 description: "Monthly costs for remote workers in Greece in 2026: rent, food, utilities, transport, health insurance, EFKA and income tax, with realistic ranges."
 pubDate: 2026-06-05
-updatedDate: 2026-11-25
+updatedDate: 2026-12-05
 category: "lifestyle"
 image: "/images/guides/cost_of_living_hero.png"
 faq:
@@ -34,7 +34,7 @@ Expect your costs to fall between **€1,200 and €2,300 per month** all-in. Ar
 
 ### 1. Accommodation: €600 to €1,000
 
-Housing is your biggest variable. Unfurnished local leases run roughly €450 to €650 in 2026 (Thessaloniki or outside the Athens centre at the low end, central Athens around €600 and up; Spitogatos put average asking rents in central Athens and central Thessaloniki at about €12 per m² in Q2 2026), but most remote workers look for furnished, move-in-ready apartments via Airbnb, Spotahome or local agents.
+Housing is your biggest variable. Unfurnished local leases run roughly €450 to €650 in 2026 (Thessaloniki or outside the Athens centre at the low end, central Athens around €600 and up; Spitogatos put the average asking rent in central Athens at €12.2 per m² in Q3 2026), but most remote workers look for furnished, move-in-ready apartments via Airbnb, Spotahome or local agents.
 
 - In Athens, Crete or Thessaloniki, expect **€600 to €1,000** for a modern, furnished one-bedroom in a good neighbourhood.
 - Tourist hotspots like Mykonos or Santorini demand €1,300 and more and are heavily inflated in summer.
@@ -109,4 +109,4 @@ If you register as a freelancer (sole proprietor) in Greece, yes. New freelancer
 
 Greece offers good value, especially outside the tourist islands. Budget around €1,500 a month in Athens or Thessaloniki for a comfortable life; with a furnished flat, coworking and EFKA, plan closer to €2,000. If you are registering a business here, our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) costs from €89/month, with myDATA, VAT returns and the annual tax return included, so the tax side of your budget is a fixed number too.
 
-*Rules as of November 2026 (sources: EFKA circular 6/2026; Income Tax Code arts. 5C and 69; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 12; OASA fare decision 80212/2026 (ΦΕΚ Β' 3005/28.05.2026); Spitogatos asking-rent data Q2 2026; prices are indicative 2026 ranges).*
+*Rules as of December 2026 (sources: e-EFKA circular 6/2026; Income Tax Code arts. 5C and 69; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 12; OASA fare decision 80212/2026 (ΦΕΚ Β' 3005/28.05.2026); Spitogatos asking-price report Q3 2026; living-cost, coworking and insurance prices are indicative 2026 ranges).*

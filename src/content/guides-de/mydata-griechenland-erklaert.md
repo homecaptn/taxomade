@@ -2,6 +2,7 @@
 title: "myDATA und E-Rechnung in Griechenland erklärt (2026)"
 description: "myDATA und B2B-E-Rechnung in Griechenland: was gemeldet wird, die MARK-Nummer, Fristen, wer ab 2. November 2026 E-Rechnungen stellen muss, Bußgelder."
 pubDate: 2026-11-24
+updatedDate: 2026-12-05
 category: "bookkeeping"
 translationOf: "mydata-greece-explained"
 faq:
@@ -91,7 +92,7 @@ Nach A.1138/2020 in der aktuellen Fassung ([Überblick taxheaven](https://www.ta
 
 </div>
 
-Eine einzige Jahresfrist gibt es bei myDATA also nicht. Die Plattform läuft im Takt Ihrer Umsatzsteuererklärungen. Wer seit dem 1. Januar 2024 mit einfacher Buchführung selbstständig ist, gibt die Umsatzsteuer **monatlich** ab und kann erst nach 24 Monaten auf Antrag zur vierteljährlichen Abgabe wechseln (AADE-Entscheidung A.1049/2025); bei doppelter Buchführung ist die Abgabe immer monatlich. Alle Termine an einem Ort: [Steuerfristen in Griechenland](/de/ratgeber/steuerfristen-griechenland-2026/).
+Eine einzige Jahresfrist gibt es bei myDATA also nicht. Die Plattform läuft im Takt Ihrer Umsatzsteuererklärungen. Wer sich am oder nach dem 1. Januar 2024 mit einfacher Buchführung selbstständig gemacht hat, gibt die Umsatzsteuer **monatlich** ab. Zur vierteljährlichen Abgabe kann man frühestens nach 24 Monaten Tätigkeit wechseln, und nur auf Antrag über myAADE, nicht automatisch (AADE-Entscheidung [A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Wer mit einfacher Buchführung schon vor 2024 begonnen hat, gibt weiterhin vierteljährlich ab, kann aber auf monatlich umstellen; bei doppelter Buchführung ist die Abgabe immer monatlich. Alle Termine an einem Ort: [Steuerfristen in Griechenland](/de/ratgeber/steuerfristen-griechenland-2026/).
 
 ## E-Rechnung (B2B) in Griechenland
 
@@ -149,7 +150,7 @@ Eine einzige falsch ausgestellte Rechnung kann also mehr kosten als eine konform
 
 1. **Kunden prüfen:** Griechische Geschäftskunden oder Unternehmen außerhalb der EU bringen Sie in die Pflicht; für öffentliche Auftraggeber gilt sie schon.
 2. **Kanal wählen:** timologio bei wenigen Rechnungen, ein zugelassener Anbieter bei mehr Volumen oder Softwareanbindung.
-3. **Meldung prüfen:** Bis 12. November 2026 eingereicht, mit Startdatum spätestens 2. November? Dann gilt die Übergangszeit, nutzen Sie sie bis Ende Januar 2027 zum Testen. Wenn nicht, stellen Sie jede betroffene Rechnung ab sofort über einen Anbieter oder timologio aus.
+3. **Meldung prüfen:** Wurde sie bis 12. November 2026 eingereicht, mit Startdatum spätestens 2. November? Dann gilt die Übergangszeit bis 31. Januar 2027; nutzen Sie sie zum Testen. Wenn nicht, muss jede betroffene Rechnung schon jetzt über einen Anbieter, timologio oder myDATAapp laufen.
 
 ## Häufige Fehler bei myDATA
 
@@ -165,7 +166,7 @@ Eine einzige falsch ausgestellte Rechnung kann also mehr kosten als eine konform
 
 Fehlende E-Rechnungen werden wie nicht ausgestellte Rechnungen bestraft ([siehe oben](#bußgelder-bei-fehlender-e-rechnung)). Für Rechnungen, die zwar ausgestellt, aber nie an myDATA übermittelt wurden, gilt [Art. 58 des Steuerverfahrensgesetzes](https://www.taxheaven.gr/law/5104/2024/arthro/58): 10 % des Nettowerts jeder fehlenden Rechnung, höchstens 250 € pro Tag, und die Hälfte bei verspäteter Übermittlung. Fehlende Lohn-, Abschreibungs- oder Abschlussbuchungen kosten 250 € (einfache Buchführung) oder 500 € (doppelte Buchführung) je Jahr und Verstoß.
 
-Diese Bußgelder gelten erst ab einem Datum, das der Finanzminister per Entscheidung festlegen muss. Eine solche Entscheidung ist uns mit Stand November 2026 nicht bekannt. Die Bußgelder stehen also im Gesetz, werden aber noch nicht angewendet. Die weniger sichtbaren Kosten sind die Lücke selbst: Einnahmen, die die AADE zählt, und Ausgaben, die sie nicht anerkennt.
+Diese Bußgelder gelten erst ab einem Datum, das der Finanzminister per Entscheidung festlegen muss. Eine solche Entscheidung ist uns mit Stand Dezember 2026 nicht bekannt. Die Bußgelder stehen also im Gesetz, werden aber noch nicht angewendet. Die weniger sichtbaren Kosten sind die Lücke selbst: Einnahmen, die die AADE zählt, und Ausgaben, die sie nicht anerkennt.
 
 ## Häufige Fragen
 
@@ -199,4 +200,4 @@ Für die meisten Selbstständigen macht myDATA wenig Arbeit, wenn alles richtig 
 
 Bei taxomade richten wir Ihnen einen konformen E-Rechnungskanal ein und erstellen und übermitteln die nötigen Meldungen. Wir ordnen Ihre Ausgaben in myDATA zu und erstellen und übermitteln Ihre Umsatzsteuererklärungen und die jährliche Steuererklärung. All das ist Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) ab 89 €/Monat, myDATA inklusive. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen Ihre myDATA-Einrichtung kostenlos.
 
-*Stand der Regeln: November 2026 (Quellen: Steuerverfahrensgesetz, Gesetz 5104/2024, Art. 16, 57 und 58; AADE-Entscheidung A.1138/2020 in geänderter Fassung; gemeinsame Entscheidung A.1128/2025, geändert durch A.1044/2026 und A.1197/2026; A.1112/2025; A.1129/2025; A.1049/2025; AADE-Rundschreiben E.2004/2026; AADE-Mitteilungen vom 17.02.2026 und 30.09.2026; myDATA-Seiten auf aade.gr).*
+*Stand der Regeln: Dezember 2026 (Quellen: Steuerverfahrensgesetz, Gesetz 5104/2024, Art. 16, 57, 58 und 83(48); AADE-Entscheidung A.1138/2020 in geänderter Fassung; gemeinsame Entscheidung A.1128/2025, geändert durch A.1044/2026 und A.1197/2026; A.1112/2025; A.1129/2025; AADE-Entscheidung A.1049/2025; AADE-Rundschreiben E.2004/2026; AADE-Mitteilungen vom 17.02.2026 und 30.09.2026; myDATA-Seiten auf aade.gr; taxheaven.gr).*
