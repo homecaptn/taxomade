@@ -6,7 +6,8 @@ const de = lang === 'de';
 const es = lang === 'es';
 const locale = de ? 'de-DE' : es ? 'es-ES' : null;
 // Initial values (income €60,000), formatted like the localized client-side output
-const cur = (n) => new Intl.NumberFormat(locale || 'en-IE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);
+// useGrouping 'always': es-ES would otherwise print 4-digit amounts without a separator (5500 € next to 16.700 €)
+const cur = (n) => new Intl.NumberFormat(locale || 'en-IE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' }).format(n);
 const pct = (s) => s.replace('.', ',') + '\u00a0%';
 const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax5c: cur(5500), rate5c: pct('9.2'), net5c: cur(54500), savings: '+' + cur(11200), savings7: cur(78400) };
 ---
@@ -17,7 +18,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
   <div class="p-6 md:p-10 relative z-10">
     <div class="text-center mb-8">
       <h3 class="text-2xl md:text-3xl font-bold text-slate-900 mb-3">{de ? <>Berechnen Sie Ihre Steuerersparnis mit 5C</> : es ? <>Calcula tu ahorro fiscal con el 5C</> : <>Calculate Your 5C Tax Savings</>}</h3>
-      <p class="text-slate-600">{de ? <>Sehen Sie genau, wie viel Sie pro Jahr sparen können, wenn Sie Ihren steuerlichen Wohnsitz mit Artikel 5C nach Griechenland verlegen.</> : es ? <>Descubre exactamente cuánto puedes ahorrar al año si trasladas tu residencia fiscal a Grecia con el artículo 5C.</> : <>See exactly how much you can save per year by moving your tax residency to Greece under Article 5C.</>}</p>
+      <p class="text-slate-600">{de ? <>Sehen Sie genau, wie viel Sie pro Jahr sparen können, wenn Sie Ihren steuerlichen Wohnsitz nach Griechenland verlegen und Artikel 5C nutzen.</> : es ? <>Descubre exactamente cuánto puedes ahorrar al año si trasladas tu residencia fiscal a Grecia y te acoges al artículo 5C.</> : <>See exactly how much you can save per year by moving your tax residency to Greece under Article 5C.</>}</p>
     </div>
 
     <div class="max-w-xl mx-auto">
@@ -80,7 +81,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
       <div class="bg-emerald-50 border border-emerald-100 rounded-xl p-6 text-center mb-8">
         <p class="text-sm font-bold text-emerald-800 uppercase tracking-wider mb-2">{de ? <>Ihre jährliche Ersparnis</> : es ? <>Tu ahorro anual</> : <>Your Annual Savings</>}</p>
         <div class="text-4xl font-black text-emerald-600 mb-2" id="savings-amount">{locale ? init.savings : <>+€11,200</>}</div>
-        <p class="text-emerald-700 text-sm">{de ? <>Das sind <span id="savings-7years" class="font-bold">{init.savings7}</span> über die vollen 7 Jahre der Regelung!</> : es ? <>¡Son <span id="savings-7years" class="font-bold">{init.savings7}</span> en los 7 años completos del régimen!</> : <>That's <span id="savings-7years" class="font-bold">€78,400</span> over the full 7-year period of the scheme!</>}</p>
+        <p class="text-emerald-700 text-sm">{de ? <>Über die gesamte Laufzeit von 7 Jahren sind das <span id="savings-7years" class="font-bold">{init.savings7}</span>!</> : es ? <>¡Eso son <span id="savings-7years" class="font-bold">{init.savings7}</span> en total durante los 7 años del régimen!</> : <>That's <span id="savings-7years" class="font-bold">€78,400</span> over the full 7-year period of the scheme!</>}</p>
       </div>
 
       <div class="text-center">
@@ -88,7 +89,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
           Book a Call to Claim Your Tax Break
           </>}<svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
         </a>
-        <p class="text-xs text-slate-400 mt-4 px-4">{de ? <>*Hinweis: Dieser Rechner liefert eine Schätzung auf Basis der regulären progressiven Einkommensteuertarife in Griechenland (2026). Beiträge zur Sozialversicherung (EFKA) und Betriebsausgaben sind nicht berücksichtigt, da sie von Ihrer individuellen Situation abhängen.</> : es ? <>*Aviso: esta calculadora ofrece una estimación basada en los tramos progresivos generales del impuesto sobre la renta en Grecia (2026). No incluye las cotizaciones a la seguridad social (EFKA) ni los gastos de la actividad, que varían según la situación de cada persona.</> : <>
+        <p class="text-xs text-slate-400 mt-4 px-4">{de ? <>*Hinweis: Dieser Rechner liefert eine Schätzung auf Basis des regulären progressiven Einkommensteuertarifs in Griechenland (2026). Beiträge zur Sozialversicherung (EFKA) und Betriebsausgaben sind nicht berücksichtigt, da sie von Ihrer individuellen Situation abhängen.</> : es ? <>*Aviso: esta calculadora ofrece una estimación basada en los tramos progresivos generales del impuesto sobre la renta en Grecia (2026). No incluye las cotizaciones a la seguridad social (EFKA) ni los gastos de la actividad, que varían según la situación de cada persona.</> : <>
           *Disclaimer: This calculator provides an estimate based on the standard Greek progressive income tax brackets (2026). It does not include social security (EFKA) contributions or business expenses, which vary by individual setup.
         </>}</p>
       </div>
@@ -99,7 +100,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
     // DE/ES: the calculation script below writes English-formatted results (€16,700 / 27.8%).
     // Rewrite them in the local number format right after each update; the numbers stay the same.
     (() => {
-      const nf = new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+      const nf = new Intl.NumberFormat(locale, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' });
       const ids = ['standard-tax', 'standard-rate', 'standard-net', '5c-tax', '5c-rate', '5c-net', 'savings-amount', 'savings-7years'];
       const localize = (el) => {
         const t = el.textContent.trim();
