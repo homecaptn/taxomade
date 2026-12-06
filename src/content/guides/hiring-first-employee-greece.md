@@ -2,7 +2,7 @@
 title: "Hiring Your First Employee in Greece 2026: Costs & ERGANI"
 description: "What it really costs to hire your first employee in Greece in 2026: employer EFKA, 14 salaries, ERGANI II, the digital work card and a worked example."
 pubDate: 2026-10-15
-updatedDate: 2026-11-26
+updatedDate: 2026-12-06
 category: "bookkeeping"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
@@ -23,13 +23,13 @@ Your first hire in Greece is a bigger step than it looks from abroad. The salary
 - **Cost:** budget about **17 times the monthly gross** per year. €1,500 gross a month costs roughly €25,600 a year.
 - **Why:** 14 salaries (Christmas bonus, Easter bonus, leave allowance) plus **21.79% employer EFKA** on each. The employee pays 13.37%.
 - **Minimum wage:** €920 gross a month since 1 April 2026.
-- **Before day one:** employer registration with e-EFKA, then the hiring declaration in **ERGANI II** before the first working hour.
+- **Before day one:** employer registration with e-EFKA (automatic for an IKE), then the hiring declaration in **ERGANI II** before the first working hour.
 - **Digital work card:** mandatory for consulting, advertising and other office businesses from 16 November 2026.
 - **First 12 months:** termination without notice or severance; probation up to six months.
 
 ## 1. Register as an employer
 
-**Sole proprietor:** you register yourself as an employer on e-EFKA through gov.gr and receive an employer number (AME, ΑΜΕ). It is online only, free, and asks for each employee's AFM (tax number), AMKA (social security number), specialty and start date. You need to be registered with AADE and insured with [EFKA](/guides/efka-social-security-freelancers-greece/) yourself first. Details on the setup are in [how to register as a freelancer in Greece](/guides/freelancer-setup-greece/).
+**Sole proprietor:** you register yourself as an employer on e-EFKA through gov.gr and receive an employer number (AME, ΑΜΕ). It is online and free. Your business has to be registered with AADE first, and you are insured with [EFKA](/guides/efka-social-security-freelancers-greece/) as self-employed yourself. Details on the setup are in [how to register as a freelancer in Greece](/guides/freelancer-setup-greece/).
 
 **IKE:** a company formed through the GEMI one-stop-shop gets its employer number automatically at incorporation. Note that the IKE's administrator is insured as self-employed, not as an employee; your first hire is usually the first person on the company's payroll. The company side is covered in [setting up an IKE](/guides/ike-greece-setup-annual-costs/).
 
@@ -37,7 +37,7 @@ Your first hire in Greece is a bigger step than it looks from abroad. The salary
 
 ERGANI II, the Ministry of Labour's employment register, has been fully live since 16 February 2026. Three rules matter for a first hire:
 
-- **Hiring declaration before work starts.** The digital hiring declaration (which replaced the old E3 form) is filed before the employee's first working hour and includes the main terms of employment. The employee is notified and can accept or reject the main terms in MyErgani, the employee's ERGANI app. A trial day without it counts as undeclared work.
+- **Hiring declaration before work starts.** The digital hiring declaration (which replaced the old E3 form) is filed before the employee's first working hour and includes the main terms of employment. The employee is notified and confirms it digitally in MyErgani, the employee's ERGANI app, before starting; if they do nothing by the deadline, the declaration goes through automatically. A trial day without it counts as undeclared work.
 - **Changes on file.** Later changes to the terms, including salary changes, are declared in ERGANI II with a separate change declaration.
 - **Terminations** are declared in ERGANI II as well, including the end of a probation period.
 
@@ -135,4 +135,4 @@ During the first 12 months of an open-ended contract, the employer can terminate
 
 We prepare and file the employer registration where needed, the ERGANI II declarations, monthly payroll, the APD and withholding returns, alongside your [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Bookkeeping for a sole proprietor starts from €89/month; IKE bookkeeping and payroll are priced on request. Send us a message before your first hire, not after it.
 
-*Rules as of November 2026 (sources: Joint Ministerial Decision 8934/2026 (ΦΕΚ Β' 1759/27.03.2026), Law 5053/2023, Law 5239/2025, Law 5246/2025, Law 5275/2026, e-EFKA circular 4/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 21; the 2027 minimum wage is not yet set, and the worked example is simplified).*
+*Rules as of December 2026 (sources: Joint Ministerial Decision 8934/2026 (ΦΕΚ Β' 1759/27.03.2026), Ministerial Decision 4364/2026 on ERGANI II (ΦΕΚ Β' 759/13.02.2026), Ministry of Labour circular 25291/23.09.2026 on the digital work card, Law 4554/2018, Law 5053/2023, Law 5239/2025, Law 5246/2025, Law 5275/2026, e-EFKA circular 4/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 21; the 2027 minimum wage is not yet set, and the worked example is simplified).*

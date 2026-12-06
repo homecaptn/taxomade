@@ -2,7 +2,7 @@
 title: "Greek IKE vs Cyprus Ltd vs UAE Company 2026: Tax Compared"
 description: "Greek IKE, Cyprus Ltd or UAE company in 2026? Corporate tax, dividends, substance, audit and VAT compared, and why living in Greece changes the answer."
 pubDate: 2026-11-03
-updatedDate: 2026-11-26
+updatedDate: 2026-12-06
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -26,7 +26,7 @@ Founders comparing a Greek IKE, a Cyprus Ltd and a UAE company usually start wit
 - **Dividends to you as a Greek resident:** taxed in Greece at **5%**, whichever country the company is in.
 - **Substance:** a Cyprus or UAE company has to be genuinely managed there. If you run it from your desk in Athens, Greece can treat it as a Greek tax resident.
 - **CFC rules:** Article 66 of the Greek Income Tax Code can tax a controlled foreign company's passive income in your hands, even if nothing is paid out.
-- **Audit:** required in Cyprus, where small companies can opt for a lighter statutory review; in the UAE, required for corporate tax for qualifying free zone companies and above AED 50 million revenue, and many licences ask for audited accounts anyway; usually not for a small IKE.
+- **Audit:** usually not needed for a small IKE. Required in Cyprus, where small companies can opt for a lighter statutory review. In the UAE, required for corporate tax for qualifying free zone companies and above AED 50 million revenue, and many licences ask for audited accounts anyway.
 
 ## Side by side
 
@@ -121,4 +121,4 @@ Not automatically. A Qualifying Free Zone Person pays 0% corporate tax on qualif
 
 15%. The Cyprus tax reform raised the rate from 12.5% for tax year 2026 and abolished the deemed dividend distribution rules for profits earned after 31 December 2025.
 
-*Rules as of November 2026 (sources: Greece: Income Tax Code arts. 4, 40, 58, 64 and 66, Law 4172/2013, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 14; Cyprus: 2026 tax reform laws (Official Gazette 31.12.2025), Companies Law Cap. 113 as amended by Law 2(I)/2026; UAE: Federal Decree-Law No. 47 of 2022 as amended, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 73 of 2023, No. 84 of 2025 and No. 131 (2026)).*
+*Rules as of December 2026 (sources: Greece: Income Tax Code arts. 4, 40, 58, 64 and 66, Law 4172/2013, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 14; Cyprus: 2026 tax reform laws (Official Gazette 31.12.2025), Companies Law Cap. 113 as amended by Law 2(I)/2026; UAE: Federal Decree-Law No. 47 of 2022 as amended, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 73 of 2023, No. 84 of 2025 and No. 131 (2026)).*

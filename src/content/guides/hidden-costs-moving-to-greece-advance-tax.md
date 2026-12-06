@@ -2,7 +2,7 @@
 title: "Advance Tax in Greece 2026: 55% Prepayment & Hidden Costs"
 description: "Greece's 55% advance tax explained: how the prepayment works, what changes with Law 5355/2026, plus apostilles, translations and presumptive income."
 pubDate: 2026-06-20
-updatedDate: 2026-11-26
+updatedDate: 2026-12-06
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -76,7 +76,7 @@ If you do register, expect a registration fee and an annual GEMI fee, plus chamb
 
 ## 4. The presumptive minimum income after year three
 
-The cost many relocation guides skip. Since tax year 2023, Greek freelancers are taxed on at least a presumptive minimum income (τεκμαρτό εισόδημα), even if the declared profit is lower. The basis is the annual minimum wage: €12,320 for tax year 2025 (14 × €880) and about €12,880 for 2026 (14 × €920). Add-ons for staff costs and above-average turnover can raise it; from tax year 2026, Law 5355/2026 drops them for freelancers with a clean compliance record.
+The cost many relocation guides skip. Since tax year 2023, Greek freelancers are taxed on at least a presumptive minimum income (τεκμαρτό εισόδημα), even if the declared profit is lower. The basis is the annual minimum wage: €12,320 for tax year 2025 (14 × €880) and about €12,880 for 2026 (14 × €920). Add-ons for staff costs and above-average turnover can raise it; from tax year 2026, Law 5355/2026 (art. 8) drops them if you send your books digitally to AADE, meet the card-terminal rules, had no tax or labour fines and filed all income tax and VAT returns in the previous five years.
 
 The phase-in for new businesses:
 
@@ -123,4 +123,4 @@ A minimum taxable profit for freelancers based on the annual minimum wage: €12
 
 Budgeting the prepayment, checking the 5C paperwork before you order translations, and keeping EFKA and VAT on schedule are part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included. We prepare and file your returns; send us a message for a free check of your setup.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 28A–28C (added by Law 5073/2023), 69 and 71, Law 4919/2022, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8 and 12, Joint Ministerial Decision on the 2026 minimum wage (ΦΕΚ Β' 1759/27.03.2026); apostille and translation fees vary by country and provider).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 28A–28C (added by Law 5073/2023), 69 and 71, Law 4919/2022, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8 and 12 with the AADE circular notifying them (November 2026), Joint Ministerial Decision 8934/2026 on the 2026 minimum wage (ΦΕΚ Β' 1759/27.03.2026); apostille and translation fees vary by country and provider).*
