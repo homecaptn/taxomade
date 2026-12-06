@@ -1,0 +1,449 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import AboutUsShort from '../../components/AboutUsShort.astro';
+import ServiceContactForm from '../../components/ServiceContactForm.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import TrustPromise from '../../components/TrustPromise.astro';
+
+// Spanish translation of src/pages/greece/digital-nomad-visa.astro (same layout and sections).
+const alternates = [
+  { lang: 'en', href: '/greece/digital-nomad-visa/' },
+  { lang: 'de', href: '/de/digital-nomad-visum-griechenland/' },
+  { lang: 'es', href: '/es/visado-nomada-digital-grecia/' },
+];
+
+const faq = [
+  {
+    "question": "¿Pueden solicitarlo los autónomos?",
+    "answer": "Sí, siempre que puedas acreditar clientes e ingresos continuados de fuera de Grecia."
+  },
+  {
+    "question": "¿Puedo trabajar para una empresa griega?",
+    "answer": "No. Tus ingresos tienen que venir del extranjero."
+  },
+  {
+    "question": "¿Puede venir mi familia?",
+    "answer": "Sí, acreditando más ingresos (+20 % por el cónyuge, +15 % por cada hijo). Tu familia puede vivir en Grecia, pero no trabajar allí."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": faq.map((item) => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+};
+---
+
+<Layout title="Visado de nómada digital en Grecia | taxomade" description="El visado griego de nómada digital: requisitos, documentos y proceso. Preparamos tu solicitud y te acompañamos hasta tu permiso de residencia." image="/og-default.jpg" lang="es" alternates={alternates}>
+  <!-- Section 1: Hero (Conversion Optimized) -->
+  <div class="relative pt-32 pb-8 md:pt-40 md:pb-32 overflow-hidden bg-slate-50">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+    <div class="absolute inset-0 bg-gradient-to-br from-white/80 via-white/50 to-slate-50/20"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Copy & CTAs -->
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight leading-tight">
+            Tu visado de nómada digital para Grecia, sin complicaciones.
+          </h1>
+          <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+            Vive en Grecia y trabaja en remoto: te acompañamos durante toda la solicitud.
+          </p>
+
+          <!-- Benefit Checkmarks -->
+          <ul class="space-y-3 mb-10">
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Gestión completa, de principio a fin
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Nos encargamos de los documentos y las traducciones
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              En manos de nuestros profesionales colegiados
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Todo explicado con claridad y en español
+            </li>
+          </ul>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 mb-4">
+            <a href="#contact-form" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-md">
+              Empezar
+            </a>
+            <a href="/call/" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-slate-700 bg-white border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-colors duration-200">
+              Reservar llamada gratis
+            </a>
+          </div>
+          <p class="text-sm text-slate-500 font-medium flex items-center mb-1">
+            <svg class="w-4 h-4 text-slate-400 mr-1.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zM11 14a1 1 0 11-2 0 1 1 0 012 0zm0-7a1 1 0 10-2 0v3a1 1 0 102 0V7z" clip-rule="evenodd"></path></svg>
+            La confianza de trabajadores remotos que se mudan a Grecia
+          </p>
+          <p class="text-sm text-slate-500 font-medium flex items-center">
+            <svg class="w-4 h-4 text-slate-400 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            Respondemos en pocas horas, los 7 días de la semana.
+          </p>
+        </div>
+
+        <!-- Right: Visual Mockup -->
+        <div class="flex justify-center lg:justify-end relative mt-2 md:mt-12 lg:mt-0">
+          <div class="relative w-full max-w-lg">
+            <!-- Decorative background element -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-blue-200 to-emerald-100 rounded-3xl transform rotate-2 scale-105 opacity-60"></div>
+
+            <!-- Main Image -->
+            <img src="/dnv_hero_iphone_chart.png" alt="Portátil cerrado e iPhone con un gráfico bursátil de un nómada digital en Santorini, Grecia" class="relative z-10 w-full h-[350px] sm:h-[500px] object-cover rounded-3xl shadow-2xl border-4 border-white" />
+
+            <!-- Floating Trust Badge -->
+            <div class="absolute -bottom-6 -left-6 z-20 bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-xl border border-white flex items-center gap-4">
+              <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-900">Proceso 100&nbsp;% en remoto</p>
+                <p class="text-[11px] text-slate-500">Nos ocupamos de la burocracia</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="py-4 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+
+    <!-- Why Greece DNV Section -->
+    <div class="mb-24">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-5xl font-black text-slate-900 tracking-tight">¿Por qué el <span class="text-blue-800">visado de nómada digital griego?</span></h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Es mucho más que un visado: es la puerta a la residencia en Europa, te permite traer a tu familia y te ofrece un estilo de vida mediterráneo sin igual.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+        <!-- Benefit 1 -->
+        <div class="bg-blue-50/80 rounded-3xl p-6 md:p-8 border border-blue-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Viaja por todo el espacio Schengen</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">El permiso de residencia griego te permite moverte libremente por los 27 países del espacio Schengen. El restrictivo límite de 90 días pasa a la historia.</p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="bg-emerald-50/80 rounded-3xl p-6 md:p-8 border border-emerald-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-emerald-500 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Trae a tu familia</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">El visado griego de nómada digital permite la reagrupación familiar. Tu cónyuge y tus hijos a cargo pueden acompañarte y reciben su propio permiso de residencia.</p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="bg-purple-50/80 rounded-3xl p-6 md:p-8 border border-purple-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-purple-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Camino a la ciudadanía de la UE</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">El visado se concede inicialmente por 1 o 2 años y puede renovarse indefinidamente. Es una vía totalmente legal hacia la residencia de larga duración y, con el tiempo, hacia la ciudadanía griega (de la UE).</p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="bg-orange-50/80 rounded-3xl p-6 md:p-8 border border-orange-100 hover:shadow-xl transition-all duration-300 md:col-span-1 lg:col-span-2 flex flex-col sm:flex-row items-start sm:items-center gap-4 md:gap-6">
+          <div class="w-12 h-12 bg-orange-500 text-white rounded-xl flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Estilo de vida mediterráneo</h3>
+            <p class="text-slate-600 leading-relaxed text-sm">Conserva tu trabajo bien pagado en el extranjero mientras vives en un país donde el alquiler, la comida y el día a día cuestan una fracción de lo que cuestan en EE.&nbsp;UU. o en el Reino Unido. Tu calidad de vida mejora desde el primer día.</p>
+          </div>
+        </div>
+
+        <!-- Benefit 5 -->
+        <div class="bg-slate-900 rounded-3xl p-6 md:p-8 border border-slate-800 text-white hover:shadow-xl transition-all duration-300 relative overflow-hidden group">
+          <div class="absolute -right-10 -bottom-10 w-32 h-32 bg-blue-600/20 rounded-full blur-2xl group-hover:bg-blue-600/40 transition-colors"></div>
+          <div class="w-12 h-12 bg-slate-800 text-blue-400 rounded-xl flex items-center justify-center mb-6 shadow-sm border border-slate-700">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">Nos ocupamos de todo</h3>
+          <p class="text-slate-400 leading-relaxed text-sm">La burocracia griega tiene muy mala fama. Nos encargamos de las traducciones, las citas y las solicitudes, todo en remoto, para que no tengas que preocuparte de nada.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Removed Section 2: Service Overview & Requirements (Essentials) -->
+    <section class="max-w-4xl mx-auto mb-24 px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight">Cómo funciona</h2>
+        <p class="text-lg text-slate-600">Nos encargamos de la parte más pesada de tu solicitud de visado.</p>
+      </div>
+
+      <div class="relative">
+        <!-- Central Line -->
+        <div class="absolute left-1/2 top-4 bottom-4 w-[2px] bg-slate-100 -translate-x-1/2"></div>
+
+        <!-- Step 1 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <span class="mr-2 text-slate-400">~1 semana</span> Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Reúne los documentos</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Envíanos tu pasaporte y tus justificantes de ingresos, y pide tu certificado de antecedentes penales en tu país.</p>
+          </div>
+
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            1
+          </div>
+
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Lista y preparación</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Te damos la lista exacta de documentos, preparamos tus formularios y tu declaración y organizamos todas las traducciones.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <span class="mr-2 text-slate-400">~1 día</span> Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Elige tu seguro</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Contrata un seguro médico privado (obligatorio para el visado). <a href="/greece/health-insurance/" class="text-blue-800 underline">Opciones</a> (página en inglés).</p>
+          </div>
+
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            2
+          </div>
+
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Recomendaciones</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Consulta nuestra <a href="/greece/health-insurance/" class="text-blue-800 underline">página sobre seguros médicos</a> (en inglés). Nuestro socio BDAE te asesora directamente, o eliges tú la aseguradora.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <span class="mr-2 text-slate-400">según el país</span> Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Apostillas</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Un trámite rápido en tu país: te decimos exactamente adónde tienes que ir.</p>
+          </div>
+
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            3
+          </div>
+
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Traducción y legalización</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Te indicamos el organismo exacto de tu país y nos encargamos de las traducciones juradas.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <span class="mr-2 text-slate-400">1–3 meses</span> Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Cita en el consulado</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Acudes a una cita en tu consulado griego.</p>
+          </div>
+
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            4
+          </div>
+
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Expediente y abogada</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Identificamos tu consulado y preparamos tu expediente completo; nuestra abogada se encarga de la presentación legal.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="relative flex flex-row items-center justify-between w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <span class="mr-2 text-slate-400">desde 12 meses</span> Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Biometría</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Una breve cita en Grecia para tomar tus datos biométricos.</p>
+          </div>
+
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-emerald-500 text-white border-2 border-emerald-500 z-10 shadow-sm">
+            <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+          </div>
+
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-emerald-100 text-emerald-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Permiso de residencia</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Nuestra abogada prepara tu permiso de residencia y te representa.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-8 md:mt-16 text-center">
+        <p class="text-xl font-medium text-slate-700 mb-8 italic">«¿Te quedas menos de 12 meses? La cita en el consulado es el único paso que tienes que hacer en persona: del resto nos encargamos nosotros».</p>
+        <a href="/call/" class="inline-flex items-center justify-center px-10 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-xl hover:-translate-y-1 transform">
+              Reservar llamada gratis
+        </a>
+      </div>
+    </section>
+
+    <TrustPromise lang="es" />
+
+    <GoogleReviews lang="es" />
+
+    <!-- Moving Checklist here, centered -->
+    <div class="max-w-3xl mx-auto mb-12 md:mb-24 px-4 sm:px-0">
+      <section class="bg-slate-900 p-6 md:p-12 rounded-3xl shadow-xl text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 md:w-40 md:h-40 bg-slate-800 rounded-bl-full -z-0"></div>
+        <div class="relative z-10">
+          <div class="text-center mb-6 md:mb-8">
+            <span class="inline-block px-3 py-1 mb-3 md:mb-4 text-[10px] md:text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-400/10 rounded-full">Lista de control</span>
+            <h2 class="text-2xl md:text-4xl font-bold mb-2 md:mb-4">Requisitos y documentación</h2>
+            <p class="text-sm md:text-base text-slate-300">¿Cumples de verdad los requisitos? Esta es la lista estricta:</p>
+          </div>
+          <ul class="space-y-2 md:space-y-4 text-sm md:text-lg text-slate-200 bg-slate-800/50 p-4 md:p-6 rounded-2xl border border-slate-700">
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Nacionalidad de fuera de la UE</strong> (los ciudadanos de la UE no necesitan visado).</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>3.500&nbsp;€ netos al mes</strong> de ingresos procedentes de fuera de Grecia (+20&nbsp;% por el cónyuge, +15&nbsp;% por cada hijo).</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Prueba de tu trabajo en remoto</strong> (contratos, facturas, nóminas, carta de la empresa).</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span>Documentos básicos (pasaporte, seguro médico, certificado de antecedentes penales limpio).</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Pricing Package -->
+    <section class="max-w-5xl mx-auto mb-12 md:mb-24 px-4 sm:px-0">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Single Service -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden relative transform transition duration-300 hover:-translate-y-1 hover:shadow-2xl">
+          <div class="absolute top-0 left-0 w-full h-1 bg-blue-800"></div>
+          <div class="p-8 h-full flex flex-col">
+            <h3 class="text-2xl font-bold text-slate-900 mb-2">Paquete de visado de nómada digital</h3>
+            <p class="text-slate-500 mb-6 flex-grow">Gestión completa de tu solicitud, de principio a fin.</p>
+            <div class="mb-8">
+              <div class="flex items-baseline">
+                <span class="text-5xl font-black text-slate-900">750&nbsp;€</span>
+                <span class="text-slate-500 ml-2">/ pago único</span>
+              </div>
+              <div class="text-[10px] text-slate-400 mt-2 leading-tight">+ 75&nbsp;€ de tasa oficial (se paga directamente al Estado)</div>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Comprobación de requisitos y revisión de documentos</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Apoyo con la traducción y legalización de documentos</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Preparación de la cita en el consulado</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Solicitud del número fiscal (AFM) a tu llegada</li>
+            </ul>
+            <a href="#contact-form" class="block w-full py-4 px-6 bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold rounded-xl transition-colors duration-200 text-center">Solo asesoramiento para el visado</a>
+          </div>
+        </div>
+
+        <!-- Full Package -->
+        <div class="bg-slate-900 rounded-3xl shadow-2xl border border-slate-800 overflow-hidden relative transform transition duration-300 hover:-translate-y-1 hover:shadow-blue-900/50">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500 rounded-bl-full opacity-20 -z-0"></div>
+          <div class="absolute top-0 left-0 w-full h-1 bg-emerald-400"></div>
+          <div class="p-8 h-full flex flex-col relative z-10">
+            <div class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-4 w-max">El más elegido</div>
+            <h3 class="text-2xl font-bold text-white mb-2">El paquete completo</h3>
+            <p class="text-slate-400 mb-6 flex-grow">Todo lo que necesitas para vivir y trabajar legalmente en Grecia.</p>
+            <div class="flex items-baseline mb-8">
+              <span class="text-4xl md:text-5xl font-black text-white">A medida</span>
+            </div>
+            <ul class="space-y-4 mb-8 text-slate-300">
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Visado de nómada digital y permiso de residencia</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Solicitud del número fiscal (AFM)</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Según tu situación, en lugar del visado de nómada digital: solicitud del artículo 5C</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Alta como autónomo y contabilidad</li>
+            </ul>
+            <a href="/es/#configurator" class="block w-full py-4 px-6 bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold rounded-xl transition-colors duration-200 text-center shadow-lg">Configura tu paquete</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Residence Permit Add-on -->
+      <div class="mt-8 bg-slate-50 rounded-3xl border border-slate-200 p-8 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden">
+        <div class="relative z-10 md:w-2/3">
+          <h4 class="text-xl font-bold text-slate-900 mb-2">¿Te quedas más de 12 meses?</h4>
+          <p class="text-slate-600 text-sm md:text-base">El visado de nómada digital es válido durante 12 meses. Si quieres quedarte hasta 2 años, también preparamos y presentamos tu solicitud de permiso de residencia.</p>
+        </div>
+        <div class="flex flex-col items-center md:items-end shrink-0 text-center md:text-right relative z-10">
+          <div class="text-3xl font-black text-slate-900">1.200&nbsp;€</div>
+          <div class="text-[10px] text-slate-400 mt-1 mb-4">+ 1.016&nbsp;€ de tasa oficial (se paga directamente al Estado)</div>
+          <a href="#contact-form" class="inline-flex py-3 px-6 bg-white border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 text-slate-700 font-bold rounded-xl transition-colors duration-200 text-center text-sm">Pregúntanos por el permiso</a>
+        </div>
+      </div>
+    </section>
+
+    <AboutUsShort lang="es" />
+
+    <!-- FAQ -->
+    <section class="max-w-3xl mx-auto mb-24">
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-10 text-center">Preguntas frecuentes</h2>
+      <div class="space-y-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Pueden solicitarlo los autónomos?</h4>
+          <p class="text-base md:text-lg text-slate-700">Sí, siempre que puedas acreditar clientes e ingresos continuados de fuera de Grecia.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Puedo trabajar para una empresa griega?</h4>
+          <p class="text-base md:text-lg text-slate-700">No. Tus ingresos tienen que venir del extranjero.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Puede venir mi familia?</h4>
+          <p class="text-base md:text-lg text-slate-700">Sí, acreditando más ingresos (+20&nbsp;% por el cónyuge, +15&nbsp;% por cada hijo). Tu familia puede vivir en Grecia, pero no trabajar allí.</p>
+        </div>
+      </div>
+    </section>
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <ServiceContactForm lang="es" />
+    <RelatedGuides
+      lang="es"
+      category="dnv"
+      title="Para seguir leyendo"
+      subtitle="Nuestras guías más recientes sobre el visado de nómada digital (guías en inglés)."
+    />
+  </main>
+
+</Layout>
