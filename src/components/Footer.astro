@@ -30,9 +30,10 @@ const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs 
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
 const homeHref = isDe ? '/de/' : isEs ? '/es/' : '/';
-// Bookkeeping has its own DE/ES page, 5C its own DE page; the other service links (and 5C on ES) still point at the EN pages.
+// Bookkeeping has its own DE/ES page, 5C and DNV their own DE pages; the other service links (and 5C/DNV on ES) still point at the EN pages.
 const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
 const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
+const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : '/greece/digital-nomad-visa/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 ---
 <footer class="bg-white border-t border-slate-100 pt-16 pb-8">
@@ -116,7 +117,7 @@ const t = (en, de, es) => (isDe ? de : isEs ? es : en);
           <li><a href={bookkeepingHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Bookkeeping', 'Buchhaltung', 'Contabilidad')}</a></li>
           <li><a href={`${bookkeepingHref}#companies`} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Company Setup', 'Firmengründung', 'Constitución de empresas')}</a></li>
           <li><a href="/greece/health-insurance/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Health Insurance', 'Krankenversicherung', 'Seguro médico')}</a></li>
-          <li><a href="/greece/digital-nomad-visa/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Digital Nomad Visa', 'Digital-Nomad-Visum', 'Visado de nómada digital')}</a></li>
+          <li><a href={dnvHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Digital Nomad Visa', 'Digital-Nomad-Visum', 'Visado de nómada digital')}</a></li>
         </ul>
       </div>
 

@@ -5,9 +5,15 @@ import AboutUsShort from '../../components/AboutUsShort.astro';
 import ServiceContactForm from '../../components/ServiceContactForm.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
 import TrustPromise from '../../components/TrustPromise.astro';
+
+// hreflang: German translation of this page
+const alternates = [
+  { lang: 'en', href: '/greece/digital-nomad-visa/' },
+  { lang: 'de', href: '/de/digital-nomad-visum-griechenland/' },
+];
 ---
 
-<Layout title="Digital Nomad Visa Greece | Taxomade" description="Greek Digital Nomad Visa: requirements, documents and process. We prepare your application file and guide you through to your residence permit." image="/og-default.jpg">
+<Layout title="Digital Nomad Visa Greece | Taxomade" description="Greek Digital Nomad Visa: requirements, documents and process. We prepare your application file and guide you through to your residence permit." image="/og-default.jpg" alternates={alternates}>
   <!-- Section 1: Hero (Conversion Optimized) -->
   <div class="relative pt-32 pb-8 md:pt-40 md:pb-32 overflow-hidden bg-slate-50">
     <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
