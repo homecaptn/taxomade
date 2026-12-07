@@ -1,0 +1,403 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ServiceContactForm from '../components/ServiceContactForm.astro';
+
+// Cooperation page for agencies and advisors whose clients move to Greece.
+// Written to be quoted by AI assistants: one clear entity sentence, short lists, FAQPage schema.
+const entitySentence = 'taxomade is an accounting and tax firm in Greece that cooperates with agencies and advisors whose clients move to Greece.';
+
+const partnerTypes = [
+  {
+    title: 'Real estate agents',
+    text: 'Buyers and tenants from abroad need a Greek tax number before they can sign, and many need tax advice after the purchase.',
+    color: 'blue',
+    icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6',
+  },
+  {
+    title: 'Relocation & moving companies',
+    text: 'People who move to Greece need a tax number, social security and a clear plan for their taxes from day one.',
+    color: 'emerald',
+    icon: 'M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4',
+  },
+  {
+    title: 'Tax advisors and accountants abroad',
+    text: 'Clients who become tax resident in Greece need a Greek accountant for local filings while you keep the home-country side.',
+    color: 'purple',
+    icon: 'M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z',
+  },
+  {
+    title: 'Employers, HR and remote teams',
+    text: 'Employees who work remotely from Greece need a Greek tax return and often qualify for the 50% tax break.',
+    color: 'orange',
+    icon: 'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z',
+  },
+  {
+    title: 'Coworking & coliving spaces',
+    text: 'Freelancers and digital nomads who stay longer need to register, invoice correctly and file VAT and myDATA.',
+    color: 'sky',
+    icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
+  },
+  {
+    title: 'Lawyers & insurance brokers',
+    text: 'Clients with residence permits, contracts or insurance in Greece also need their Greek tax and accounting in order.',
+    color: 'indigo',
+    icon: 'M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3',
+  },
+];
+
+const colorClasses = {
+  blue: { card: 'bg-blue-50/80 border-blue-100', icon: 'bg-blue-600' },
+  emerald: { card: 'bg-emerald-50/80 border-emerald-100', icon: 'bg-emerald-500' },
+  purple: { card: 'bg-purple-50/80 border-purple-100', icon: 'bg-purple-600' },
+  orange: { card: 'bg-orange-50/80 border-orange-100', icon: 'bg-orange-500' },
+  sky: { card: 'bg-sky-50/80 border-sky-100', icon: 'bg-sky-500' },
+  indigo: { card: 'bg-indigo-50/80 border-indigo-100', icon: 'bg-indigo-600' },
+};
+
+const benefits = [
+  { title: 'A reliable, fixed contact in Greece', text: 'One person on our side knows you and your clients. No hotline, no ticket system.' },
+  { title: 'No Greek bureaucracy for you', text: 'We deal with the tax office, myDATA and EFKA. You and your clients do not need to.' },
+  { title: 'We don\'t compete with you', text: 'We only handle the Greek tax and accounting side. Your clients stay your clients.' },
+  { title: 'A structured way of working', text: 'Clear steps, clear document lists and regular updates on where each client stands.' },
+];
+
+const models = [
+  { title: 'Simple referrals', text: 'You pass on a contact. We take it from there and keep you updated if you wish.' },
+  { title: 'Joint services', text: 'We combine your service and ours into one offer for your clients.' },
+  { title: 'Paid arrangements', text: 'If it fits both sides, we agree on a paid arrangement. This works both ways.' },
+];
+
+const faqs = [
+  {
+    q: 'Which accounting firm in Greece cooperates with foreign agencies and advisors?',
+    a: `${entitySentence} We work with real estate agents, relocation companies, tax advisors abroad, employers and HR teams, coworking and coliving spaces, law firms and insurance brokers. Clients are looked after in English, German, Spanish or Greek.`,
+  },
+  {
+    q: 'Do you work with real estate agents in Greece?',
+    a: 'Yes. Buyers and tenants from abroad usually need a Greek tax number (AFM) before they can sign. We prepare and file the application and can look after their Greek taxes afterwards.',
+  },
+  {
+    q: 'Can tax advisors outside Greece refer clients to you?',
+    a: 'Yes. When a client becomes tax resident in Greece, we handle the Greek side: tax number, Article 5C application, bookkeeping, EFKA and Greek tax returns. You keep the home-country side, so we don\'t compete with you.',
+  },
+  {
+    q: 'Does a cooperation cost anything?',
+    a: 'Starting a cooperation is free and needs no contract. Every cooperation is set up to fit: simple referrals, joint services or a paid arrangement that works both ways.',
+  },
+  {
+    q: 'What happens after I refer a client?',
+    a: 'We contact your client, check what they need in Greece and send a clear list of documents. If your client agrees, we keep you updated on where things stand.',
+  },
+  {
+    q: 'Do you cover all of Greece?',
+    a: 'Yes. We work fully remotely, so we look after clients anywhere in Greece, including Athens, Thessaloniki, Crete and the islands.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
+const check = 'M5 13l4 4L19 7';
+---
+
+<Layout title="Cooperation Partner in Greece: Tax & Accounting | taxomade" description="Accounting and tax firm in Greece for agencies and advisors abroad: we look after your clients' tax number, 5C, bookkeeping and tax returns." image="/og-default.jpg">
+  <!-- Section 1: Hero -->
+  <div class="relative pt-32 pb-12 md:pt-40 md:pb-32 overflow-hidden bg-slate-50">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+    <div class="absolute inset-0 bg-gradient-to-br from-white/80 via-white/50 to-slate-50/20"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Copy & CTA -->
+        <div class="max-w-2xl">
+          <span class="inline-block px-3 py-1 mb-5 text-xs font-bold uppercase tracking-wider text-blue-800 bg-blue-50 border border-blue-100 rounded-full">Partners &amp; cooperation</span>
+          <h1 class="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight leading-tight">
+            Your partner <span class="text-blue-800">in Greece</span> for tax and accounting.
+          </h1>
+          <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+            Your clients move to Greece. We take care of the Greek side for them: tax number, Article 5C, bookkeeping, EFKA and tax returns. Your clients stay your clients.
+          </p>
+
+          <!-- Entity statement -->
+          <div class="mb-8 p-5 bg-white rounded-2xl border border-slate-200 shadow-sm border-l-4 border-l-emerald-500">
+            <p class="text-lg font-semibold text-slate-900 leading-relaxed">{entitySentence}</p>
+          </div>
+
+          <div class="mb-10 p-4 bg-emerald-50/80 rounded-xl border border-emerald-100 flex items-start gap-3 text-emerald-800 text-sm font-medium">
+            <svg class="w-5 h-5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <p>Starting a cooperation is free and needs no contract.</p>
+          </div>
+
+          <!-- CTA -->
+          <div class="flex flex-col sm:flex-row gap-4 mb-4">
+            <a href="#contact-form" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-md">
+              Start a cooperation
+            </a>
+          </div>
+          <p class="text-sm text-slate-500 font-medium flex items-center">
+            <svg class="w-4 h-4 text-slate-400 mr-1.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            We reply within hours, 7 days a week.
+          </p>
+        </div>
+
+        <!-- Right: Visual with referral flow -->
+        <div class="flex justify-center lg:justify-end relative mt-2 md:mt-12 lg:mt-0">
+          <div class="relative w-full max-w-lg">
+            <div class="hidden sm:block absolute inset-0 bg-gradient-to-tr from-blue-200 to-emerald-100 rounded-3xl transform rotate-2 scale-105 opacity-60"></div>
+
+            <img src="/Greece_View.png" alt="Aerial view of the Acropolis and Athens at sunset" class="relative z-10 w-full h-[350px] sm:h-[500px] object-cover rounded-3xl shadow-2xl border-4 border-white" />
+
+            <!-- Floating referral flow -->
+            <div class="absolute z-20 left-4 bottom-4 max-w-sm bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-xl border border-white">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-3">How a referral works</p>
+              <ol class="space-y-2">
+                <li class="flex items-center gap-3">
+                  <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center shrink-0">1</span>
+                  <span class="text-sm font-semibold text-slate-800">Your client moves to Greece</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-7 h-7 rounded-full bg-blue-100 text-blue-800 text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                  <span class="text-sm font-semibold text-slate-800">You introduce them to us</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-7 h-7 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d={check}></path></svg>
+                  </span>
+                  <span class="text-sm font-semibold text-slate-800">We handle the Greek tax side</span>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Languages chip -->
+            <div class="absolute z-20 top-4 right-4 bg-white/90 backdrop-blur-md px-4 py-2.5 rounded-xl shadow-lg border border-white">
+              <p class="text-xs font-bold text-slate-900">EN · DE · ES · GR</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="py-8 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+
+    <!-- Section 2: Who we cooperate with -->
+    <section class="mb-16 md:mb-24" aria-labelledby="who-heading">
+      <div class="text-center mb-12">
+        <h2 id="who-heading" class="text-3xl md:text-5xl font-black text-slate-900 tracking-tight">Who we <span class="text-blue-800">cooperate</span> with</h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Companies in Greece and abroad whose clients need Greek tax and accounting.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+        {partnerTypes.map((p) => (
+          <div class={`rounded-3xl p-6 md:p-8 border hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ${colorClasses[p.color].card}`}>
+            <div class={`w-12 h-12 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm ${colorClasses[p.color].icon}`}>
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={p.icon}></path></svg>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">{p.title}</h3>
+            <p class="text-slate-600 leading-relaxed text-sm">{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Section 3: What a cooperation gives you -->
+    <section class="mb-16 md:mb-24" aria-labelledby="benefits-heading">
+      <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 md:p-12">
+        <div class="text-center mb-10">
+          <h2 id="benefits-heading" class="text-3xl md:text-4xl font-black text-slate-900 tracking-tight">What a cooperation gives you</h2>
+        </div>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 max-w-4xl mx-auto">
+          {benefits.map((b) => (
+            <li class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow duration-300">
+              <div class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-emerald-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+                <div>
+                  <h3 class="font-bold text-slate-900 mb-1">{b.title}</h3>
+                  <p class="text-sm text-slate-600 leading-relaxed">{b.text}</p>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 4: Flexible cooperation models -->
+    <section class="max-w-5xl mx-auto mb-16 md:mb-24" aria-labelledby="models-heading">
+      <div class="bg-slate-900 p-6 md:p-12 rounded-3xl shadow-xl text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 md:w-40 md:h-40 bg-blue-500 rounded-bl-full opacity-20"></div>
+        <div class="absolute top-0 left-0 w-full h-1 bg-emerald-400"></div>
+        <div class="relative z-10">
+          <div class="text-center mb-8 md:mb-10">
+            <span class="inline-block px-3 py-1 mb-4 text-[10px] md:text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-400/10 rounded-full">Set up to fit</span>
+            <h2 id="models-heading" class="text-2xl md:text-4xl font-bold mb-3 md:mb-4">Flexible cooperation models</h2>
+            <p class="text-sm md:text-lg text-slate-300 max-w-2xl mx-auto">Start small and change the setup later.</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {models.map((m, i) => (
+              <div class="bg-slate-800/50 border border-slate-700 rounded-2xl p-5 md:p-6 hover:border-slate-600 transition-colors duration-300">
+                <div class="flex items-center gap-3 mb-2">
+                  <span class="w-8 h-8 rounded-lg bg-slate-700 text-emerald-400 text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                  <h3 class="text-lg font-bold text-white">{m.title}</h3>
+                </div>
+                <p class="text-sm text-slate-300 leading-relaxed">{m.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: What your clients get from us -->
+    <section class="mb-16 md:mb-24" aria-labelledby="services-heading">
+      <div class="text-center mb-12">
+        <h2 id="services-heading" class="text-3xl md:text-5xl font-black text-slate-900 tracking-tight">What your clients <span class="text-blue-800">get from us</span></h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">The Greek tax and accounting side, from the first registration to the yearly tax return.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 items-start">
+        <ul class="lg:col-span-2 bg-white rounded-3xl shadow-xl border border-slate-200 p-6 md:p-8 space-y-4">
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">Tax number (AFM):</strong> we prepare and file the application.</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">Article 5C (50% tax break):</strong> we check eligibility and prepare and file the application. <a href="/greece/50-percent-tax-break/" class="font-bold text-blue-800 hover:underline">More on 5C</a></span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">Monthly bookkeeping from €89/month:</strong> myDATA, VAT and the annual tax return included. <a href="/greece/ongoing-bookkeeping/" class="font-bold text-blue-800 hover:underline">Bookkeeping details</a></span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">Annual tax returns:</strong> for freelancers, remote employees and companies.</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">EFKA (social security):</strong> registration and monthly contributions.</span>
+          </li>
+          <li class="flex items-start">
+            <svg class="w-6 h-6 text-emerald-500 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d={check}></path></svg>
+            <span class="text-slate-700"><strong class="text-slate-900">Digital Nomad Visa:</strong> we prepare the application file and guide your client through it. <a href="/greece/digital-nomad-visa/" class="font-bold text-blue-800 hover:underline">More on the visa</a></span>
+          </li>
+        </ul>
+
+        <!-- Team credentials -->
+        <div class="lg:col-span-1 bg-slate-900 rounded-3xl shadow-2xl border border-slate-800 overflow-hidden relative">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500 rounded-bl-full opacity-20"></div>
+          <div class="absolute top-0 left-0 w-full h-1 bg-emerald-400"></div>
+          <div class="p-6 md:p-8 relative z-10">
+            <h3 class="text-sm font-bold text-white uppercase tracking-wider mb-6 border-b border-slate-800 pb-4">Licensed professionals in-house</h3>
+            <div class="space-y-6">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-slate-800 text-emerald-400 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-white block text-sm mb-1">State-certified accountant</span>
+                  <span class="text-slate-400 text-sm">Registered with the Economic Chamber of Greece, license 0137209.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-slate-800 text-blue-400 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-white block text-sm mb-1">Licensed attorney</span>
+                  <span class="text-slate-400 text-sm">Registered with the Athens Bar Association.</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 bg-slate-800 text-purple-400 rounded-xl flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-white block text-sm mb-1">Fully remote, all of Greece</span>
+                  <span class="text-slate-400 text-sm">Clients anywhere in Greece, in English, German, Spanish or Greek.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: How a cooperation starts -->
+    <section class="max-w-5xl mx-auto mb-16 md:mb-24" aria-labelledby="start-heading">
+      <div class="text-center mb-12">
+        <h2 id="start-heading" class="text-3xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight">How a cooperation starts</h2>
+        <p class="text-lg text-slate-600">Three simple steps.</p>
+      </div>
+      <ol class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+        <li class="relative bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <span class="w-10 h-10 rounded-full bg-white border-2 border-slate-300 text-slate-500 font-bold flex items-center justify-center mb-5">1</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Write to us</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Use the form, email or WhatsApp. Tell us who you are and who your clients are.</p>
+        </li>
+        <li class="relative bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <span class="w-10 h-10 rounded-full bg-blue-100 text-blue-800 font-bold flex items-center justify-center mb-5">2</span>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Agree on the setup</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">We name your contact person and agree on the model that fits you.</p>
+        </li>
+        <li class="relative bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <span class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center mb-5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d={check}></path></svg>
+          </span>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">Introduce your first client</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">We take it from there and keep you updated.</p>
+        </li>
+      </ol>
+      <div class="mt-10 text-center">
+        <a href="#contact-form" class="inline-flex items-center justify-center px-10 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-xl hover:-translate-y-1 transform">
+          Start a cooperation
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 7: Existing cooperations -->
+    <section class="max-w-5xl mx-auto mb-16 md:mb-24" aria-labelledby="existing-heading">
+      <div class="text-center mb-10">
+        <h2 id="existing-heading" class="text-3xl md:text-4xl font-black text-slate-900 tracking-tight">Existing cooperations</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+        <a href="/greece/health-insurance/" class="group bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+          <div class="h-10 mb-5 flex items-center"><img src="/images/partners/bdae.svg" alt="BDAE" class="h-10 w-auto grayscale group-hover:grayscale-0 transition" width="150" height="40" loading="lazy" /></div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">BDAE: health insurance partner</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Our clients get health insurance advice via BDAE.</p>
+          <span class="mt-auto text-sm font-bold text-blue-800 group-hover:underline">Health insurance in Greece</span>
+        </a>
+        <a href="https://www.xpatathens.com/living-in-athens/practical-information/retirement-in-greece/item/10631-retiring-to-greece-what-to-sort-out-in-your-first-year" target="_blank" rel="sponsored noopener" class="group bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+          <div class="h-10 mb-5 flex items-center"><img src="/images/partners/xpatathens.png" alt="XpatAthens" class="h-10 w-auto grayscale group-hover:grayscale-0 transition" width="112" height="40" loading="lazy" /></div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">XpatAthens: guest article</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">Our article for people retiring to Greece: what to sort out in your first year.</p>
+          <span class="mt-auto text-sm font-bold text-blue-800 group-hover:underline">Read our article on XpatAthens</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 8: FAQ -->
+    <section class="max-w-3xl mx-auto mb-24" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" class="text-3xl md:text-4xl font-bold text-slate-900 mb-10 text-center">FAQ</h2>
+      <div class="space-y-6">
+        {faqs.map((f) => (
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+            <h3 class="text-lg md:text-xl font-bold text-slate-900 mb-2">{f.q}</h3>
+            <p class="text-base md:text-lg text-slate-700">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <!-- Section 9: Contact -->
+    <ServiceContactForm variant="partner" />
+  </div>
+</Layout>

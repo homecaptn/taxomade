@@ -1,30 +1,44 @@
 ---
 // src/components/ServiceContactForm.astro
-const { lang = 'en' } = Astro.props;
+const { lang = 'en', variant = 'default' } = Astro.props;
 const de = lang === 'de';
 const es = lang === 'es';
+// variant 'partner' (EN only, used on /partners/): cooperation wording plus company and business-type fields.
+// The backend only forwards known fields, so the partners page copies them into configurator_data.
+const partner = variant === 'partner';
 ---
 <section class="max-w-4xl mx-auto mb-24 bg-slate-900 rounded-3xl p-8 md:p-12 text-white shadow-xl relative overflow-hidden" id="contact-form">
   <div class="absolute top-0 right-0 w-64 h-64 bg-slate-800 rounded-bl-full -z-0"></div>
   <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
     <div>
-      <h2 class="text-3xl md:text-4xl font-bold mb-6">{de ? 'Bereit für den Start?' : es ? '¿Empezamos?' : <>Ready to get started?</>}</h2>
-      <p class="text-slate-300 mb-8 text-lg">{de ? 'Schreiben Sie uns eine Nachricht. Wir melden uns persönlich mit den nächsten Schritten.' : es ? 'Envíanos un mensaje y te responderemos personalmente con los siguientes pasos.' : <>Send us a message and we will personally get back to you with the next steps.</>}</p>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">{partner ? <>Start a cooperation</> : de ? 'Bereit für den Start?' : es ? '¿Empezamos?' : <>Ready to get started?</>}</h2>
+      <p class="text-slate-300 mb-8 text-lg">{partner ? <>Tell us who you are and what your clients need in Greece. We reply personally and suggest a simple way to work together.</> : de ? 'Schreiben Sie uns eine Nachricht. Wir melden uns persönlich mit den nächsten Schritten.' : es ? 'Envíanos un mensaje y te responderemos personalmente con los siguientes pasos.' : <>Send us a message and we will personally get back to you with the next steps.</>}</p>
       
       <ul class="space-y-4 mb-8">
         <li class="flex items-center text-slate-200">
-          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{de ? 'Unverbindlich' : es ? 'Sin compromiso' : <>
+          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{partner ? <>Free to start, no contract</> : de ? 'Unverbindlich' : es ? 'Sin compromiso' : <>
           No commitment required
         </>}</li>
         <li class="flex items-center text-slate-200">
-          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{de ? 'Betreuung auf Deutsch' : es ? 'Atención en español' : <>
+          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{partner ? <>English, German, Spanish or Greek</> : de ? 'Betreuung auf Deutsch' : es ? 'Atención en español' : <>
           Plain-English support
         </>}</li>
         <li class="flex items-center text-slate-200">
-          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{de ? 'Sicherer Umgang mit Ihren Dokumenten' : es ? 'Gestión segura de tus documentos' : <>
+          <svg class="w-6 h-6 text-emerald-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>{partner ? <>One fixed contact person</> : de ? 'Sicherer Umgang mit Ihren Dokumenten' : es ? 'Gestión segura de tus documentos' : <>
           Secure document handling
         </>}</li>
-      </ul>
+      </ul>{partner && (
+        <div class="space-y-3 text-slate-300">
+          <a href="mailto:info@taxomade.com" class="flex items-center hover:text-white transition-colors">
+            <svg class="w-5 h-5 text-slate-400 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            info@taxomade.com
+          </a>
+          <a href="https://wa.me/491743426818?text=Hi%20taxomade%2C%20we%27d%20like%20to%20talk%20about%20a%20cooperation." target="_blank" rel="noopener noreferrer" data-cta="partners-whatsapp" class="flex items-center hover:text-white transition-colors">
+            <svg class="w-5 h-5 text-emerald-400 mr-3 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+            WhatsApp: +49 174 3426818
+          </a>
+        </div>
+      )}
     </div>
     
     <div class="bg-white p-6 md:p-8 rounded-2xl text-slate-900 shadow-md">
@@ -40,8 +54,17 @@ const es = lang === 'es';
 
       <form id="service-contact-form" class="space-y-4">
         <input type="hidden" name="destination" value="greece" />
-        <input type="hidden" name="configurator_data" value="" />
-        <input type="hidden" name="_autoresponse" value="Hi there,
+        {partner ? <input type="hidden" name="configurator_data" value="Partner inquiry (/partners/)" /> : <input type="hidden" name="configurator_data" value="" />}
+        {partner ? <input type="hidden" name="_autoresponse" value="Hi there,
+
+Thank you for your interest in a cooperation with taxomade! We've received your message and one of us will personally get back to you very shortly.
+
+We'll suggest a fixed contact person and a simple way to work together that fits your business.
+
+Talk soon,
+Leonard & Manoli
+taxomade® — The Tax Nomad Setup
+info@taxomade.com" /> : <input type="hidden" name="_autoresponse" value="Hi there,
 
 Thank you for reaching out to taxomade! We've received your request and one of us will personally get back to you very shortly.
 
@@ -50,7 +73,7 @@ In the meantime, sit back and relax — handling the paperwork is our job. We're
 Talk soon,
 Leonard & Manoli
 taxomade® — The Tax Nomad Setup
-info@taxomade.com" />
+info@taxomade.com" />}
 
         <div>
           <label class="block text-sm font-bold text-slate-700 mb-1" for="name">{de ? 'Name' : es ? 'Nombre' : 'Name'}</label>
@@ -59,20 +82,55 @@ info@taxomade.com" />
         <div>
           <label class="block text-sm font-bold text-slate-700 mb-1" for="email">{de ? 'E-Mail' : es ? 'Correo electrónico' : 'Email'}</label>
           <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-800 focus:border-transparent transition-all" placeholder={de ? 'max@beispiel.de' : es ? 'maria@ejemplo.com' : 'jane@example.com'} required>
-        </div>
+        </div>{partner && (
+          <div class="space-y-4">
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1" for="company">Company</label>
+              <input type="text" id="company" name="company" data-partner-field="Company" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-800 focus:border-transparent transition-all" placeholder="Company name" autocomplete="organization">
+            </div>
+            <div>
+              <label class="block text-sm font-bold text-slate-700 mb-1" for="business_type">Type of business</label>
+              <select id="business_type" name="business_type" data-partner-field="Type of business" class="w-full px-4 py-3 rounded-lg border border-slate-200 bg-white focus:outline-none focus:ring-2 focus:ring-blue-800 focus:border-transparent transition-all">
+                <option value="">Please choose</option>
+                <option>Real estate agency</option>
+                <option>Relocation / moving company</option>
+                <option>Tax advisor / accountant abroad</option>
+                <option>Employer / HR team</option>
+                <option>Coworking / coliving space</option>
+                <option>Law firm</option>
+                <option>Insurance broker</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+        )}
         <div>
           <label class="block text-sm font-bold text-slate-700 mb-1" for="message">{de ? 'Nachricht' : es ? 'Mensaje' : 'Message'}</label>
-          <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-800 focus:border-transparent transition-all" placeholder={de ? 'Beschreiben Sie kurz Ihre Situation …' : es ? 'Cuéntanos brevemente tu situación…' : 'Tell us about your situation...'} required></textarea>
+          <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-800 focus:border-transparent transition-all" placeholder={partner ? 'Who are your clients and what do they need in Greece?' : de ? 'Beschreiben Sie kurz Ihre Situation …' : es ? 'Cuéntanos brevemente tu situación…' : 'Tell us about your situation...'} required></textarea>
         </div>
-        <button type="submit" id="service-submit-btn" class="w-full bg-blue-800 hover:bg-slate-900 text-white font-bold py-4 rounded-xl transition-colors duration-200 shadow-sm mt-2">{de ? 'Nachricht senden' : es ? 'Enviar mensaje' : <>
+        <button type="submit" id="service-submit-btn" class="w-full bg-blue-800 hover:bg-slate-900 text-white font-bold py-4 rounded-xl transition-colors duration-200 shadow-sm mt-2">{partner ? <>Send cooperation request</> : de ? 'Nachricht senden' : es ? 'Enviar mensaje' : <>
           Contact Now
         </>}</button>
         <p class="text-center text-xs text-slate-500 mt-3">{de ? 'Wir antworten innerhalb weniger Stunden, 7 Tage die Woche.' : es ? 'Respondemos en pocas horas, los 7 días de la semana.' : <>We reply within hours, 7 days a week.</>}</p>
       </form>
     </div>
   </div>
-</section>
-
+</section>{partner && <script is:inline>
+  (() => {
+    const form = document.getElementById('service-contact-form');
+    if (!form) return;
+    const target = form.querySelector('input[name="configurator_data"]');
+    const fields = form.querySelectorAll('[data-partner-field]');
+    const sync = () => {
+      const parts = ['Partner inquiry (/partners/)'];
+      fields.forEach((f) => { if (f.value.trim()) parts.push(f.dataset.partnerField + ': ' + f.value.trim()); });
+      target.value = parts.join(' | ');
+    };
+    fields.forEach((f) => { f.addEventListener('input', sync); f.addEventListener('change', sync); });
+    // Registered before the submit handler (which waits for DOMContentLoaded), so it runs first and also catches autofill.
+    form.addEventListener('submit', sync);
+  })();
+</script>}
 {de ? <script is:inline>
   document.addEventListener('DOMContentLoaded', () => {
     const form = document.getElementById('service-contact-form');

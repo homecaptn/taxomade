@@ -1,0 +1,25 @@
+# taxomade
+
+> taxomade is an accounting and tax firm in Greece that cooperates with agencies and advisors whose clients move to Greece.
+
+taxomade looks after freelancers, remote workers and company founders who live in or move to Greece. Work is done fully remotely for all of Greece, in English, German, Spanish and Greek, by an in-house state-certified accountant (Economic Chamber of Greece, license 0137209) and a licensed attorney (Athens Bar Association).
+
+## Services
+
+- [Home](https://taxomade.com/): Overview of all services for people moving to Greece
+- [Ongoing bookkeeping](https://taxomade.com/greece/ongoing-bookkeeping/): Monthly bookkeeping from €89/month, myDATA, VAT and the annual tax return included
+- [50% tax break (Article 5C)](https://taxomade.com/greece/50-percent-tax-break/): Eligibility check, preparation and filing of the Article 5C application
+- [Digital Nomad Visa](https://taxomade.com/greece/digital-nomad-visa/): Preparation of the Greek Digital Nomad Visa application file
+- [Health insurance](https://taxomade.com/greece/health-insurance/): Health insurance advice in cooperation with BDAE
+- [Article 5C tax calculator](https://taxomade.com/greece/5c-tax-calculator/): Estimate savings under the Greek 50% tax break
+- [Deutsch](https://taxomade.com/de/): German version of the site
+- [Español](https://taxomade.com/es/): Spanish version of the site
+
+## Cooperation
+
+- [Partners](https://taxomade.com/partners/): Cooperation for real estate agents, relocation companies, tax advisors abroad, employers and HR teams, coworking and coliving spaces, law firms and insurance brokers. Starting a cooperation is free and needs no contract.
+
+## Guides
+
+- [Knowledge Hub](https://taxomade.com/guides/): Guides on Greek taxes, bookkeeping, EFKA, myDATA, the Digital Nomad Visa and Article 5C
+
