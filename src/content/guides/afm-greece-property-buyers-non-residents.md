@@ -2,7 +2,7 @@
 title: "Greek AFM for Non-Resident Property Buyers (2026)"
 description: "How UK and US buyers get a Greek AFM remotely, what to file after buying (E9, ENFIA, rent), and the 15% transfer tax for non-EU tax residents from July 2027."
 pubDate: 2026-10-13
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 category: "afm"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -15,7 +15,7 @@ faq:
   - question: "Do I have to file a Greek tax return every year if I own a holiday home but earn no income in Greece?"
     answer: "No. Non-residents file an income tax return (E1) only if they have real Greek-source income, such as rent. A holiday home that is not let out triggers the E9 property declaration on purchase and the annual ENFIA property tax, which AADE assesses automatically. Greece's deemed living-cost presumptions for a home or car do not apply to non-residents, and the presumption for asset purchases, such as the price of the home, applies only if you have Greek income."
   - question: "How is rental income from a Greek property taxed for non-residents?"
-    answer: "Rental income is taxed separately on a progressive scale: 15% up to €12,000, 25% from €12,000 to €24,000, 35% from €24,000 to €36,000 and 45% above that (income from 1 January 2026). There is no tax-free allowance; individuals get only a flat 5% deemed deduction for maintenance. UK and US residents then declare the same income at home and claim credit for the Greek tax under the respective treaty."
+    answer: "Rental income is taxed separately on a progressive scale: 15% up to €12,000, 25% from €12,000 to €24,000, 35% from €24,000 to €36,000 and 45% above that (income from 1 January 2026). There is no tax-free allowance; individuals get only a flat 5% deemed deduction for maintenance. UK and US residents then declare the same income at home and claim a credit there for the Greek tax paid, under their domestic rules and the credit article of the applicable treaty (Article XIV of both the 1953 UK and the 1950 US convention)."
   - question: "Is Greece really raising the transfer tax to 15% for non-EU buyers?"
     answer: "Yes, it is now law. Under article 16 of Law 5355/2026, individuals who are tax residents of a country outside the EU/EEA pay 15% instead of 3% (15.45% instead of 3.09% with the municipal surcharge) when buying a home, on final contracts signed from 1 July 2027. The test is tax residence, not nationality. Buyers entitled to the first-home exemption (article 42 of the Property Tax Code) are excepted; a Golden Visa purchase alone does not exempt you, and commercial property and land are not affected."
 ---
@@ -83,7 +83,7 @@ The bands are progressive (each slice at its own rate), there is no tax-free amo
 
 ### Short-term letting
 
-If the plan is Airbnb: every short-term let (up to 59 days) needs a registry number (AMA) from AADE, a declaration per stay by the 20th of the following month, and a climate resilience fee (€8 per night April to October, €2 November to March; €15 / €4 for villas over 80 m²) collected from guests. Up to two properties are taxed as rental income; from the third, it is a business with VAT. New registrations are frozen in the 1st, 2nd and 3rd municipal districts of Athens and, since 1 July 2026, in the 1st municipal community of central Thessaloniki, both until 31 December 2026. An extension to the end of 2027 was announced in September 2026, but no decision had been published by mid-November 2026. Under article 5 of Law 5313/2026, a property in these areas that changes hands during the owner's lifetime, by sale or by gift, is deleted from the registry and cannot be re-registered while the freeze lasts: the seller's AMA does not pass to you. Fines start at €20,000, and Golden Visa properties may not be short-term let at all (Law 5100/2024). More in [rental income tax for foreign owners](/guides/rental-income-tax-greece-foreign-owners/).
+If the plan is Airbnb: every short-term let (up to 59 days) needs a registry number (AMA) from AADE, a declaration per stay by the 20th of the following month, and a climate resilience fee (€8 per night April to October, €2 November to March; €15 / €4 for villas over 80 m²) collected from guests. Up to two properties are taxed as rental income; from the third, it is a business with VAT. New registrations are frozen in the 1st, 2nd and 3rd municipal districts of Athens and, since 1 July 2026, in the 1st municipal community of central Thessaloniki, both until 31 December 2026. An extension to the end of 2027 was announced in September 2026; check whether the decision has been published before you buy. Under article 5 of Law 5313/2026, a property in these areas that changes hands during the owner's lifetime, by sale or by gift, is deleted from the registry and cannot be re-registered while the freeze lasts: the seller's AMA does not pass to you. Letting without a registry number in these areas costs at least €20,000 (50% of the rental income, €40,000 minimum for a repeat in the same year), and Golden Visa properties may not be short-term let at all (Law 5100/2024). More in [rental income tax for foreign owners](/guides/rental-income-tax-greece-foreign-owners/).
 
 ## Transfer tax, VAT and the 2027 change
 
@@ -97,7 +97,7 @@ For a UK or US buyer this is the single biggest number in the calculation: on a 
 
 **UK residents** are taxed on worldwide income, so Greek rent goes on the Foreign pages (SA106) of the Self Assessment return. The UK–Greece convention dates from 1953 and has no article on property income; Greece taxes the rent under its own law and the UK gives credit for the Greek tax, capped at the UK tax on the same income (Article XIV, helpsheet HS263).
 
-**US citizens and residents** report the rent on their US return and claim the foreign tax credit for Greek tax paid; the 1950 US–Greece treaty contains a saving clause, so US tax applies regardless. Property held directly is not reportable on Form 8938 or the FBAR, but a [Greek bank account](/guides/open-bank-account-greece/) opened for the purchase is: on the FBAR once all foreign accounts together exceed $10,000 at any point in the year, and on Form 8938 above its higher thresholds.
+**US citizens and residents** report the rent on their US return and claim the foreign tax credit for Greek tax paid. The 1950 US–Greece treaty provides for that credit, subject to US law (Article XIV), and its saving clause means US tax applies regardless of the treaty. Property held directly is not reportable on Form 8938 or the FBAR, but a [Greek bank account](/guides/open-bank-account-greece/) opened for the purchase is: on the FBAR once all foreign accounts together exceed $10,000 at any point in the year, and on Form 8938 above its higher thresholds.
 
 ## Common mistakes
 
@@ -126,7 +126,7 @@ No. Non-residents file an income tax return (E1) only if they have real Greek-so
 
 ### How is rental income from a Greek property taxed for non-residents?
 
-Rental income is taxed separately on a progressive scale: 15% up to €12,000, 25% from €12,000 to €24,000, 35% from €24,000 to €36,000 and 45% above that (income from 1 January 2026). There is no tax-free allowance; individuals get only a flat 5% deemed deduction for maintenance. UK and US residents then declare the same income at home and claim credit for the Greek tax under the respective treaty.
+Rental income is taxed separately on a progressive scale: 15% up to €12,000, 25% from €12,000 to €24,000, 35% from €24,000 to €36,000 and 45% above that (income from 1 January 2026). There is no tax-free allowance; individuals get only a flat 5% deemed deduction for maintenance. UK and US residents then declare the same income at home and claim a credit there for the Greek tax paid, under their domestic rules and the credit article of the applicable treaty (Article XIV of both the 1953 UK and the 1950 US convention).
 
 ### Is Greece really raising the transfer tax to 15% for non-EU buyers?
 
@@ -136,4 +136,4 @@ Yes, it is now law. Under article 16 of Law 5355/2026, individuals who are tax r
 
 At taxomade we prepare and file the annual obligations for non-resident owners: the E9 declaration, the ENFIA review, the income tax return where there is rental income, and, under a power of attorney, the AFM application and tax representative appointment. The service is quoted individually, based on the number of properties and whether they are let. Message us on WhatsApp with the property details for a quote, or use the contact form. If you also work from Greece, see [our monthly bookkeeping](/greece/ongoing-bookkeeping/).
 
-*Rules as of November 2026 (sources: AADE decisions A.1185/2023 and A.1069/2024, Law 5246/2025, Law 5100/2024, Income Tax Code art. 33; Law 4446/2016, art. 111, as amended by Law 5313/2026 (ΦΕΚ Α' 102/25.6.2026), art. 5; joint ministerial decision 225563 ΕΞ 2025; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 16 and 17).*
+*Rules as of December 2026 (sources: AADE decisions A.1185/2023 and A.1069/2024, Law 5246/2025, Law 5100/2024, Income Tax Code art. 33; Law 4446/2016, art. 111, as amended by Law 5313/2026 (ΦΕΚ Α' 102/25.6.2026), art. 5; joint ministerial decision 225563 ΕΞ 2025 (ΦΕΚ Β' 7200/31.12.2025); AADE press release on ENFIA 2026, 15.3.2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 16, 17 and 53(8); AADE circular Ο.3055/2026; UK–Greece convention 1953 and US–Greece convention 1950, art. XIV).*

@@ -2,7 +2,7 @@
 title: "Greek Tax Residency 2026: The 183-Day Rule Explained"
 description: "The 183-day rule, centre of vital interests, double tax treaties and Article 5C: when Greece actually taxes you as a resident."
 pubDate: 2026-04-22
-updatedDate: 2026-11-28
+updatedDate: 2026-12-07
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -108,4 +108,4 @@ They file in both. The US taxes by citizenship, and the 1950 treaty does not sto
 
 Apply to transfer your tax residency abroad by around 10 March of the year after you leave (the last working day of the first ten days of March), with a foreign tax residency certificate by early September. AADE accepts late filings until 31 December of the following year.
 
-*Rules as of November 2026 (sources: Income Tax Code (Law 4172/2013) arts. 4 and 5C; AADE decision POL.1201/2017; AADE FAQ for non-residents, November 2025; AADE page on transferring tax residency abroad; IRS inflation adjustments for tax year 2026).*
+*Rules as of December 2026 (sources: Income Tax Code (Law 4172/2013) arts. 4 and 5C; AADE decision POL.1201/2017; AADE page on tax residence of natural persons; AADE FAQ for non-residents, November 2025; AADE page on transferring tax residency abroad; IRS Rev. Proc. 2025-32).*

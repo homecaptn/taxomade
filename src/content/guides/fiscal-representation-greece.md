@@ -2,7 +2,7 @@
 title: "Fiscal Representative in Greece: Who Needs One in 2026"
 description: "Fiscal representative in Greece: optional for non-residents since 2024, still required for non-EU VAT. Who needs one, how to appoint and remove one."
 pubDate: 2026-11-16
-updatedDate: 2026-11-29
+updatedDate: 2026-12-07
 category: "tax"
 faq:
   - question: "Do I need a tax representative in Greece as a non-resident?"
@@ -164,4 +164,4 @@ No. The representative exists only for people who are tax resident abroad. Once 
 
 You declare the change in myAADE through My Requests within 30 days. The representative can also withdraw unilaterally in myAADE. You then have 30 days to name a new one or confirm you want notices at your own contact details; if you do nothing, AADE treats you as having chosen your own contact details.
 
-*Rules as of November 2026 (sources: Tax Procedure Code, Law 5104/2024, art. 8; AADE decision A.1069/2024, ΦΕΚ Β' 2671/02.05.2024, as amended by A.1125/2024, ΦΕΚ Β' 4556/05.08.2024; VAT Code, Law 5144/2024, arts. 40(1)(γ) and 41(3)(δ)–(ε); ΠΟΛ.1281/1993; ΠΟΛ.1283/2013; AADE decision Δ.ΟΡΓ.Α 81389/2025, ΦΕΚ Β' 3433/03.07.2025; AADE FAQ for Greeks abroad and non-residents, November 2025).*
+*Rules as of December 2026 (sources: Tax Procedure Code, Law 5104/2024, art. 8; AADE decision A.1069/2024, ΦΕΚ Β' 2671/02.05.2024, as amended by A.1125/2024, ΦΕΚ Β' 4556/05.08.2024; VAT Code, Law 5144/2024, arts. 40(1)(γ) and 41(3)(δ)–(ε); ΠΟΛ.1281/1993; ΠΟΛ.1283/2013; AADE decision Δ.ΟΡΓ.Α 81389/2025, ΦΕΚ Β' 3433/03.07.2025, and AADE press release of 10.07.2025; AADE FAQ for Greeks abroad and non-residents, November 2025).*
