@@ -1,0 +1,148 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+
+// German translation of src/pages/greece/health-insurance.astro (same layout and sections).
+const alternates = [
+  { lang: 'en', href: '/greece/health-insurance/' },
+  { lang: 'de', href: '/de/krankenversicherung-griechenland/' },
+];
+
+// BDAE partner links (Orga-Nr. T258845, tracking code M258845) – same links as on the EN page
+const BDAE_INFINITY_URL = 'https://oapp.bdae.com/en/agent/expat-infinity-basepricefinder?m=2&mid=M258845';
+const BDAE_SMART_URL = 'https://oapp.bdae.com/en/expat-smart-pricefinder?m=2&mid=M258845';
+const BDAE_ENTITLEMENT_URL = 'https://oapp.bdae.com/en/entitlement-pricefinder?m=2&mid=M258845';
+const BDAE_LIABILITY_URL = 'https://oapp.bdae.com/de/expat-haftpflicht-preisermittlung?m=2&mid=M258845';
+
+const faq = [
+  {
+    "question": "Brauche ich in Griechenland eine private Krankenversicherung?",
+    "answer": "Nicht, wenn Sie als Angestellter oder Selbstständiger in Griechenland über die EFKA versichert sind; Ihre Beiträge enthalten den öffentlichen Krankenversicherungsschutz. Eine private Versicherung brauchen Sie meist für ein Visum oder einen Aufenthaltstitel, solange Ihre Anmeldung in Griechenland noch nicht abgeschlossen ist, oder wenn Sie Privatkliniken und weltweiten Schutz möchten."
+  },
+  {
+    "question": "Ist in den EFKA-Beiträgen eine Krankenversicherung enthalten?",
+    "answer": "Ja. Ihre Sozialversicherungsbeiträge an die EFKA enthalten den öffentlichen Krankenversicherungsschutz über die EOPYY, den staatlichen Träger der Gesundheitsversorgung – für Sie und in der Regel auch für Ihre Angehörigen."
+  },
+  {
+    "question": "Ist für das griechische Digital-Nomad-Visum eine private Krankenversicherung Pflicht?",
+    "answer": "Ja. Das Digital-Nomad-Visum und der Aufenthaltstitel für finanziell unabhängige Personen verlangen beide einen Nachweis über eine Krankenversicherung, die Sie in Griechenland abdeckt. Die genauen Anforderungen klären Sie am besten mit Ihrem Konsulat."
+  },
+  {
+    "question": "Kann taxomade mir einen Krankenversicherungstarif empfehlen?",
+    "answer": "Nein. Wir arbeiten mit BDAE als Partner zusammen, Beratung und Antrag laufen aber direkt über BDAE. Wir vergleichen keine Tarife und nennen keine Preise."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "de",
+  "mainEntity": faq.map((item) => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+};
+---
+
+<Layout title="Krankenversicherung in Griechenland für Expats: EFKA oder privat | taxomade" description="Krankenversicherung in Griechenland: was die EFKA abdeckt, wann Sie privat versichert sein sollten (Visum, Lücken, weltweiter Schutz) und unser Partner BDAE." lang="de" alternates={alternates}>
+  <main class="pt-32 pb-24 md:pt-40 bg-white">
+    <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-sm font-bold uppercase tracking-wider text-blue-800 mb-4">Krankenversicherung</p>
+      <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight leading-tight">Kranken&shy;versicherung in Griechenland: EFKA oder privat</h1>
+      <p class="text-xl text-slate-600 mb-12 leading-relaxed">
+        Wer in Griechenland lebt und arbeitet, ist in der Regel über das öffentliche System versichert. Viele Zugezogene brauchen oder möchten trotzdem zusätzlich eine private Versicherung. So passt beides zusammen.
+      </p>
+
+      <div class="prose prose-slate prose-lg max-w-none">
+        <h2>EFKA: öffentlicher Schutz über Ihre Sozialversicherung</h2>
+        <p>
+          Sobald Sie in Griechenland als Selbstständiger oder Angestellter angemeldet sind, zahlen Sie Sozialversicherungsbeiträge an die EFKA. Diese Beiträge enthalten den öffentlichen Krankenversicherungsschutz über die EOPYY, den staatlichen Träger der Gesundheitsversorgung. Als Freelancer zahlen Sie sie jeden Monat, ab dem ersten Monat Ihrer Tätigkeit. Wie die Beitragsklassen funktionieren, erklärt unser <a href="/guides/efka-social-security-freelancers-greece/">EFKA-Ratgeber für Freelancer</a> (Englisch).
+        </p>
+        <p>
+          Der öffentliche Schutz gibt Ihnen Zugang zu staatlichen Krankenhäusern und Vertragsärzten. Die Wartezeiten können lang sein, und nicht überall wird Englisch gesprochen. Deshalb schließen viele zusätzlich eine private Versicherung ab.
+        </p>
+
+        <h2>Wer meist eine private Versicherung braucht</h2>
+        <ul>
+          <li><strong>Visumantragsteller aus Nicht-EU-Ländern.</strong> Das <a href="/de/digital-nomad-visum-griechenland/">Digital-Nomad-Visum</a> und der Aufenthaltstitel für finanziell unabhängige Personen verlangen beide einen Nachweis über eine Krankenversicherung, die Sie in Griechenland abdeckt. Welchen Wortlaut der Nachweis genau haben muss, erfahren Sie bei Ihrem Konsulat.</li>
+          <li><strong>Wer (noch) nicht über die EFKA versichert ist.</strong> Zum Beispiel Remote-Angestellte ausländischer Unternehmen, Rentner ohne S1-Formular oder alle, deren Anmeldung in Griechenland noch nicht abgeschlossen ist.</li>
+          <li><strong>Wer mehr möchte.</strong> Privatkliniken, englischsprachige Ärzte und ein Schutz, der auch auf Reisen oder bei Aufenthalten in der Heimat gilt.</li>
+        </ul>
+
+        <h2>Unsere eigene Erfahrung</h2>
+        <p>
+          Wir, Manoli und Leonard, sind beide seit Jahren bei BDAE versichert, mit einer internationalen Krankenversicherung sowie einer Haftpflicht- und Unfallversicherung. Wir sind in den letzten Jahren auch viel gereist, und es tut gut zu wissen, dass wir auch in anderen Ländern abgesichert sind. Das ist unsere persönliche Erfahrung; was abgedeckt ist, hängt vom Tarif ab, den Sie bei BDAE wählen.
+        </p>
+      </div>
+
+      <!-- Partner box -->
+      <section class="mt-12 rounded-2xl border border-slate-200 bg-slate-50 p-6 md:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-6">
+          <img src="/images/partners/bdae.svg" alt="BDAE-Logo" class="h-12 w-auto shrink-0" width="188" height="50" loading="lazy" />
+          <div>
+            <p class="text-lg font-bold text-slate-900 mb-1">Unser Partner für internationale Krankenversicherung: BDAE</p>
+            <p class="text-slate-600">BDAE (Hamburg) ist auf Krankenversicherungen für Menschen im Ausland spezialisiert. Beratung und Antrag laufen direkt über BDAE. Wir vergleichen keine Tarife, nennen keine Preise und helfen nicht beim Antrag.</p>
+          </div>
+        </div>
+        <div class="mt-6 grid gap-3 sm:grid-cols-2">
+          <a href={BDAE_INFINITY_URL} target="_blank" rel="sponsored noopener" data-cta="bdae-infinity" class="flex flex-col justify-center px-6 py-4 rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors">
+            <span class="text-base font-bold">Expat Infinity</span>
+            <span class="text-sm text-slate-300">Langfristiger Schutz ohne zeitliche Begrenzung</span>
+          </a>
+          <a href={BDAE_SMART_URL} target="_blank" rel="sponsored noopener" data-cta="bdae-smart" class="flex flex-col justify-center px-6 py-4 rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors">
+            <span class="text-base font-bold">Expat Smart</span>
+            <span class="text-sm text-slate-300">Schutz für bis zu 5 Jahre</span>
+          </a>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">Welcher Tarif zu Ihnen passt, klären Sie direkt mit BDAE.</p>
+        <p class="mt-6 text-xs text-slate-500">Wir erhalten unter Umständen eine Provision von unseren Partnern. Das ändert nichts an Ihrem Preis.</p>
+      </section>
+
+      <div class="prose prose-slate prose-lg max-w-none mt-12">
+        <h2>Weitere sinnvolle Versicherungen</h2>
+        <p>
+          Die Krankenversicherung ist das Wichtigste, aber nicht die einzige Absicherung, an die Sie beim Umzug ins Ausland denken sollten. BDAE bietet außerdem:
+        </p>
+        <ul>
+          <li><strong>Anwartschaftsversicherung.</strong> Wenn Sie noch nicht sicher sind, ob Sie langfristig im Ausland bleiben, können Sie Ihren aktuellen Gesundheitszustand festschreiben lassen und später ohne neue Gesundheitsprüfung in einen vollen internationalen Schutz wechseln. Sinnvoll zum Beispiel, bevor Sie die gesetzliche Krankenversicherung in Deutschland verlassen. <a href={BDAE_ENTITLEMENT_URL} target="_blank" rel="sponsored noopener" data-cta="bdae-entitlement">Zur Anwartschaftsversicherung</a> (Englisch)</li>
+          <li><strong>Privathaftpflichtversicherung.</strong> Deckt Schäden ab, die Sie anderen zufügen, weltweit gültig. Die Expat Haftpflicht von BDAE steht deutschen Staatsangehörigen offen. <a href={BDAE_LIABILITY_URL} target="_blank" rel="sponsored noopener" data-cta="bdae-liability">Zur Haftpflichtversicherung</a></li>
+          <li><strong>Unfallversicherung.</strong> Leistet, wenn ein Unfall zu einer dauerhaften Invalidität führt, egal wo auf der Welt er passiert. Fragen Sie BDAE direkt nach Expat Accident.</li>
+        </ul>
+        <p class="text-sm">Beratung und Antrag laufen bei allen Produkten direkt über BDAE.</p>
+      </div>
+
+      <section class="mt-12 rounded-2xl border border-emerald-100 bg-emerald-50/60 p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Die Krankenversicherung ist nur ein Baustein</h2>
+        <p class="text-slate-700 mb-6">Ihre EFKA-Anmeldung, Ihre Steuernummer und Ihre Buchhaltung entscheiden, wie Sie versichert sind und was Sie zahlen. Sie sind nicht sicher, ob bei Ihnen alles vollständig ist? Wir prüfen es kostenlos.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="https://wa.me/491743426818?text=Hallo%20taxomade%2C%20ich%20h%C3%A4tte%20gern%20einen%20kostenlosen%20Check%20meiner%20Situation%20in%20Griechenland." target="_blank" rel="noopener" data-cta="health-insurance-whatsapp" class="inline-flex items-center justify-center px-6 py-3 text-base font-bold rounded-xl text-white bg-emerald-600 hover:bg-emerald-700 transition-colors">Kostenloser Check per WhatsApp</a>
+          <a href="/de/buchhaltung-griechenland/" class="inline-flex items-center justify-center px-6 py-3 text-base font-bold rounded-xl text-slate-700 bg-white border-2 border-slate-200 hover:border-slate-300 transition-colors">Zu unserer Buchhaltung</a>
+        </div>
+      </section>
+      <section class="mt-16">
+        <h2 class="text-3xl font-bold text-slate-900 mb-8">Häufige Fragen</h2>
+        <div class="space-y-4">
+          {faq.map((item) => (
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+              <h3 class="text-lg font-bold text-slate-900 mb-2">{item.question}</h3>
+              <p class="text-slate-700">{item.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </article>
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <GoogleReviews lang="de" />
+
+    <RelatedGuides
+      lang="de"
+      category="tax"
+      pinned={["selbststaendig-machen-griechenland", "umzug-griechenland-aus-deutschland-steuern", "steuern-selbststaendige-griechenland-2026"]}
+      title="Weiterlesen"
+      subtitle="Unsere Ratgeber zu Anmeldung, Sozialversicherung und Steuern in Griechenland."
+    />
+  </main>
+</Layout>

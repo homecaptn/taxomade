@@ -3,6 +3,12 @@ import Layout from '../../layouts/Layout.astro';
 import GoogleReviews from '../../components/GoogleReviews.astro';
 import RelatedGuides from '../../components/RelatedGuides.astro';
 
+// hreflang: German translation of this page
+const alternates = [
+  { lang: 'en', href: '/greece/health-insurance/' },
+  { lang: 'de', href: '/de/krankenversicherung-griechenland/' },
+];
+
 // BDAE partner links (Orga-Nr. T258845, tracking code M258845)
 const BDAE_INFINITY_URL = 'https://oapp.bdae.com/en/agent/expat-infinity-basepricefinder?m=2&mid=M258845';
 const BDAE_SMART_URL = 'https://oapp.bdae.com/en/expat-smart-pricefinder?m=2&mid=M258845';
@@ -11,7 +17,7 @@ const BDAE_LIABILITY_URL = 'https://oapp.bdae.com/de/expat-haftpflicht-preisermi
 const faqSchema = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need private health insurance in Greece?", "acceptedAnswer": {"@type": "Answer", "text": "Not if you are covered through EFKA as an employee or self-employed person in Greece; your contributions include public health cover. You usually need private insurance for a visa or residence permit, before your Greek registration is complete, or if you want private hospitals and worldwide cover."}}, {"@type": "Question", "name": "Does EFKA include health insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. EFKA social security contributions include public health cover through EOPYY, the national health service provider, for you and usually your dependants."}}, {"@type": "Question", "name": "Is private health insurance required for the Greek Digital Nomad Visa?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Digital Nomad Visa, the financially independent person permit and the Golden Visa all require proof of health insurance that covers you in Greece. Check the exact requirements with your consulate."}}, {"@type": "Question", "name": "Can taxomade recommend a health insurance plan?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work with BDAE as a partner, but advice and applications are handled directly by BDAE. We don't compare plans or quote prices."}}]};
 ---
 
-<Layout title="Health Insurance in Greece for Expats: EFKA vs Private Cover | taxomade" description="Health insurance in Greece for expats: what EFKA covers, when you need private cover (visas, gaps, worldwide protection), liability and accident cover, and our partner BDAE.">
+<Layout title="Health Insurance in Greece for Expats: EFKA vs Private Cover | taxomade" description="Health insurance in Greece for expats: what EFKA covers, when you need private cover (visas, gaps, worldwide protection), liability and accident cover, and our partner BDAE." alternates={alternates}>
   <main class="pt-32 pb-24 md:pt-40 bg-white">
     <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <p class="text-sm font-bold uppercase tracking-wider text-blue-800 mb-4">Health insurance</p>
