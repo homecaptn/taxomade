@@ -2,6 +2,7 @@
 title: "5C Griechenland: 50 % Steuervorteil für Zuzügler (2026)"
 description: "5C Griechenland: 7 Jahre nur 50 % Einkommensteuer nach dem Umzug. Voraussetzungen, Fristen, Antrag und typische Fehler – verständlich erklärt."
 pubDate: 2026-11-17
+updatedDate: 2026-12-08
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 translationOf: "50-percent-tax-break-article-5c"
@@ -11,7 +12,7 @@ faq:
   - question: "Bis wann muss ich den Antrag nach Artikel 5C stellen?"
     answer: "Beginnt Ihre Tätigkeit spätestens am 2. Juli, stellen Sie den Antrag bis zum 31. Dezember desselben Jahres. Beginnt sie nach dem 2. Juli, haben Sie bis zum 31. Dezember des Folgejahres Zeit. Wer bis zum 2. Juli angefangen hat und die Frist verpasst, kann im Folgejahr noch beantragen; die Regelung beginnt dann aber erst in diesem Jahr."
   - question: "Mit welchen Unterlagen weise ich nach, dass ich nicht in Griechenland steuerlich ansässig war?"
-    answer: "Nur für die Jahre, in denen die griechischen Daten Sie nicht schon als Nichtansässigen führen: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde (oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen), ersatzweise Ihren ausländischen Steuerbescheid oder Ihre Steuererklärung. Formulare nach dem DBA brauchen keine Apostille."
+    answer: "Nur für die Jahre, in denen die griechischen Daten Sie nicht schon als Nichtansässigen führen: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde (oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen), ersatzweise Ihren ausländischen Steuerbescheid oder Ihre Steuererklärung, und gibt es beides nicht, eine Wohnsitzbescheinigung einer anderen Behörde. Formulare nach dem DBA brauchen weder Apostille noch Übersetzung."
   - question: "Was passiert, wenn mein Antrag wegen fehlender Unterlagen abgelehnt wird?"
     answer: "Sie können die fehlenden Unterlagen bis zum 31. März des Folgejahres nachreichen. Das Finanzamt hebt die Ablehnung dann auf und entscheidet neu für das ursprüngliche Jahr."
   - question: "Bekomme ich 5C als Remote-Angestellter eines ausländischen Unternehmens?"
@@ -36,7 +37,7 @@ Dieser Ratgeber erklärt, wie der Steuervorteil funktioniert, wer ihn bekommt un
 
 ## Was der Steuervorteil nach 5C ist
 
-Wenn Sie die Voraussetzungen erfüllen und Ihren steuerlichen Wohnsitz nach Griechenland verlegen, zahlen Sie Einkommensteuer auf nur **50 % Ihrer Einkünfte aus Anstellung oder Unternehmen**. Außerdem bleiben die pauschal angesetzten Lebenshaltungskosten für Wohnung und privates Auto außen vor, wenn das Finanzamt Ihr fiktives Mindesteinkommen anhand des Lebensstandards ermittelt.
+Wenn Sie die Voraussetzungen erfüllen und Ihren steuerlichen Wohnsitz nach Griechenland verlegen, zahlen Sie Einkommensteuer auf nur **50 % Ihrer Einkünfte aus Anstellung oder Unternehmen**. Außerdem bleiben für dieselben sieben Jahre die pauschal angesetzten Lebenshaltungskosten für Ihre Wohnungen (Haupt- und Zweitwohnung) und privaten Autos außen vor, wenn das Finanzamt Ihr fiktives Mindesteinkommen anhand des Lebensstandards ermittelt.
 
 Die Regelung gilt **sieben Steuerjahre** und lässt sich nicht verlängern. Die Sozialversicherungsbeiträge (EFKA) sinken nicht. Weil die übrigen 50 % nach dem progressiven Tarif besteuert werden, sparen Sie in der Praxis oft mehr als die Hälfte Ihrer normalen Steuer.
 
@@ -47,7 +48,7 @@ Eine Einkommensuntergrenze gibt es nicht. Ob Sie 30.000 € oder 300.000 € ver
 Sie müssen *alle* folgenden Bedingungen erfüllen:
 
 1. **Bisher nicht ansässig:** Sie waren in mindestens 5 der 6 Jahre vor dem Umzug nicht in Griechenland steuerlich ansässig.
-2. **Herkunft:** Sie verlegen Ihren steuerlichen Wohnsitz aus einem EU- oder EWR-Staat oder aus einem Land, mit dem Griechenland ein Abkommen über die Amtshilfe in Steuersachen hat. Deutschland und Österreich erfüllen sie als EU-Staaten, die Schweiz über das Doppelbesteuerungsabkommen mit Informationsaustausch und die OECD-Amtshilfekonvention.
+2. **Herkunft:** Sie verlegen Ihren steuerlichen Wohnsitz aus einem EU- oder EWR-Staat oder aus einem Land, mit dem Griechenland ein Abkommen über die Amtshilfe in Steuersachen hat. Deutschland und Österreich erfüllen diese Bedingung als EU-Staaten, die Schweiz über das Doppelbesteuerungsabkommen mit Informationsaustausch und die OECD-Amtshilfekonvention.
 3. **Tätigkeit in Griechenland:** Sie treten eine Stelle bei einer griechischen Gesellschaft oder der griechischen Niederlassung eines ausländischen Unternehmens an, **oder** Sie melden ein Einzelunternehmen (ατομική επιχείρηση) in Griechenland an. Gewinne einer Gesellschaft wie einer IKE sind nicht begünstigt, nur das Gehalt von einem griechischen Arbeitgeber oder Einkünfte aus Ihrem eigenen Einzelunternehmen. Vergütungen an Geschäftsführer oder geschäftsführende Gesellschafter einer griechischen Gesellschaft gelten als Arbeitseinkommen ([AADE-Rundschreiben E.2224/2021](https://www.aade.gr/sites/default/files/2021-12/e_2224_2021ada.pdf)); Dividenden und Gesellschaftsgewinne nicht.
 4. **Bleibeabsicht:** Sie erklären, mindestens zwei Jahre in Griechenland zu bleiben, gerechnet ab dem 1. Januar des ersten Jahres der Regelung.
 
@@ -76,9 +77,9 @@ Die Frist hängt davon ab, wann Ihre Tätigkeit beginnt ([AADE](https://www.aade
 - **Beginn spätestens am 2. Juli:** Antrag bis **31. Dezember desselben Jahres**. Die Regelung gilt dann schon für dieses Jahr.
 - **Beginn nach dem 2. Juli:** Antrag bis **31. Dezember des Folgejahres**. Die Regelung beginnt dann im Folgejahr.
 
-Haben Sie bis zum 2. Juli angefangen, verschiebt ein verspäteter Antrag im Folgejahr den Beginn auf das Folgejahr; danach ist die Frist endgültig abgelaufen.
+Haben Sie bis zum 2. Juli angefangen, verschiebt ein verspäteter Antrag im Folgejahr den Beginn auf dieses Jahr; danach ist die Frist endgültig abgelaufen.
 
-Das Verfahren folgt der Entscheidung A.1087/2021 in der Fassung von [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). Bei Angestellten prüft das System die Anstellung automatisch im ERGANI-Register; passt alles, kommt die Entscheidung sofort. Sonst laden Sie Unterlagen hoch, meist eine Ansässigkeitsbescheinigung aus Ihrem bisherigen Land, und das Finanzamt entscheidet innerhalb von 60 Tagen. Fordert es weitere Unterlagen an, haben Sie 30 Tage Zeit; wird der Antrag abgelehnt, weil sie fehlen, können Sie sie noch bis zum 31. März des Folgejahres nachreichen (A.1138/2025). 5C lässt sich mit Artikel 5A oder 5B kombinieren, wenn Sie jeweils deren Bedingungen erfüllen ([AADE-FAQ zu 5C](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Nach der Genehmigung behält der Arbeitgeber die Lohnsteuer nur auf die steuerpflichtige Hälfte ein, und die Befreiung erscheint auch in Ihrer Jahressteuererklärung.
+Das Verfahren folgt der Entscheidung A.1087/2021 in der Fassung von [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). Bei Angestellten prüft das System die Anstellung automatisch im ERGANI-Register (im öffentlichen Dienst im Personalverwaltungssystem des Innenministeriums, nach A.1096/2026); passt alles, kommt die Entscheidung sofort. Sonst laden Sie Unterlagen hoch, meist eine Ansässigkeitsbescheinigung aus Ihrem bisherigen Land, und das Finanzamt entscheidet innerhalb von 60 Tagen. Fordert es weitere Unterlagen an, haben Sie 30 Tage Zeit; wird der Antrag abgelehnt, weil sie fehlen, können Sie sie noch bis zum 31. März des Folgejahres nachreichen (A.1138/2025). 5C lässt sich mit Artikel 5A oder 5B kombinieren, wenn Sie jeweils deren Bedingungen erfüllen ([AADE-FAQ zu 5C](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Nach der Genehmigung behält der Arbeitgeber die Lohnsteuer nur auf die steuerpflichtige Hälfte ein, und die Befreiung erscheint auch in Ihrer Jahressteuererklärung.
 
 Was 5C in Ihrem Fall bringt, zeigt der [5C-Steuerrechner](/greece/5c-tax-calculator/) (Englisch); Unterstützung beim Antrag finden Sie auf unserer Seite zum [50-%-Steuervorteil](/de/50-prozent-steuererleichterung/).
 
@@ -92,9 +93,9 @@ Der Beginn Ihrer Tätigkeit entscheidet über Ihr erstes 5C-Jahr. Melden Sie Ihr
 
 ### 2. Die Nichtansässigkeit mit den falschen Papieren belegen
 
-Ein ausländischer Pass beweist hier nichts. Für jedes Jahr, in dem die griechischen Daten Sie nicht schon als Nichtansässigen führen, brauchen Sie einen Nachweis aus dem Ausland: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen. Stellt ein Land keine solchen Bescheinigungen aus, genügt der Steuerbescheid oder die Steuererklärung, die Sie dort als Ansässiger abgegeben haben. Bestellen Sie die Unterlagen früh; manche Finanzämter brauchen Wochen.
+Ein ausländischer Pass beweist hier nichts. Für jedes Jahr, in dem die griechischen Daten Sie nicht schon als Nichtansässigen führen, brauchen Sie einen Nachweis aus dem Ausland: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen. Stellt ein Land keine solchen Bescheinigungen aus, genügt der Steuerbescheid oder die Steuererklärung, die Sie dort als Ansässiger abgegeben haben; gibt es beides nicht, reicht eine Bescheinigung einer anderen Behörde über Ihren Wohnsitz dort. Bestellen Sie die Unterlagen früh; manche Finanzämter brauchen Wochen.
 
-Formulare nach dem DBA werden ohne Apostille anerkannt; andere ausländische Dokumente brauchen unter Umständen eine Apostille und eine griechische Übersetzung. Und wird ein Antrag wegen fehlender Unterlagen abgelehnt, ist er nicht verloren: Reichen Sie sie bis zum 31. März des Folgejahres nach, wird die Ablehnung für das ursprüngliche Jahr aufgehoben.
+Formulare nach dem DBA werden ohne Apostille und ohne Übersetzung anerkannt; andere ausländische Dokumente brauchen unter Umständen eine Apostille und eine griechische Übersetzung. Und wird ein Antrag wegen fehlender Unterlagen abgelehnt, ist er nicht verloren: Reichen Sie sie bis zum 31. März des Folgejahres nach, wird die Ablehnung für das ursprüngliche Jahr aufgehoben.
 
 ### 3. Eine IKE statt eines Einzelunternehmens gründen
 
@@ -102,7 +103,7 @@ Begünstigt ist nur ein Einzelunternehmen, keine Gesellschaft wie die IKE. Ein G
 
 ### 4. Mit dem Digital Nomad Visa beantragen
 
-Wie oben beschrieben, schließt das Digital Nomad Visa die Bedingung „Anstellung oder Unternehmen“ aus; der Antrag scheitert. Nicht-EU-Bürger brauchen vor der Anmeldung einen Aufenthaltstitel, der eine Anstellung oder Selbstständigkeit in Griechenland erlaubt. EU-Bürger brauchen gar kein Visum.
+Wie oben beschrieben, schließt das Digital Nomad Visa die Bedingung „Anstellung oder Unternehmen“ aus; der Antrag scheitert. Nicht-EU-Bürger brauchen vor der Anmeldung einen Aufenthaltstitel, der eine Anstellung oder Selbstständigkeit in Griechenland erlaubt. EU-Bürger brauchen gar kein Visum. Wer als Nicht-EU-Fachkraft mit Blue Card bei einem griechischen Unternehmen angestellt wird, erfüllt die Anstellungsbedingung in der Regel; mehr im [Ratgeber zur EU Blue Card](/guides/eu-blue-card-greece-tax/) (Englisch).
 
 ### 5. Den bisherigen Arbeitgeber ungeprüft zum Kunden machen
 
@@ -112,11 +113,13 @@ Dem alten Arbeitgeber über ein neues griechisches Einzelunternehmen Rechnungen 
 
 Die Regelung entfällt ab dem Jahr, in dem Sie Ihren steuerlichen Wohnsitz ins Ausland verlegen, oder wenn Ihre griechische Anstellung oder Ihr Einzelunternehmen länger als 12 Monate ruht, ohne dass etwas Neues beginnt. Außerdem verpflichten Sie sich, mindestens zwei Jahre zu bleiben, gerechnet ab dem 1. Januar Ihres ersten 5C-Jahres.
 
+Ein Arbeitgeberwechsel oder eine neue Stelle bzw. ein neues Unternehmen innerhalb der 12 Monate muss in derselben myAADE-Anwendung gemeldet werden; eine neue Entscheidung gilt dann für die restlichen Jahre. Ziehen Sie weg und kommen innerhalb des Siebenjahreszeitraums zurück, können Sie erneut beantragen, aber nur für die verbleibenden Jahre, nie über sieben Jahre ab dem ursprünglichen Beginn hinaus.
+
 Wer aus Deutschland kommt, sollte auch die deutsche Seite des Umzugs kennen: Abmeldung, Wegzugsjahr und Doppelbesteuerungsabkommen stehen im Ratgeber [Auswandern nach Griechenland: Steuern für Deutsche](/de/ratgeber/umzug-griechenland-aus-deutschland-steuern/).
 
 ## Neu seit 2026: Carried Interest
 
-Seit 2026 besteuert [Gesetz 5313/2026](https://www.ey.com/en_gr/technical/tax/tax-alerts/new-tax-provisions-on-individuals-transferring-tax-residency-in-greece-and-alternative-investment-funds) Carried Interest mit 5 % statt 15 %, für 5C-Angestellte einer griechischen Gesellschaft, die Fondsmanager betreut und mindestens 3 Mio. € im Jahr in Griechenland ausgibt. Das gilt für bis zu sieben Jahre. Eine Nischenregel für die Fondsbranche; der Kern, die 50-%-Befreiung und ihre Bedingungen, hat sich nicht geändert.
+Seit 2026 besteuert [Gesetz 5313/2026](https://www.ey.com/en_gr/technical/tax/tax-alerts/new-tax-provisions-on-individuals-transferring-tax-residency-in-greece-and-alternative-investment-funds) Carried Interest mit 5 % statt 15 %, für 5C-Angestellte einer griechischen Gesellschaft, die Fondsmanager betreut und mindestens 3 Mio. € laufende Betriebsausgaben im Jahr in Griechenland hat. Das gilt für bis zu sieben Jahre. Eine Nischenregel für die Fondsbranche; der Kern, die 50-%-Befreiung und ihre Bedingungen, hat sich nicht geändert.
 
 ## Häufige Fragen
 
@@ -130,7 +133,7 @@ Beginnt Ihre Tätigkeit spätestens am 2. Juli, stellen Sie den Antrag bis zum 3
 
 ### Mit welchen Unterlagen weise ich nach, dass ich nicht in Griechenland steuerlich ansässig war?
 
-Nur für die Jahre, in denen die griechischen Daten Sie nicht schon als Nichtansässigen führen: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde (oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen), ersatzweise Ihren ausländischen Steuerbescheid oder Ihre Steuererklärung. Formulare nach dem DBA brauchen keine Apostille.
+Nur für die Jahre, in denen die griechischen Daten Sie nicht schon als Nichtansässigen führen: eine Ansässigkeitsbescheinigung der ausländischen Steuerbehörde (oder das Ansässigkeitsformular nach dem Doppelbesteuerungsabkommen), ersatzweise Ihren ausländischen Steuerbescheid oder Ihre Steuererklärung, und gibt es beides nicht, eine Wohnsitzbescheinigung einer anderen Behörde. Formulare nach dem DBA brauchen weder Apostille noch Übersetzung.
 
 ### Was passiert, wenn mein Antrag wegen fehlender Unterlagen abgelehnt wird?
 
@@ -150,6 +153,6 @@ Nein. Die 50-%-Befreiung gilt nur für die Einkommensteuer. EFKA-Beiträge zahle
 
 ## Nach dem Antrag
 
-5C lohnt sich nur, wenn die Buchhaltung dahinter jedes Jahr stimmt: Die Befreiung steht in jeder Jahressteuererklärung, und Selbstständige geben weiterhin Umsatzsteuererklärungen ab und melden Rechnungen an myDATA. Bei taxomade bereiten wir den 5C-Antrag und die laufenden Erklärungen auf Deutsch vor und reichen sie ein, als Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) (Englisch) ab 89 € im Monat. Schreiben Sie uns für einen kostenlosen Check Ihres Setups.
+5C lohnt sich nur, wenn die Buchhaltung dahinter jedes Jahr stimmt: Die Befreiung steht in jeder Jahressteuererklärung, und Selbstständige geben weiterhin Umsatzsteuererklärungen ab und melden Rechnungen an myDATA. Bei taxomade bereiten wir den 5C-Antrag und die laufenden Erklärungen auf Deutsch vor und reichen sie ein, als Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) ab 89 €/Monat, myDATA inklusive. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für einen kostenlosen Check Ihres Setups.
 
-*Stand der Regeln: November 2026 (Quellen: Einkommensteuergesetz Art. 5C; AADE-Entscheidungen A.1087/2021 in der Fassung von A.1138/2025 und A.1096/2026; AADE-FAQ zu 5C vom 2. Oktober 2025; Gesetz 5313/2026).*
+*Stand der Regeln: Dezember 2026 (Quellen: Einkommensteuergesetz Art. 5C; AADE-Entscheidungen A.1087/2021 in der Fassung von A.1138/2025 und A.1096/2026; AADE-FAQ zu 5C vom 2. Oktober 2025; AADE-Rundschreiben E.2224/2021; Gesetz 5222/2025; Gesetz 5313/2026).*

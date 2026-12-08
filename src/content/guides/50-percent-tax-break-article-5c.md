@@ -2,7 +2,7 @@
 title: "How the 50% Tax Break Works (Article 5C)"
 description: "Greece's Article 5C: 50% income tax exemption for 7 years if you move your tax residence here. Conditions, deadlines and how to apply in 2026."
 pubDate: 2026-06-27
-updatedDate: 2026-11-17
+updatedDate: 2026-12-08
 category: "tax"
 translationOf: "steuervorteil-50-prozent-griechenland-artikel-5c"
 image: "/images/guides/tax_break_hero.png"
@@ -12,7 +12,7 @@ faq:
   - question: "What is the deadline to apply for Article 5C?"
     answer: "If your job or business starts on or before 2 July, apply by 31 December of the same year. If it starts after 2 July, apply by 31 December of the following year. If you started by 2 July and miss that year's deadline, you can still apply in the following year, but the regime then starts in that year."
   - question: "What documents prove I was not a Greek tax resident?"
-    answer: "Only for the years Greek records don't already show you as non-resident: a certificate of tax residence from the foreign tax authority (or the residence form under the double tax treaty), otherwise your foreign tax assessment or return. Treaty forms are exempt from the apostille."
+    answer: "Only for the years Greek records don't already show you as non-resident: a certificate of tax residence from the foreign tax authority (or the residence form under the double tax treaty), otherwise your foreign tax assessment or return, or failing both, a residence certificate from another public authority. Treaty forms need neither an apostille nor a translation."
   - question: "What if my 5C application is rejected for missing documents?"
     answer: "You can submit the missing documents by 31 March of the following year; the tax office then revokes the rejection and issues a new decision for the original year."
   - question: "Can remote workers for foreign companies get 5C?"
@@ -37,7 +37,7 @@ Here is how the 50% tax break works, who qualifies, and how to claim it.
 
 ## What the 5C tax break is
 
-Under Article 5C, qualifying individuals who transfer their tax residency to Greece pay income tax on only **50% of their employment or business income**. In addition, the deemed annual living costs of your home and private car are not counted when Greece calculates presumptive income.
+Under Article 5C, qualifying individuals who transfer their tax residency to Greece pay income tax on only **50% of their employment or business income**. In addition, for the same seven years, the deemed annual living costs of your homes (main and secondary) and your private cars are not counted when Greece calculates presumptive income.
 
 The incentive applies for **seven tax years** and cannot be extended. Social security contributions (EFKA) are not reduced. Because the remaining 50% is taxed on the progressive scale, the actual saving is often more than half of your normal tax.
 
@@ -79,7 +79,7 @@ The deadline depends on when your job or business starts ([AADE](https://www.aad
 
 If you started by 2 July, a late application within the following year shifts the regime to that year; after that, the window is gone.
 
-The procedure follows decision A.1087/2021 as rewritten by [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). For employees, the system checks your employment automatically against the ERGANI register; if everything matches, the decision is immediate. Otherwise you upload documents, typically a tax residence certificate from your previous country, and the tax office decides within 60 days. If it asks for more documents, you have 30 days to supply them; if the application is rejected because they are missing, you can still submit them by 31 March of the following year (A.1138/2025). 5C can run alongside Article 5A or 5B if you meet the conditions of each ([AADE 5C FAQ](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Once approved, employers withhold tax on only the taxable half, and the exemption also appears in your annual return.
+The procedure follows decision A.1087/2021 as rewritten by [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). For employees, the system checks your employment automatically against the ERGANI register (for public-sector staff, the Interior Ministry's HR management system, under A.1096/2026); if everything matches, the decision is immediate. Otherwise you upload documents, typically a tax residence certificate from your previous country, and the tax office decides within 60 days. If it asks for more documents, you have 30 days to supply them; if the application is rejected because they are missing, you can still submit them by 31 March of the following year (A.1138/2025). 5C can run alongside Article 5A or 5B if you meet the conditions of each ([AADE 5C FAQ](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Once approved, employers withhold tax on only the taxable half, and the exemption also appears in your annual return.
 
 To estimate what 5C saves in your case, use the [5C tax calculator](/greece/5c-tax-calculator/); for help with the application, see our [50% tax break service](/greece/50-percent-tax-break/).
 
@@ -93,9 +93,9 @@ The start date of your job or business decides your first 5C year. Register a so
 
 ### 2. Proving non-residence with the wrong paperwork
 
-A foreign passport proves nothing here. For each year that Greek tax records don't already show you as non-resident, you need proof from abroad: a certificate of tax residence from the foreign tax authority, or the residence form under the double tax treaty. If a country doesn't issue such certificates, your tax assessment or the return you filed there as a resident can be used instead. Order them early; some tax offices take weeks.
+A foreign passport proves nothing here. For each year that Greek tax records don't already show you as non-resident, you need proof from abroad: a certificate of tax residence from the foreign tax authority, or the residence form under the double tax treaty. If a country doesn't issue such certificates, your tax assessment or the return you filed there as a resident can be used instead, and if it issues neither, a certificate from another public authority confirming your residence there will do. Order them early; some tax offices take weeks.
 
-Treaty residence forms are accepted without an apostille; other foreign documents may need one, plus a Greek translation. If an application is rejected for missing documents, it is not over: submit them by 31 March of the following year and the rejection is revoked for the original year.
+Treaty residence forms are accepted without an apostille or translation; other foreign documents may need an apostille, plus a Greek translation. If an application is rejected for missing documents, it is not over: submit them by 31 March of the following year and the rejection is revoked for the original year.
 
 ### 3. Setting up an IKE instead of a sole proprietorship
 
@@ -113,9 +113,11 @@ Invoicing your old employer through a new Greek sole proprietorship works, but i
 
 The regime ends from the year you move your tax residence abroad, or if your Greek job or sole proprietorship stops for more than 12 months without a new one. You also commit to staying at least two years, counted from 1 January of your first 5C year.
 
+A change of employer, or a new job or business within the 12 months, must be reported in the same myAADE application; a new decision then covers the remaining years. If you leave and later come back within the seven-year window, you can apply again, but only for the years left, never beyond seven years from your original start.
+
 ## A 2026 addition: carried interest
 
-Since 2026, [Law 5313/2026](https://www.ey.com/en_gr/technical/tax/tax-alerts/new-tax-provisions-on-individuals-transferring-tax-residency-in-greece-and-alternative-investment-funds) taxes carried interest at 5% instead of 15% for 5C employees of a Greek entity that services investment fund managers and spends at least €3 million a year in Greece. It runs for up to seven years. It is a niche rule for the fund industry; the core 50% exemption and its conditions did not change.
+Since 2026, [Law 5313/2026](https://www.ey.com/en_gr/technical/tax/tax-alerts/new-tax-provisions-on-individuals-transferring-tax-residency-in-greece-and-alternative-investment-funds) taxes carried interest at 5% instead of 15% for 5C employees of a Greek entity that services investment fund managers and has at least €3 million of annual operating expenses in Greece. It runs for up to seven years. It is a niche rule for the fund industry; the core 50% exemption and its conditions did not change.
 
 ## Frequently asked questions
 
@@ -129,7 +131,7 @@ If your job or business starts on or before 2 July, apply by 31 December of the 
 
 ### What documents prove I was not a Greek tax resident?
 
-Only for the years Greek records don't already show you as non-resident: a certificate of tax residence from the foreign tax authority (or the residence form under the double tax treaty), otherwise your foreign tax assessment or return. Treaty forms are exempt from the apostille.
+Only for the years Greek records don't already show you as non-resident: a certificate of tax residence from the foreign tax authority (or the residence form under the double tax treaty), otherwise your foreign tax assessment or return, or failing both, a residence certificate from another public authority. Treaty forms need neither an apostille nor a translation.
 
 ### What if my 5C application is rejected for missing documents?
 
@@ -151,4 +153,4 @@ No. The 50% exemption applies to income tax only. EFKA contributions are paid in
 
 5C only pays off if the books behind it are right every year: the exemption appears in each annual return, and self-employed people still file VAT and myDATA. We prepare and file the 5C application and the ongoing filings as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/); send us a message for a free check of your setup.
 
-*Rules as of November 2026 (sources: Income Tax Code art. 5C; AADE decisions A.1087/2021 as amended by A.1138/2025 and A.1096/2026; AADE 5C FAQ of 2 October 2025; Law 5313/2026).*
+*Rules as of December 2026 (sources: Income Tax Code art. 5C; AADE decisions A.1087/2021 as amended by A.1138/2025 and A.1096/2026; AADE 5C FAQ of 2 October 2025; AADE circular E.2224/2021; Law 5222/2025; Law 5313/2026).*

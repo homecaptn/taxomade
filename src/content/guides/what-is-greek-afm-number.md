@@ -2,7 +2,7 @@
 title: "What Is a Greek AFM Number? Guide for Foreigners (2026)"
 description: "What the Greek tax number (AFM) is, when you need it, and how foreigners apply online through myAADE, with or without a representative."
 pubDate: 2026-03-20
-updatedDate: 2026-11-30
+updatedDate: 2026-12-08
 category: "afm"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -56,18 +56,18 @@ Obtaining an AFM used to mean queuing at a local tax office (DOY) with a transla
 
 ### Applying yourself
 
-1. Fill in the online application and upload your passport (EU citizens can use a national ID card). Any foreign public document, such as a marriage certificate, needs an apostille and a Greek translation.
+1. Fill in the online application and upload your passport (EU citizens can use a national ID card). Any foreign public document, such as a marriage certificate, needs an apostille (or consular legalisation for countries outside the Hague Convention) and an official Greek translation.
 2. Confirm your identity by video call with AADE (myAADElive), either with the first available agent or at a booked time, or in person at a tax office by appointment. The video call works from abroad.
 3. Once an AADE official has processed the application, your AFM certificate and authentication key are sent to the email address you gave.
 
 ### Applying through a representative
 
-You can authorise a lawyer or accountant to prepare and file the application for you. The authorisation needs a certified signature, for example through gov.gr or at a KEP (citizens' service centre) in Greece; documents signed abroad usually need an apostille and a Greek translation. The representative is identified with their own credentials, so you don't need a video call.
+You can authorise a lawyer or accountant to prepare and file the application for you. The authorisation needs a certified signature, for example through gov.gr or at a KEP (citizens' service centre) in Greece; documents signed abroad usually need an apostille (or consular legalisation) and an official Greek translation. The representative is identified with their own credentials, so you don't need a video call.
 
 ### What non-EU citizens need
 
 - **Living abroad:** a valid passport; without a tax representative, also your full foreign address, your foreign tax number and an email address.
-- **Living in Greece:** a passport plus proof of legal stay, such as a residence permit.
+- **Living in Greece:** a passport plus a valid residence permit.
 
 Since 9 September 2024 a tax representative is optional for non-residents ([AADE decision A.1069/2024](https://www.aade.gr/sites/default/files/2024-05/a1069_2024.pdf)), provided you declare your full foreign address, your foreign tax number and an email address, and accept that AADE notices are sent to those contact details. How appointing or removing one works: [fiscal representation in Greece](/guides/fiscal-representation-greece/).
 
@@ -99,4 +99,4 @@ No. Since 9 September 2024 a tax representative is optional for individuals unde
 
 If you are moving to Greece, we prepare and file your AFM application for you. Once you start working, taxomade takes over your [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from €89/month, with myDATA, VAT returns and your annual tax return included. Send us a message for a free check.
 
-*Rules as of November 2026 (sources: AADE decisions A.1185/2023 and A.1069/2024; AADE guidance for non-residents and Registry Procedures Guide).*
+*Rules as of December 2026 (sources: AADE decisions A.1185/2023 and A.1069/2024; AADE guidance for non-residents; AADE Registry Procedures Guide, June 2026).*
