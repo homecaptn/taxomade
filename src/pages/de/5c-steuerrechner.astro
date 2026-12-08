@@ -1,0 +1,74 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import TaxCalculator from '../../components/TaxCalculator.astro';
+
+// German translation of src/pages/greece/5c-tax-calculator.astro (same layout and sections).
+const alternates = [
+  { lang: 'en', href: '/greece/5c-tax-calculator/' },
+  { lang: 'de', href: '/de/5c-steuerrechner/' },
+];
+---
+
+<Layout
+  title="50-%-Steuerrechner Griechenland (Artikel 5C) | taxomade"
+  description="Berechnen Sie Ihre Ersparnis mit dem griechischen Steuervorteil nach Artikel 5C: wie viel Einkommensteuer Sie in 7 Jahren in Griechenland sparen können."
+  image="/images/guides/tax_break_hero.png"
+  lang="de"
+  alternates={alternates}
+>
+  <main class="pt-24 pb-16 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Hero Section -->
+      <div class="text-center mb-12">
+        <div class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-sm font-bold tracking-wide uppercase mb-4">
+          Rechner Artikel 5C
+        </div>
+        <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">Berechnen Sie Ihren <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Steuervorteil von 50&nbsp;%</span></h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          Griechenland bietet einen der großzügigsten Steueranreize in Europa. Geben Sie unten Ihr Bruttojahreseinkommen ein und sehen Sie, wie viel Sie mit der Regelung nach Artikel 5C sparen können.
+        </p>
+      </div>
+
+      <!-- The Calculator -->
+      <TaxCalculator lang="de" />
+
+      <!-- Educational Content -->
+      <div class="mt-16 prose prose-slate max-w-none prose-headings:font-bold prose-a:text-blue-600">
+        <h2>So funktioniert die 50-%-Steuerbefreiung</h2>
+        <p>
+          Mit Artikel 5C des griechischen Einkommensteuergesetzes will Griechenland ausländische Fachkräfte und Remote-Arbeitende ins Land holen, die hier eine Anstellung antreten oder sich selbstständig machen. Nach dieser Regelung sind <strong>50&nbsp;% Ihrer in Griechenland erzielten Einkünfte aus nichtselbstständiger oder selbstständiger Tätigkeit vollständig von der Einkommensteuer befreit</strong>, und zwar für bis zu sieben aufeinanderfolgende Jahre.
+        </p>
+
+        <h3>Wer kann den Vorteil nutzen?</h3>
+        <ul>
+          <li>Sie dürfen in 5 der letzten 6 Jahre nicht in Griechenland steuerlich ansässig gewesen sein.</li>
+          <li>Sie verlegen Ihren steuerlichen Wohnsitz nach Griechenland, und zwar aus einem EU- oder EWR-Staat oder aus einem Land, mit dem Griechenland ein Amtshilfeabkommen in Steuersachen hat.</li>
+          <li>Sie treten in Griechenland eine neue Anstellung an oder melden in Griechenland ein neues Einzelunternehmen (selbstständige Tätigkeit) an.</li>
+          <li>Sie erklären, dass Sie mindestens zwei Jahre in Griechenland bleiben wollen.</li>
+        </ul>
+
+        <div class="bg-blue-50 border-l-4 border-blue-600 p-4 my-6 rounded-r-lg">
+          <p class="text-sm text-blue-800 m-0 font-medium">
+            <strong>Wichtiger Hinweis zum Digital-Nomad-Visum:</strong> Wenn Sie als Nicht-EU-Bürger mit dem Digital-Nomad-Visum (DNV) nach Griechenland kommen, können Sie diesen Steuervorteil <em>nicht nutzen</em>. Das DNV erlaubt weder eine Arbeit auf dem griechischen Arbeitsmarkt noch die Anmeldung einer selbstständigen Tätigkeit in Griechenland. EU-Bürger brauchen kein Visum und können den Antrag deutlich einfacher stellen.
+          </p>
+        </div>
+
+        <h3>So rechnet sich das</h3>
+        <p>
+          Die reguläre Einkommensteuer in Griechenland ist progressiv und steigt von 9&nbsp;% bis auf 44&nbsp;%. Verdienen Sie 60.000&nbsp;€, wird normalerweise das gesamte Einkommen besteuert, und ein großer Teil davon fällt in die Stufen mit 34&nbsp;% und 39&nbsp;%.
+        </p>
+        <p>
+          Mit Artikel 5C versteuern Sie nur 30.000&nbsp;€. Das halbiert nicht nur Ihre Bemessungsgrundlage, sondern hält Ihr Einkommen auch komplett aus den höchsten Steuerstufen heraus. Ihr effektiver Steuersatz sinkt dadurch deutlich.
+        </p>
+
+        <p class="mt-8">
+          <a href="/de/ratgeber/steuervorteil-50-prozent-griechenland-artikel-5c/">Zum ausführlichen Ratgeber zu Artikel 5C &rarr;</a>
+        </p>
+      </div>
+    </div>
+
+    <GoogleReviews lang="de" />
+  </main>
+</Layout>
