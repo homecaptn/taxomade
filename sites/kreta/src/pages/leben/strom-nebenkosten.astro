@@ -1,0 +1,99 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const faq = [
+  { q: 'Was kostet Strom auf Kreta pro kWh?', a: 'Der reine Energiepreis lag Ende 2026 bei etwa 13 Cent (Festpreis-Tarif) bis 40 Cent (teure variable Tarife) pro kWh. Mit Netzentgelten, Gemeindeabgaben, ERT-Gebühr und Mehrwertsteuer zahlen Sie am Ende meist 22 bis 30 Cent pro kWh. Auf Kreta gelten dieselben Preise wie auf dem Festland.' },
+  { q: 'Was ist der Unterschied zwischen grünem und blauem Stromtarif?', a: 'Die Farbe sagt nichts über Ökostrom. Blau heißt Festpreis für die ganze Vertragslaufzeit. Grün heißt variabler Preis, der am Anfang jedes Monats neu festgelegt wird. Gelb ist ein variabler Preis nach einer Formel. Wer nichts wählt, landet meist im grünen Tarif.' },
+  { q: 'Warum stehen auf meiner Stromrechnung Gemeindeabgaben?', a: 'In Griechenland werden Müllgebühren, Gemeindesteuer, die Grundstücksabgabe TAP und die Rundfunkgebühr für ERT (3 € im Monat) über die Stromrechnung eingezogen. Die Gemeindeabgaben richten sich nach der Wohnfläche, nicht nach dem Verbrauch. Deshalb ist die Rechnung oft doppelt so hoch wie der reine Strompreis.' },
+  { q: 'Wie heize ich auf Kreta am günstigsten?', a: 'Meist mit einer modernen Klimaanlage mit Wärmepumpe (Inverter). Sie macht aus 1 kWh Strom etwa 3 bis 4 kWh Wärme. Heizöl kostete im November 2026 auf Kreta rund 1,44 bis 1,50 € pro Liter. Ein Erdgasnetz gibt es auf Kreta nicht.' },
+  { q: 'Muss ich den Stromvertrag als Mieter auf meinen Namen umschreiben?', a: 'Sie sollten. Dafür brauchen Sie Ihre Steuernummer (AFM), Ausweis, den beim Finanzamt gemeldeten Mietvertrag und die Nummer des Stromanschlusses von einer alten Rechnung. Bleibt der Vertrag beim Vermieter, regeln Sie schriftlich, wer was zahlt, und lassen Sie sich jede Rechnung zeigen.' },
+];
+---
+<Base
+  image="chania-gasse"
+  imageAlt="Gasse mit Häusern in der Altstadt von Chania"
+  title="Stromkosten auf Kreta 2026: Tarife, Wasser, Heizung"
+  description="Stromkosten auf Kreta 2026: Preise pro kWh, grüner oder blauer Tarif, warum die Rechnung so hoch ist, Wasser, Heizung und wie Sie den Vertrag übernehmen."
+  h1="Strom und Nebenkosten auf Kreta"
+  lead="Die erste Stromrechnung ist für viele Neuankömmlinge ein Schock. Nicht weil Strom auf Kreta teuer wäre, sondern weil auf der Rechnung viel mehr steht als Strom. So lesen Sie sie, so sparen Sie, und so viel kosten Wasser und Heizung wirklich."
+  crumbs={[{ href: '/leben/', label: 'Leben auf Kreta' }, { href: '/leben/strom-nebenkosten/', label: 'Strom & Nebenkosten' }]}
+  faq={faq}
+>
+  <div class="box"><p><strong>Kurz gesagt:</strong> Rechnen Sie 2026 für eine 70-m²-Wohnung mit <strong>50 bis 120 € Strom im Monat</strong>, im Sommer mit viel Klimaanlage und im Winter mit Heizen auch 150 € und mehr. Wasser kostet meist nur <strong>15 bis 30 €</strong>. Der wichtigste Spartipp: Wechseln Sie aus dem grünen in einen blauen Festpreis-Tarif. Das spart schnell 30 bis 50 % beim Energiepreis.</p></div>
+
+  <h2>Was Strom auf Kreta kostet</h2>
+  <p>Kreta hängt seit 2025 über ein Seekabel am Stromnetz des Festlands. Für Sie als Kunde ändert das wenig: Die Preise sind auf allen griechischen Inseln gleich wie in Athen. Teuer oder günstig wird es durch den Tarif, den Sie wählen.</p>
+  <table>
+    <thead><tr><th>Tarif (Ende 2026)</th><th>Energiepreis pro kWh</th></tr></thead>
+    <tbody>
+      <tr><td>Blauer Festpreis beim großen Versorger, online abgeschlossen, 12 Monate</td><td>ca. 11,5–13 Cent</td></tr>
+      <tr><td>Grüner Tarif beim großen Versorger, bis 200 kWh im Monat</td><td>ca. 17 Cent</td></tr>
+      <tr><td>Grüner Tarif beim großen Versorger, über 200 kWh im Monat</td><td>ca. 28 Cent für den ganzen Verbrauch</td></tr>
+      <tr><td>Grüne Tarife kleinerer Anbieter</td><td>bis 37–40 Cent</td></tr>
+    </tbody>
+  </table>
+  <p>Das ist nur der Energiepreis. Mit allen Abgaben und 6 % Mehrwertsteuer landen Sie am Ende meist bei <strong>22 bis 30 Cent pro kWh</strong>. Ein echtes Beispiel: 257 kWh Verbrauch, davon rund 36 € für den Strom selbst, zu zahlen waren über 74 €.</p>
+  <p>Achtung bei der 200-kWh-Grenze im grünen Tarif: Wer im Monat auch nur knapp darüber liegt, zahlt den höheren Preis für den gesamten Verbrauch, nicht nur für den Rest. Im Juli mit Klimaanlage oder im Januar mit Heizen schaffen das viele Haushalte locker.</p>
+
+  <h2>Grün, blau, gelb: Was die Farben bedeuten</h2>
+  <ul>
+    <li><strong>Blau:</strong> fester Preis für die ganze Laufzeit, meist 12 Monate. Planbar und Ende 2026 klar am günstigsten.</li>
+    <li><strong>Grün:</strong> variabler Preis, der am 1. jedes Monats neu veröffentlicht wird. Er folgt dem Großhandelspreis, und der stieg im Herbst 2026 deutlich.</li>
+    <li><strong>Gelb:</strong> variabler Preis nach einer festen Formel, der sich während der Laufzeit ändert.</li>
+  </ul>
+  <p>Die Farbe hat nichts mit Ökostrom zu tun. Wer bei Vertragsbeginn nichts aussucht, landet fast immer im grünen Tarif. Das passiert vielen Mietern, die den Vertrag des Vermieters einfach weiterlaufen lassen. Ein Wechsel kostet nichts: Beim selben Versorger geht er online in wenigen Minuten, zu einem anderen Anbieter dauert er einige Tage. Notieren Sie sich das Ende der Festpreis-Laufzeit, danach rutschen Sie oft wieder in einen teureren Tarif.</p>
+
+  <h2>Warum die Rechnung so hoch ist</h2>
+  <p>Auf der griechischen Stromrechnung zieht der Staat viele Gebühren ein, die mit Ihrem Verbrauch nichts zu tun haben:</p>
+  <ul>
+    <li><strong>Netzentgelte und Umlagen</strong> für Netzbetreiber und Inselversorgung, abhängig vom Verbrauch.</li>
+    <li><strong>Gemeindeabgaben und Gemeindesteuer</strong> (Müll, Straßenbeleuchtung). Sie richten sich nach der Wohnfläche und dem Satz der Gemeinde, nicht nach dem Verbrauch.</li>
+    <li><strong>TAP</strong>, eine kleine Grundstücksabgabe an die Gemeinde. Eigentlich Sache des Eigentümers, im Mietvertrag wird sie aber oft auf den Mieter umgelegt.</li>
+    <li><strong>Rundfunkgebühr ERT:</strong> 3 € pro Monat und Anschluss.</li>
+    <li><strong>Mehrwertsteuer</strong> von 6 % auf Strom.</li>
+  </ul>
+  <p>Deshalb kommt auch für ein leeres Ferienhaus jeden Monat eine Rechnung. Ab 2028 sollen die Gemeindeabgaben getrennt von der Stromrechnung bezahlt werden. Billiger wird es dadurch nicht, die Rechnung sieht nur kleiner aus.</p>
+
+  <h2>Stromvertrag übernehmen: So geht es</h2>
+  <ol>
+    <li>Lassen Sie sich vom Vermieter oder Verkäufer die <strong>letzte Rechnung</strong> geben. Darauf steht die Nummer des Anschlusses (Arithmos Parochis).</li>
+    <li>Prüfen Sie, dass die Rechnung <strong>bezahlt</strong> ist. Offene Beträge des Vormieters machen beim Umschreiben Ärger.</li>
+    <li>Schließen Sie bei einem Versorger Ihrer Wahl einen Vertrag auf Ihren Namen. Sie brauchen Ihre <strong>AFM</strong>, Ausweis oder Reisepass, den beim Finanzamt registrierten <strong>Mietvertrag</strong> oder Kaufvertrag und eine IBAN für die Abbuchung.</li>
+    <li>Schreiben Sie am Einzugstag den <strong>Zählerstand</strong> auf und machen Sie ein Foto vom Zähler.</li>
+    <li>Wählen Sie direkt einen <strong>blauen Tarif</strong> und die Online-Rechnung. Viele Anbieter geben dafür Rabatt.</li>
+  </ol>
+  <p>Ohne AFM geht nichts, auch kein Stromvertrag. Wie Sie die Steuernummer bekommen, steht in der <a href="/checkliste/">Checkliste</a>. Bleibt der Vertrag auf den Vermieter laufen, was auf Kreta häufig ist, regeln Sie im Mietvertrag schriftlich, wer welche Rechnung zahlt, und lassen Sie sich jede Rechnung zeigen.</p>
+
+  <h2>Heizen im Winter</h2>
+  <p>Kretas Häuser sind für den Sommer gebaut. Fliesenboden, Einfachverglasung und keine Dämmung bedeuten: Im Januar ist es drinnen oft kälter als draußen. Planen Sie das Heizen ein.</p>
+  <table>
+    <thead><tr><th>Heizung</th><th>Kosten und Einschätzung</th></tr></thead>
+    <tbody>
+      <tr><td>Klimaanlage mit Wärmepumpe (Inverter)</td><td>Meist die günstigste Lösung. Aus 1 kWh Strom werden etwa 3 bis 4 kWh Wärme. Alte Geräte schaffen deutlich weniger.</td></tr>
+      <tr><td>Heizöl-Zentralheizung</td><td>Im November 2026 auf Kreta rund 1,44 bis 1,50 € pro Liter. Lohnt sich vor allem in großen Häusern und in den Bergen.</td></tr>
+      <tr><td>Kaminofen mit Holz oder Pellets</td><td>Gemütlich und in Dörfern verbreitet. Pellets sind meist günstiger als Heizöl, brauchen aber Lagerplatz.</td></tr>
+      <tr><td>Elektro-Heizlüfter und Ölradiatoren</td><td>Billig zu kaufen, teuer im Betrieb. Nur für kurze Zeit und kleine Räume.</td></tr>
+      <tr><td>Erdgas</td><td>Gibt es auf Kreta nicht. Gekocht wird elektrisch oder mit der Gasflasche.</td></tr>
+    </tbody>
+  </table>
+  <p>Unser Tipp: Fragen Sie vor der Besichtigung nach den Stromrechnungen von Januar und August. Daran sehen Sie sofort, wie gut das Haus gedämmt ist. Gegen Feuchtigkeit hilft ein Luftentfeuchter, der im Winter auf Kreta fast zur Grundausstattung gehört.</p>
+
+  <h2>Warmwasser: der Solarboiler</h2>
+  <p>Fast jedes Haus hat auf dem Dach einen Solar-Warmwasserbereiter (Iliakos). Von April bis Oktober haben Sie damit kostenlos warmes Wasser. Im Winter heizt ein elektrischer Heizstab nach, über einen eigenen Schalter in der Wohnung. Den lassen viele Neuankömmlinge versehentlich Tag und Nacht an. Schalten Sie ihn nur ein, wenn Sie ihn brauchen, etwa 30 bis 60 Minuten vor dem Duschen.</p>
+
+  <h2>Wasser: günstig, aber knapp</h2>
+  <p>Wasser liefert die Gemeinde oder ihr Wasserwerk (DEYA). Die Rechnung kommt meist alle drei oder vier Monate und liegt für einen normalen Haushalt bei <strong>15 bis 30 € im Monat</strong>. Viele Gemeinden haben auf Staffelpreise umgestellt: Wer viel verbraucht, etwa für Garten oder Pool, zahlt pro Kubikmeter mehr.</p>
+  <p>Das größere Problem ist die Menge. Kretas Stauseen waren 2026 so leer wie selten, besonders um Heraklion gab es im Sommer Unterbrechungen. Viele Häuser haben deshalb einen Wassertank auf dem Dach oder im Keller und eine Pumpe. Trinken sollten Sie Leitungswasser nur, wo Einheimische es auch tun. Viele kaufen Wasser in Flaschen.</p>
+  <p>Beim Hauskauf gilt: Prüfen Sie, ob das Haus am öffentlichen Netz hängt oder nur an einem Brunnen oder einer Zisterne, und lassen Sie sich das bestätigen. Mehr dazu unter <a href="/leben/haus-kaufen/">Haus kaufen</a>.</p>
+
+  <h2>So halten Sie die Nebenkosten niedrig</h2>
+  <ul>
+    <li>Aus dem grünen in einen <strong>blauen Festpreis-Tarif</strong> wechseln und das Laufzeitende notieren.</li>
+    <li>Den <strong>Heizstab des Solarboilers</strong> nur bei Bedarf einschalten.</li>
+    <li>Klimaanlage im Sommer auf 25 bis 26 °C stellen, nicht auf 20 °C.</li>
+    <li>Im Winter <strong>nur die Räume heizen</strong>, in denen Sie sich aufhalten. Türen zu, Vorhänge und Teppiche helfen spürbar.</li>
+    <li>Beim Mieten nach alten Rechnungen fragen und nach dem Alter der Klimaanlagen.</li>
+  </ul>
+
+  <p>Weiterlesen: <a href="/leben/lebenshaltungskosten/">Lebenshaltungskosten</a> · <a href="/leben/wohnung-mieten/">Wohnung mieten</a> · <a href="/leben/wetter/">Wetter im Winter</a> · <a href="/leben/haus-kaufen/">Haus kaufen</a></p>
+</Base>
