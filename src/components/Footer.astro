@@ -35,6 +35,8 @@ const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece
 const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
 const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : '/greece/digital-nomad-visa/';
 const healthHref = isDe ? '/de/krankenversicherung-griechenland/' : '/greece/health-insurance/';
+// 5C calculator: own DE page; ES keeps the EN page until the ES page is live.
+const calculatorHref = isDe ? '/de/5c-steuerrechner/' : '/greece/5c-tax-calculator/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 // Partners link is hidden on /greece/tax-number-afm/ (house rule: that page must not change).
 const showPartnersLink = !path.startsWith('/greece/tax-number-afm');
@@ -129,7 +131,7 @@ const showPartnersLink = !path.startsWith('/greece/tax-number-afm');
         <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Resources', 'Ressourcen', 'Recursos')}</h4>
         <ul class="space-y-3">
           <li><a href={isDe ? '/de/ratgeber/' : '/guides/'} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Knowledge Hub (Guides)', 'Ratgeber', 'Centro de guías (en inglés)')}</a></li>
-          <li><a href="/greece/5c-tax-calculator/" class="text-sm text-blue-600 font-medium hover:text-blue-800 transition-colors flex items-center">{t('Article 5C Calculator', 'Rechner Artikel 5C', 'Calculadora del artículo 5C')} <span class="ml-2 bg-blue-100 text-blue-800 text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded">{t('New', 'Neu', 'Nuevo')}</span></a></li>
+          <li><a href={calculatorHref} class="text-sm text-blue-600 font-medium hover:text-blue-800 transition-colors flex items-center">{t('Article 5C Calculator', 'Rechner Artikel 5C', 'Calculadora del artículo 5C')} <span class="ml-2 bg-blue-100 text-blue-800 text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded">{t('New', 'Neu', 'Nuevo')}</span></a></li>
           <li><a href="/editorial-standards/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Editorial standards', 'Redaktionelle Standards', 'Normas editoriales')}</a></li>
           <li><a href="/privacy/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Privacy Policy', 'Datenschutz', 'Política de privacidad')}</a></li>
           <li><a href="/terms/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Terms & Conditions', 'AGB', 'Términos y condiciones')}</a></li>

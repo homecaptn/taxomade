@@ -80,7 +80,7 @@ Haben Sie bis zum 2. Juli angefangen, verschiebt ein verspäteter Antrag im Folg
 
 Das Verfahren folgt der Entscheidung A.1087/2021 in der Fassung von [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). Bei Angestellten prüft das System die Anstellung automatisch im ERGANI-Register; passt alles, kommt die Entscheidung sofort. Sonst laden Sie Unterlagen hoch, meist eine Ansässigkeitsbescheinigung aus Ihrem bisherigen Land, und das Finanzamt entscheidet innerhalb von 60 Tagen. Fordert es weitere Unterlagen an, haben Sie 30 Tage Zeit; wird der Antrag abgelehnt, weil sie fehlen, können Sie sie noch bis zum 31. März des Folgejahres nachreichen (A.1138/2025). 5C lässt sich mit Artikel 5A oder 5B kombinieren, wenn Sie jeweils deren Bedingungen erfüllen ([AADE-FAQ zu 5C](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Nach der Genehmigung behält der Arbeitgeber die Lohnsteuer nur auf die steuerpflichtige Hälfte ein, und die Befreiung erscheint auch in Ihrer Jahressteuererklärung.
 
-Was 5C in Ihrem Fall bringt, zeigt der [5C-Steuerrechner](/greece/5c-tax-calculator/) (Englisch); Unterstützung beim Antrag finden Sie auf unserer Seite zum [50-%-Steuervorteil](/de/50-prozent-steuererleichterung/).
+Was 5C in Ihrem Fall bringt, zeigt der [5C-Steuerrechner](/de/5c-steuerrechner/); Unterstützung beim Antrag finden Sie auf unserer Seite zum [50-%-Steuervorteil](/de/50-prozent-steuererleichterung/).
 
 ## Die fünf häufigsten Fehler
 

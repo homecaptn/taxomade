@@ -3,12 +3,19 @@ import Layout from '../../layouts/Layout.astro';
 import GoogleReviews from '../../components/GoogleReviews.astro';
 import TaxCalculator from '../../components/TaxCalculator.astro';
 import CallToAction from '../../components/Contact.astro'; // Assuming there is a CTA or Contact component. We'll check later.
+
+// hreflang: German translation of this page
+const alternates = [
+  { lang: 'en', href: '/greece/5c-tax-calculator/' },
+  { lang: 'de', href: '/de/5c-steuerrechner/' },
+];
 ---
 
 <Layout 
   title="Greece 50% Tax Break Calculator (Article 5C) | Taxomade"
   description="Estimate your tax savings with the Greek Article 5C tax break. See how much income tax you could save over 7 years by moving to Greece."
   image="/images/guides/tax_break_hero.png"
+  alternates={alternates}
 >
   <main class="pt-24 pb-16 bg-slate-50">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
