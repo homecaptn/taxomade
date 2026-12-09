@@ -41,7 +41,7 @@ const taxBreakHref = de ? '/de/50-prozent-steuererleichterung/' : '/greece/50-pe
             We prepare and file your tax number (AFM) application remotely. It is the absolute foundation for renting an apartment, working, and opening a bank account in Greece.
           </>}</p>
           <div class="w-full mt-auto flex justify-end">
-            {!es && <a href="/greece/tax-number-afm/" class="inline-flex items-center text-sm font-bold text-emerald-700 hover:text-emerald-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
+            {!es && <a href={de ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/'} class="inline-flex items-center text-sm font-bold text-emerald-700 hover:text-emerald-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
               Learn more </>}<svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
             </a>}
           </div>

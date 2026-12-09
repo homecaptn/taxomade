@@ -36,6 +36,8 @@ const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-
 const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : '/greece/digital-nomad-visa/';
 const healthHref = isDe ? '/de/krankenversicherung-griechenland/' : '/greece/health-insurance/';
 // 5C calculator: own DE page; ES keeps the EN page until the ES page is live.
+// AFM: own DE page; ES keeps the EN page until the ES page is live.
+const afmHref = isDe ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/';
 const calculatorHref = isDe ? '/de/5c-steuerrechner/' : '/greece/5c-tax-calculator/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 // Partners link is hidden on /greece/tax-number-afm/ (house rule: that page must not change).
@@ -117,7 +119,7 @@ const showPartnersLink = !path.startsWith('/greece/tax-number-afm');
       <div>
         <h4 class="font-bold text-slate-900 mb-4 uppercase tracking-wider text-sm">{t('Services', 'Leistungen', 'Servicios')}</h4>
         <ul class="space-y-3">
-          <li><a href="/greece/tax-number-afm/" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Tax Number (AFM)', 'Steuernummer (AFM)', 'Número fiscal (AFM)')}</a></li>
+          <li><a href={afmHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Tax Number (AFM)', 'Steuernummer (AFM)', 'Número fiscal (AFM)')}</a></li>
           <li><a href={taxBreakHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('50% Tax Break', '50-%-Steuervorteil', 'Reducción fiscal del 50 %')}</a></li>
           <li><a href={bookkeepingHref} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Bookkeeping', 'Buchhaltung', 'Contabilidad')}</a></li>
           <li><a href={`${bookkeepingHref}#companies`} class="text-sm text-slate-600 hover:text-slate-900 transition-colors">{t('Company Setup', 'Firmengründung', 'Constitución de empresas')}</a></li>
