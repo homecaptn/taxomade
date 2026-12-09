@@ -2,7 +2,7 @@
 title: "Greek Business Bank Account: Freelancers & IKEs (2026)"
 description: "Do Greek freelancers need a separate business account? What an IKE needs, documents banks ask for, the professional account rule and neobank limits."
 pubDate: 2026-11-11
-updatedDate: 2026-11-25
+updatedDate: 2026-12-09
 category: "bookkeeping"
 image: "/images/guides/bank_account_hero.png"
 faq:
@@ -52,7 +52,7 @@ Two separate rules:
 
 **Selling to consumers.** Any sale of €500 or more to a private individual must be settled by card, bank transfer or another electronic method. Cash is not allowed, and the business that accepts it faces a fine of **twice the cash amount** ([Law 3842/2010, art. 20(3), as amended by Law 5301/2026, art. 77](https://www.taxheaven.gr/law/5301/2026/arthro/77); Tax Procedure Code, art. 57(10), as amended by Law 5301/2026, art. 38).
 
-**Buying as a business.** Purchases of goods or services above €500 that you do not pay through a bank (transfer, business card, bank cheque) are **not deductible** from your business income ([Income Tax Code, art. 23(b)](https://www.taxheaven.gr/law/4172/2013/arthro/23)). The rule bites even if only part of the bill is paid in cash.
+**Buying as a business.** Purchases of goods or services above €500 that you do not pay through a bank (transfer, business card, bank cheque) are **not deductible** from your business income ([Income Tax Code, art. 23(b)](https://www.taxheaven.gr/law/4172/2013/arthro/23)).
 
 If you sell to consumers in a shop or studio, you also need a card terminal (POS) or an IRIS-enabled setup; not having a terminal or not accepting IRIS when you are in scope costs **€1,500** (Law 4446/2016, art. 65; KYA 119899/2023). If you issue retail receipts through a cash register or an e-invoicing provider, the terminal has to be linked to it.
 
@@ -91,8 +91,8 @@ Advantages: a Greek IBAN that AADE, EFKA, IRIS and Greek clients accept without 
 
 ### E-money providers and neobanks
 
-- **Viva.com:** Greek provider, offers **Greek (GR) IBANs** on request (about €10 per month per IBAN in 2026), popular with small businesses for card acceptance and IRIS. A realistic alternative to a systemic bank for the professional account.
-- **Wise Business and Revolut Business:** good for multi-currency invoicing and foreign clients, but they currently issue non-Greek IBANs. Revolut received Bank of Greece approval for a local branch in July 2026 and has announced Greek IBANs, with no confirmed launch date as of November 2026; check which IBAN your account actually shows before declaring it.
+- **Viva.com:** Greek provider, offers **Greek (GR) IBANs** on request (€10 per month per IBAN on its published price list), popular with small businesses for card acceptance and IRIS. A realistic alternative to a systemic bank for the professional account.
+- **Wise Business and Revolut Business:** good for multi-currency invoicing and foreign clients, but they currently issue non-Greek IBANs. Revolut announced Bank of Greece approval for a local branch at the end of July 2026 and plans to roll out Greek IBANs; check which IBAN your account actually shows before declaring it.
 
 Greek taxes can be paid from any SEPA account. The problem is everything else: the provider must confirm your IBAN to AADE for the professional account, and it is unclear whether foreign EMIs do this reliably; IRIS works only through participating providers; EFKA payments run most smoothly from a Greek IBAN. Our recommendation: a Greek business account as the declared professional account, plus Wise or Revolut for foreign currency. The rule says every account that carries business payments must be declared, so if you are in scope, check with your accountant how to handle the second one. Social security is covered in [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
 
@@ -144,4 +144,4 @@ Typically the GEMI general certificate and certificate of representation, the ar
 
 For a sole trader with an AFM and registered activity, usually one branch visit. For an IKE, expect one to three weeks, longer if the shareholders are non-EU residents, a foreign company owns the shares or the bank asks extra compliance questions.
 
-*Rules as of November 2026 (sources: Law 4446/2016, arts. 62 and 65; KYA 119899/13-12-2023, arts. 1, 4–6, as amended by KYA 18333/2025; KYA 45231/2017, art. 5β, as amended; Law 5193/2025, art. 219; Law 3842/2010, art. 20(3), as amended by Law 5301/2026, art. 77; Tax Procedure Code (Law 5104/2024), art. 57(10), as amended by Law 5301/2026, art. 38; Income Tax Code, art. 23(b); Law 4557/2018, art. 20; AADE decisions A.1098/2022 and A.1155/2023; banks' and providers' published terms).*
+*Rules as of December 2026 (sources: Law 4446/2016, arts. 62 and 65; KYA 119899/13-12-2023, arts. 1, 4–6, as amended by KYA 18333/2025; KYA 45231/2017, art. 5β, as amended; Law 5193/2025, art. 219; Law 3842/2010, art. 20(3), as amended by Law 5301/2026, art. 77; Tax Procedure Code (Law 5104/2024), art. 57(10), as amended by Law 5301/2026, art. 38; Income Tax Code, art. 23(b); Law 4557/2018, art. 20; AADE decisions A.1098/2022 and A.1155/2023; banks' and providers' published terms).*

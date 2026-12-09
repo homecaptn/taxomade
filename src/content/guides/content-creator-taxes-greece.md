@@ -2,6 +2,7 @@
 title: "Content Creator Taxes in Greece: YouTube & Twitch (2026)"
 description: "YouTube, Twitch, Patreon or sponsorships from Greece: business registration, VAT on payouts, myDATA, W-8BEN, EFKA, income tax and 5C for creators in 2026."
 pubDate: 2026-11-18
+updatedDate: 2026-12-09
 category: "tax"
 faq:
   - question: "Do YouTubers in Greece have to register a business?"
@@ -105,7 +106,7 @@ Your profit is taxed like any [freelancer's](/guides/freelancer-taxes-greece-202
 
 - **Business levy:** the €650 trade fee was [abolished for individuals](https://www.taxheaven.gr/law/5162/2024/arthro/3) from tax year 2024.
 - **EFKA:** €250.77/month in the lowest regular class in 2026, or **€150.46/month** in the special class for new freelancers during their first five years, on application. Most add €10/month unemployment contribution. More in [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
-- **Advance tax:** with your return you pay 55% of this year's tax on business income towards next year, halved in your first year. It drops to 50% from the return for tax year 2027. See [hidden costs of moving to Greece](/guides/hidden-costs-moving-to-greece-advance-tax/).
+- **Advance tax:** with your return you pay 55% of this year's tax on business income towards next year, halved on your first return with business income. From tax year 2027 the rate drops to 50% (Law 5355/2026). See [hidden costs of moving to Greece](/guides/hidden-costs-moving-to-greece-advance-tax/).
 
 ## Gifts, donations and merch
 
@@ -130,7 +131,7 @@ If you move your tax residence to Greece, [Article 5C](/guides/50-percent-tax-br
 
 ## How we help
 
-At taxomade we prepare and file your VAT returns, recapitulative statements, myDATA invoices and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. [Send us a message on WhatsApp](https://wa.me/491743426818) for a free check of your creator setup.
+At taxomade we prepare and file your VAT returns, recapitulative statements, myDATA invoices and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check of your creator setup.
 
 ## Frequently asked questions
 
@@ -158,4 +159,4 @@ Yes, if they move their tax residence to Greece, were not Greek tax resident in 
 
 Products, trips or services given in exchange for promotion have an economic value. According to the Greek tax authorities, they have to be invoiced and declared like a cash fee. Items you buy yourself for your channel are a business expense instead.
 
-*Rules as of November 2026 (sources: Income Tax Code (Law 4172/2013) arts. 5C and 24; Law 5246/2025; Dispute Resolution Directorate decision 1966/2026; Law 5162/2024 art. 3; Law 5355/2026 art. 12; VAT Code (Law 5144/2024) arts. 18 and 44a; Council Directive 2006/112/EC arts. 44 and 196; AADE decisions A.1003/2026, A.1004/2026, A.1222/2020 and A.1011/2026; EFKA circular 6/2026; Google AdSense and YouTube Help; Patreon Help; IRS Tax Treaty Table 1).*
+*Rules as of December 2026 (sources: Income Tax Code (Law 4172/2013) arts. 5C, 24 and 69; Law 5246/2025; Dispute Resolution Directorate decision 1966/2026; Law 5162/2024 art. 3; Law 5355/2026 art. 12; VAT Code (Law 5144/2024) arts. 18 and 44a; Council Directive 2006/112/EC arts. 44 and 196; Tax Procedure Code (Law 5104/2024) art. 53; AADE decisions A.1003/2026, A.1004/2026, A.1222/2020, A.1011/2026 and A.1197/2026; EFKA circular 6/2026; Google AdSense and YouTube Help; Patreon Help; IRS Tax Treaty Table 1).*
