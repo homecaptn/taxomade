@@ -18,7 +18,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
   <div class="p-6 md:p-10 relative z-10">
     <div class="text-center mb-8">
       <h3 class="text-2xl md:text-3xl font-bold text-slate-900 mb-3">{de ? <>Berechnen Sie Ihre Steuerersparnis mit 5C</> : es ? <>Calcula tu ahorro fiscal con el 5C</> : <>Calculate Your 5C Tax Savings</>}</h3>
-      <p class="text-slate-600">{de ? <>Sehen Sie, wie viel Sie pro Jahr ungefähr sparen können, wenn Sie Ihren steuerlichen Wohnsitz nach Griechenland verlegen und Artikel 5C nutzen.</> : es ? <>Descubre exactamente cuánto puedes ahorrar al año si trasladas tu residencia fiscal a Grecia y te acoges al artículo 5C.</> : <>See exactly how much you can save per year by moving your tax residency to Greece under Article 5C.</>}</p>
+      <p class="text-slate-600">{de ? <>Sehen Sie, wie viel Sie pro Jahr ungefähr sparen können, wenn Sie Ihren steuerlichen Wohnsitz nach Griechenland verlegen und Artikel 5C nutzen.</> : es ? <>Descubre cuánto podrías ahorrar aproximadamente al año si trasladas tu residencia fiscal a Grecia y te acoges al artículo 5C.</> : <>See exactly how much you can save per year by moving your tax residency to Greece under Article 5C.</>}</p>
     </div>
 
     <div class="max-w-xl mx-auto">
@@ -60,8 +60,8 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
             <span class="bg-blue-500 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">{de ? <>50&nbsp;% steuerfrei</> : es ? <>50&nbsp;% exento</> : <>50% Exempt</>}</span>
           </div>
 
-          <h4 class="text-sm font-bold text-blue-100 uppercase tracking-wide mb-1">{de ? <>Steuer mit 5C</> : es ? <>Tributación con el 5C</> : <>Article 5C Tax</>}</h4>
-          <p class="text-xs text-blue-200 mb-4">{de ? <>Mit Steuervorteil</> : es ? <>Con la reducción</> : <>With Tax Break</>}</p>
+          <h4 class="text-sm font-bold text-blue-100 uppercase tracking-wide mb-1">{de ? <>Steuer mit 5C</> : es ? <>Con el 5C</> : <>Article 5C Tax</>}</h4>
+          <p class="text-xs text-blue-200 mb-4">{de ? <>Mit Steuervorteil</> : es ? <>Reducción aplicada</> : <>With Tax Break</>}</p>
           <div class="mb-2">
             <span class="text-sm text-blue-200">{de ? <>Einkommensteuer:</> : es ? <>Impuesto sobre la renta:</> : <>Income Tax:</>}</span>
             <span class="float-right font-bold text-white" id="5c-tax">{locale ? init.tax5c : <>€5,500</>}</span>
@@ -89,7 +89,7 @@ const init = { stdTax: cur(16700), stdRate: pct('27.8'), stdNet: cur(43300), tax
           Book a Call to Claim Your Tax Break
           </>}<svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
         </a>
-        <p class="text-xs text-slate-400 mt-4 px-4">{de ? <>*Hinweis: Dieser Rechner liefert eine Schätzung auf Basis des regulären progressiven Einkommensteuertarifs in Griechenland (2026). Beiträge zur Sozialversicherung (EFKA) und Betriebsausgaben sind nicht berücksichtigt, da sie von Ihrer individuellen Situation abhängen. Ebenfalls nicht enthalten sind die Steuerermäßigung für Angestellte und Sonderregeln für Familien mit Kindern oder junge Steuerpflichtige.</> : es ? <>*Aviso: esta calculadora ofrece una estimación basada en los tramos progresivos generales del impuesto sobre la renta en Grecia (2026). No incluye las cotizaciones a la seguridad social (EFKA) ni los gastos de la actividad, que varían según la situación de cada persona.</> : <>
+        <p class="text-xs text-slate-400 mt-4 px-4">{de ? <>*Hinweis: Dieser Rechner liefert eine Schätzung auf Basis des regulären progressiven Einkommensteuertarifs in Griechenland (2026). Beiträge zur Sozialversicherung (EFKA) und Betriebsausgaben sind nicht berücksichtigt, da sie von Ihrer individuellen Situation abhängen. Ebenfalls nicht enthalten sind die Steuerermäßigung für Angestellte und Sonderregeln für Familien mit Kindern oder junge Steuerpflichtige.</> : es ? <>*Aviso: esta calculadora ofrece una estimación basada en los tramos progresivos generales del impuesto sobre la renta en Grecia (2026). No incluye las cotizaciones a la seguridad social (EFKA) ni los gastos de la actividad, que varían según la situación de cada persona. Tampoco tiene en cuenta la deducción para asalariados ni las reglas especiales para familias con hijos o contribuyentes jóvenes.</> : <>
           *Disclaimer: This calculator provides an estimate based on the standard Greek progressive income tax brackets (2026). It does not include social security (EFKA) contributions or business expenses, which vary by individual setup.
         </>}</p>
       </div>

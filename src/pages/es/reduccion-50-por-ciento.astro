@@ -1,0 +1,388 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import AboutUsShort from '../../components/AboutUsShort.astro';
+import ServiceContactForm from '../../components/ServiceContactForm.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import TrustPromise from '../../components/TrustPromise.astro';
+import TaxCalculator from '../../components/TaxCalculator.astro';
+
+// Spanish translation of src/pages/greece/50-percent-tax-break.astro (same layout and sections).
+const alternates = [
+  { lang: 'en', href: '/greece/50-percent-tax-break/' },
+  { lang: 'de', href: '/de/50-prozent-steuererleichterung/' },
+  { lang: 'es', href: '/es/reduccion-50-por-ciento/' },
+];
+
+const faq = [
+  {
+    "question": "¿Sirve también para autónomos?",
+    "answer": "Sí: pueden acogerse tanto los trabajadores por cuenta ajena como los autónomos."
+  },
+  {
+    "question": "¿Cuánto puedo ahorrar?",
+    "answer": "Depende de tus ingresos. Con 40.000 € de ingresos, unos 6.000 € al año; el ahorro aumenta con los ingresos."
+  },
+  {
+    "question": "¿Cuánto tiempo dura?",
+    "answer": "Hasta 7 años."
+  },
+  {
+    "question": "¿Dónde está el truco?",
+    "answer": "Tienes que trasladar de verdad tu residencia fiscal a Grecia y no haber sido residente fiscal en Grecia recientemente. Lo comprobamos antes de presentar la solicitud."
+  },
+  {
+    "question": "¿Afecta a mis impuestos en mi país de origen?",
+    "answer": "La fiscalidad internacional puede ser compleja: te indicamos en qué puntos conviene que lo coordines con un asesor fiscal de tu país."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": faq.map((item) => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+};
+---
+
+<Layout title="Reducción fiscal del 50 % en Grecia (artículo 5C) | taxomade" description="La reducción fiscal del 50 % en Grecia (artículo 5C) para nuevos residentes: quién puede acogerse, cuánto ahorras en 7 años y cómo preparamos y presentamos tu solicitud." image="/og-default.jpg" lang="es" alternates={alternates}>
+  <!-- Section 1: Hero (Conversion Optimized) -->
+  <div class="relative pt-32 pb-8 md:pt-40 md:pb-32 overflow-hidden bg-slate-50">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+    <div class="absolute inset-0 bg-gradient-to-br from-white/80 via-white/50 to-slate-50/20"></div>
+    
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Left: Copy & CTAs -->
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight leading-tight">
+            Tributa solo por la mitad de tus ingresos <span class="text-blue-800">—</span> durante 7 años.
+          </h1>
+          <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+            El régimen especial de Grecia para nuevos residentes deja exento de impuestos el 50&nbsp;% de los ingresos que obtienes en Grecia. Comprobamos si cumples los requisitos y preparamos y presentamos tu solicitud.
+          </p>
+          
+          <!-- Benefit Checkmarks -->
+          <ul class="space-y-3 mb-10">
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Ahorra miles de euros al año
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Comprobamos si de verdad te compensa
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Plazos y presentación completa en manos de expertos
+            </li>
+            <li class="flex items-center text-slate-700 font-medium">
+              <svg class="w-6 h-6 text-emerald-500 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+              Una sola solicitud, válida durante 7 años
+            </li>
+          </ul>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 mb-4">
+            <a href="#contact-form" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-md">
+              Comprobar requisitos
+            </a>
+            <a href="/call/" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-slate-700 bg-white border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition-colors duration-200">
+              Reservar llamada gratis
+            </a>
+          </div>
+          <p class="text-sm text-slate-500 font-medium flex items-center mb-1">
+            <svg class="w-4 h-4 text-slate-400 mr-1.5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 1.944A11.954 11.954 0 012.166 5C2.056 5.649 2 6.319 2 7c0 5.225 3.34 9.67 8 11.317C14.66 16.67 18 12.225 18 7c0-.682-.057-1.35-.166-2.001A11.954 11.954 0 0110 1.944zM11 14a1 1 0 11-2 0 1 1 0 012 0zm0-7a1 1 0 10-2 0v3a1 1 0 102 0V7z" clip-rule="evenodd"></path></svg>
+            La confianza de trabajadores remotos que se mudan a Grecia
+          </p>
+          <p class="text-sm text-slate-500 font-medium flex items-center">
+            <svg class="w-4 h-4 text-slate-400 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            Respondemos en pocas horas, los 7 días de la semana.
+          </p>
+        </div>
+        
+        <!-- Right: Visual Mockup with Image -->
+        <div class="flex justify-center lg:justify-end relative mt-2 md:mt-12 lg:mt-0">
+          <div class="relative w-full max-w-lg">
+            <!-- Decorative background element -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-blue-200 to-emerald-100 rounded-3xl transform rotate-2 scale-105 opacity-60"></div>
+            
+            <!-- Main Image -->
+            <img src="/tax_break_hero_cafe.png" alt="Una persona joven trabaja contenta con su portátil en una cafetería junto al mar en Grecia mientras mira un gráfico de la exención fiscal del 50 %" class="relative z-10 w-full h-[350px] sm:h-[500px] object-cover rounded-3xl shadow-2xl border-4 border-white" />
+            
+            <!-- Floating Price Badge -->
+            <div class="absolute -bottom-6 -left-6 z-20 bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-xl border border-white flex items-center gap-4">
+              <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-slate-900">Presupuesto individual</p>
+                <p class="text-[11px] text-slate-500">Estudio de requisitos y presentación completa</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="py-4 md:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    
+    <!-- Why the 50% Tax Break Section -->
+    <div class="mb-24">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-5xl font-black text-slate-900 tracking-tight">¿Por qué la <span class="text-blue-800">exención fiscal del 50&nbsp;% (artículo 5C)?</span></h2>
+        <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Si trasladas tu residencia fiscal a Grecia, el régimen griego para nuevos residentes te permite dejar el 50&nbsp;% de los ingresos que obtienes en Grecia totalmente exento del impuesto sobre la renta.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+        <!-- Benefit 1 -->
+        <div class="bg-blue-50/80 rounded-3xl p-6 md:p-8 border border-blue-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Un gran ahorro</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Al reducir a la mitad tu base imponible de golpe, tu tipo efectivo baja de forma notable. Eso puede suponerte un ahorro de miles de euros cada año.</p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="bg-emerald-50/80 rounded-3xl p-6 md:p-8 border border-emerald-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-emerald-500 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Válido durante 7 años</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Una vez aprobado, el beneficio queda asegurado durante un máximo de 7 años consecutivos. Una ventaja económica a largo plazo por mudarte a Grecia.</p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="bg-purple-50/80 rounded-3xl p-6 md:p-8 border border-purple-100 hover:shadow-xl transition-all duration-300">
+          <div class="w-12 h-12 bg-purple-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Asalariados y autónomos</h3>
+          <p class="text-slate-600 leading-relaxed text-sm">Tanto si encuentras un empleo en Grecia como si te traes tu trabajo del extranjero como autónomo dado de alta, el régimen 5C se aplica igual.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 3: Split Timeline -->
+    <section class="max-w-4xl mx-auto mb-24 px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight">Cómo funciona</h2>
+        <p class="text-lg text-slate-600">Nos ocupamos de toda la solicitud.</p>
+      </div>
+      
+      <div class="relative">
+        <!-- Central Line -->
+        <div class="absolute left-1/2 top-4 bottom-4 w-[2px] bg-slate-100 -translate-x-1/2"></div>
+        
+        <!-- Step 1 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Cuéntanos tu situación</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Dónde has vivido en los últimos años, a qué te dedicas y cuáles son tus ingresos.</p>
+          </div>
+          
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            1
+          </div>
+          
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Estudio y cálculo</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Confirmamos que cumples los requisitos y calculamos exactamente cuánto vas a ahorrar.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative flex flex-row items-center justify-between mb-12 sm:mb-16 w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Documentos y firma</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Envíanos los documentos que te pidamos y firma la solicitud.</p>
+          </div>
+          
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-white border-2 border-slate-300 text-slate-400 text-xs sm:text-sm font-bold z-10 shadow-sm">
+            2
+          </div>
+          
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-blue-100 text-blue-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Presentación</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Preparamos y presentamos tu solicitud dentro de plazo, 100&nbsp;% en remoto.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative flex flex-row items-center justify-between w-full">
+          <div class="w-[45%] text-right pr-2 sm:pr-0 text-slate-500">
+            <div class="inline-flex flex-col sm:flex-row items-end sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-slate-100 text-slate-600 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              Tu parte
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Mantennos al día</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Avísanos si cambian tus ingresos o tu residencia.</p>
+          </div>
+          
+          <div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-emerald-500 text-white border-2 border-emerald-500 z-10 shadow-sm">
+            <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+          </div>
+          
+          <div class="w-[45%] text-left pl-2 sm:pl-0">
+            <div class="inline-flex flex-col sm:flex-row items-start sm:items-center px-2 py-1 sm:px-3 sm:py-1 rounded-xl sm:rounded-full bg-emerald-100 text-emerald-800 text-[9px] sm:text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              taxomade
+            </div>
+            <h3 class="text-[13px] sm:text-xl font-bold text-slate-900 mb-1 sm:mb-2 leading-tight">Exención año tras año</h3>
+            <p class="text-slate-500 text-[10px] sm:text-sm leading-relaxed hidden sm:block">Aplicamos la exención del 50&nbsp;% en tus declaraciones, año tras año.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-8 md:mt-16 text-center">
+        <p class="text-xl font-medium text-slate-700 mb-4 italic">«100&nbsp;% en remoto. Unos pocos datos y documentos, y nosotros nos ocupamos del resto».</p>
+        <p class="text-base text-slate-600 mb-8">Después de tu alta en el régimen 5C, la <a href="/es/contabilidad-grecia/" class="font-bold text-blue-800 hover:underline">contabilidad mensual</a> te mantiene al día con tus obligaciones mes a mes.</p>
+        <a href="#contact-form" class="inline-flex items-center justify-center px-10 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-xl hover:-translate-y-1 transform">
+          Reservar llamada gratis
+        </a>
+      </div>
+    </section>
+
+    <!-- Checklist here, centered -->
+    <div class="max-w-3xl mx-auto mb-12 md:mb-24 px-4 sm:px-0">
+      <section class="bg-slate-900 p-6 md:p-12 rounded-3xl shadow-xl text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-32 h-32 md:w-40 md:h-40 bg-slate-800 rounded-bl-full -z-0"></div>
+        <div class="relative z-10">
+          <div class="text-center mb-6 md:mb-8">
+            <span class="inline-block px-3 py-1 mb-3 md:mb-4 text-[10px] md:text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-400/10 rounded-full">Lista de control</span>
+            <h2 class="text-2xl md:text-4xl font-bold mb-2 md:mb-4">Requisitos</h2>
+            <p class="text-sm md:text-base text-slate-300">¿Quién puede acogerse a la reducción del artículo 5C?</p>
+          </div>
+          <ul class="space-y-2 md:space-y-4 text-sm md:text-lg text-slate-200 bg-slate-800/50 p-4 md:p-6 rounded-2xl border border-slate-700">
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Traslada tu residencia fiscal:</strong> pasa a ser residente fiscal en Grecia (al menos 183 días al año).</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Sin residencia reciente:</strong> no debes haber sido residente fiscal en Grecia en 5 de los últimos 6 años.</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Procedes de un país con cooperación fiscal:</strong> la UE/EEE o un país con un acuerdo de cooperación fiscal con Grecia.</span>
+            </li>
+            <li class="flex items-start">
+              <svg class="w-6 h-6 text-emerald-400 mr-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+              <span><strong>Compromiso de 2 años:</strong> debes tener intención de quedarte en Grecia al menos dos años.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Pricing Package -->
+    <section class="max-w-5xl mx-auto mb-12 md:mb-24 px-4 sm:px-0">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Single Service -->
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden relative transform transition duration-300 hover:-translate-y-1 hover:shadow-2xl">
+          <div class="absolute top-0 left-0 w-full h-1 bg-blue-800"></div>
+          <div class="p-8 h-full flex flex-col">
+            <h3 class="text-2xl font-bold text-slate-900 mb-2">Reducción fiscal del 50&nbsp;% (artículo 5C)</h3>
+            <p class="text-slate-500 mb-6 flex-grow">Estudio completo de tu caso y presentación de la solicitud.</p>
+            <div class="mb-8">
+              <div class="flex items-baseline">
+                <span class="text-3xl md:text-4xl font-black text-slate-900 leading-none">Presupuesto individual</span>
+              </div>
+              <div class="text-[10px] text-slate-400 mt-2 leading-tight">Precio bajo petición, por escrito antes de empezar.</div>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Estudio exacto de tus requisitos</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Lista de documentos y plantillas</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Presentación oficial por nuestra contable certificada</li>
+              <li class="flex items-start text-slate-700"><svg class="w-5 h-5 text-emerald-500 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Gestión de los requerimientos de la Hacienda griega</li>
+            </ul>
+            <a href="#contact-form" class="block w-full py-4 px-6 bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold rounded-xl transition-colors duration-200 text-center">Solicitar solo el artículo 5C</a>
+          </div>
+        </div>
+
+        <!-- Full Package -->
+        <div class="bg-slate-900 rounded-3xl shadow-2xl border border-slate-800 overflow-hidden relative transform transition duration-300 hover:-translate-y-1 hover:shadow-blue-900/50">
+          <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500 rounded-bl-full opacity-20 -z-0"></div>
+          <div class="absolute top-0 left-0 w-full h-1 bg-emerald-400"></div>
+          <div class="p-8 h-full flex flex-col relative z-10">
+            <div class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-4 w-max">El más elegido</div>
+            <h3 class="text-2xl font-bold text-white mb-2">El paquete completo</h3>
+            <p class="text-slate-400 mb-6 flex-grow">Todo lo que necesitas para vivir y trabajar legalmente en Grecia.</p>
+            <div class="flex items-baseline mb-8">
+              <span class="text-4xl md:text-5xl font-black text-white">A medida</span>
+            </div>
+            <ul class="space-y-4 mb-8 text-slate-300">
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Solicitud del artículo 5C</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Alta del número fiscal (AFM)</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Según tu situación, en lugar del 5C: preparación de la solicitud del visado de nómada digital y del permiso de residencia</li>
+              <li class="flex items-start"><svg class="w-5 h-5 text-emerald-400 mr-3 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Alta como autónomo y contabilidad</li>
+            </ul>
+            <a href="/es/#configurator" class="block w-full py-4 px-6 bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold rounded-xl transition-colors duration-200 text-center shadow-lg">Configura tu paquete</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <TrustPromise lang="es" />
+
+    <GoogleReviews lang="es" />
+
+    <AboutUsShort lang="es" />
+
+    <TaxCalculator lang="es" />
+
+    <!-- FAQ -->
+    <section class="max-w-3xl mx-auto mb-24">
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-10 text-center">Preguntas frecuentes</h2>
+      <div class="space-y-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Sirve también para autónomos?</h4>
+          <p class="text-base md:text-lg text-slate-700">Sí: pueden acogerse tanto los trabajadores por cuenta ajena como los autónomos.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Cuánto puedo ahorrar?</h4>
+          <p class="text-base md:text-lg text-slate-700">Depende de tus ingresos. Con 40.000 € de ingresos, unos 6.000 € al año; el ahorro aumenta con los ingresos.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Cuánto tiempo dura?</h4>
+          <p class="text-base md:text-lg text-slate-700">Hasta 7 años.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Dónde está el truco?</h4>
+          <p class="text-base md:text-lg text-slate-700">Tienes que trasladar de verdad tu residencia fiscal a Grecia y no haber sido residente fiscal en Grecia recientemente. Lo comprobamos antes de presentar la solicitud.</p>
+        </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+          <h4 class="text-lg md:text-xl font-bold text-slate-900 mb-2">¿Afecta a mis impuestos en mi país de origen?</h4>
+          <p class="text-base md:text-lg text-slate-700">La fiscalidad internacional puede ser compleja: te indicamos en qué puntos conviene que lo coordines con un asesor fiscal de tu país.</p>
+        </div>
+      </div>
+    </section>
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>
+
+    <ServiceContactForm lang="es" />
+    <RelatedGuides
+      lang="es"
+      category="tax"
+      pinned={["50-percent-tax-break-article-5c"]}
+      title="Para seguir leyendo"
+      subtitle="Nuestra guía sobre la reducción del 50 % y otros artículos recientes sobre impuestos en Grecia (guías en inglés)."
+    />
+  </main>
+  
+</Layout>

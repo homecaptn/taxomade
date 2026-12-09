@@ -1,0 +1,75 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import GoogleReviews from '../../components/GoogleReviews.astro';
+import TaxCalculator from '../../components/TaxCalculator.astro';
+
+// Spanish translation of src/pages/greece/5c-tax-calculator.astro (same layout and sections).
+const alternates = [
+  { lang: 'en', href: '/greece/5c-tax-calculator/' },
+  { lang: 'de', href: '/de/5c-steuerrechner/' },
+  { lang: 'es', href: '/es/calculadora-5c/' },
+];
+---
+
+<Layout
+  title="Calculadora 5C: reducción fiscal del 50 % en Grecia | taxomade"
+  description="Calcula tu ahorro con la reducción fiscal griega del artículo 5C: cuánto impuesto sobre la renta podrías ahorrarte en 7 años si te mudas a Grecia."
+  image="/images/guides/tax_break_hero.png"
+  lang="es"
+  alternates={alternates}
+>
+  <main class="pt-24 pb-16 bg-slate-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Hero Section -->
+      <div class="text-center mb-12">
+        <div class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-sm font-bold tracking-wide uppercase mb-4">
+          Calculadora del artículo 5C
+        </div>
+        <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight">Calcula tu <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">reducción fiscal del 50&nbsp;%</span></h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          Grecia ofrece uno de los incentivos fiscales más generosos de Europa. Introduce abajo tus ingresos brutos anuales y descubre cuánto puedes ahorrar con el régimen del artículo 5C.
+        </p>
+      </div>
+
+      <!-- The Calculator -->
+      <TaxCalculator lang="es" />
+
+      <!-- Educational Content -->
+      <div class="mt-16 prose prose-slate max-w-none prose-headings:font-bold prose-a:text-blue-600">
+        <h2>Cómo funciona la exención del 50&nbsp;%</h2>
+        <p>
+          Con el artículo 5C del Código del Impuesto sobre la Renta, Grecia quiere atraer a profesionales extranjeros y trabajadores en remoto que empiecen a trabajar aquí por cuenta ajena o como autónomos. Gracias a este régimen, <strong>el 50&nbsp;% de tus ingresos del trabajo o de tu actividad como autónomo obtenidos en Grecia queda totalmente exento del impuesto sobre la renta</strong> durante un máximo de siete años consecutivos.
+        </p>
+
+        <h3>¿Quién puede acogerse?</h3>
+        <ul>
+          <li>No debes haber sido residente fiscal en Grecia en 5 de los últimos 6 años.</li>
+          <li>Debes trasladar tu residencia fiscal a Grecia desde un Estado de la UE o del EEE, o desde un país que tenga con Grecia un acuerdo de cooperación administrativa en materia fiscal.</li>
+          <li>Debes empezar un nuevo empleo en Grecia o darte de alta allí como autónomo.</li>
+          <li>Debes declarar que tienes intención de quedarte en Grecia al menos dos años.</li>
+        </ul>
+
+        <div class="bg-blue-50 border-l-4 border-blue-600 p-4 my-6 rounded-r-lg">
+          <p class="text-sm text-blue-800 m-0 font-medium">
+            <strong>Importante sobre el visado de nómada digital:</strong> si no eres ciudadano de la UE y vas a venir con el visado de nómada digital (DNV), <em>no puedes acogerte</em> a esta reducción, porque el DNV no te permite trabajar en el mercado laboral griego ni darte de alta como autónomo en Grecia. Los ciudadanos de la UE no necesitan visado y lo tienen mucho más fácil para solicitarla.
+          </p>
+        </div>
+
+        <h3>Cómo se calcula</h3>
+        <p>
+          En Grecia, la escala general del impuesto sobre la renta es progresiva y va del 9&nbsp;% al 44&nbsp;%. Si ganas 60.000&nbsp;€, normalmente tributas por los 60.000&nbsp;€ completos, y buena parte cae en los tramos del 34&nbsp;% y del 39&nbsp;%.
+        </p>
+        <p>
+          Con el artículo 5C solo tributas por 30.000&nbsp;€. No solo se reduce a la mitad tu base imponible: además, tus ingresos quedan totalmente fuera de los tramos más altos, y tu tipo efectivo baja considerablemente.
+        </p>
+
+        <p class="mt-8">
+          <a href="/guides/50-percent-tax-break-article-5c/">Lee la guía completa sobre el artículo 5C (en inglés) &rarr;</a>
+        </p>
+      </div>
+    </div>
+
+    <GoogleReviews lang="es" />
+  </main>
+</Layout>

@@ -2,9 +2,10 @@
 const { lang = 'en' } = Astro.props;
 const de = lang === 'de';
 const es = lang === 'es';
-// Bookkeeping has its own DE/ES page, 5C its own DE page; other links (and 5C on ES) still point at the EN pages.
-const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
-const taxBreakHref = de ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
+// AFM, 50 % tax break and bookkeeping have their own DE and ES pages.
+const afmHref = de ? '/de/steuernummer-afm-griechenland/' : es ? '/es/numero-fiscal-afm-grecia/' : '/greece/tax-number-afm/';
+const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/es/contabilidad-grecia/' : '/greece/ongoing-bookkeeping/';
+const taxBreakHref = de ? '/de/50-prozent-steuererleichterung/' : es ? '/es/reduccion-50-por-ciento/' : '/greece/50-percent-tax-break/';
 ---
 <section id="how-it-works" class="py-12 md:py-20 bg-white overflow-hidden border-b border-slate-100">
   <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -41,9 +42,9 @@ const taxBreakHref = de ? '/de/50-prozent-steuererleichterung/' : '/greece/50-pe
             We prepare and file your tax number (AFM) application remotely. It is the absolute foundation for renting an apartment, working, and opening a bank account in Greece.
           </>}</p>
           <div class="w-full mt-auto flex justify-end">
-            {!es && <a href={de ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/'} class="inline-flex items-center text-sm font-bold text-emerald-700 hover:text-emerald-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
+            <a href={afmHref} class="inline-flex items-center text-sm font-bold text-emerald-700 hover:text-emerald-900 transition-colors group-hover:underline">{de ? <>Mehr erfahren </> : es ? <>Más información </> : <>
               Learn more </>}<svg class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
-            </a>}
+            </a>
           </div>
         </div>
 

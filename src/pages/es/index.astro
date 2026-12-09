@@ -28,10 +28,12 @@ const faq = [
   {
     question: '¿Cuánto cuesta un contable que hable español en Grecia?',
     answer: 'Los contables locales suelen cobrar entre 30 y 60 € al mes, y los extras se facturan aparte. Los servicios completos para extranjeros suelen costar entre 100 y 200 € al mes. En taxomade, la contabilidad mensual cuesta desde 89 €/mes, con myDATA, declaraciones de IVA y declaración anual de la renta incluidas. La gestión de una IKE tiene precio a consultar.',
+    link: { text: 'contabilidad mensual', href: '/es/contabilidad-grecia/' },
   },
   {
     question: '¿Quién puede acogerse a la reducción fiscal del 50 % del artículo 5C?',
     answer: 'El artículo 5C se aplica a quienes trasladan su residencia fiscal a Grecia. No puedes haber sido residente fiscal en Grecia en 5 de los últimos 6 años. Además, tienes que empezar a trabajar en Grecia por cuenta ajena o por cuenta propia. Los titulares del visado de nómada digital no pueden acogerse al 5C. Comprobamos si cumples los requisitos en la revisión gratuita.',
+    link: { text: 'El artículo 5C', href: '/es/reduccion-50-por-ciento/' },
   },
   {
     question: '¿Tengo que estar en Grecia en persona para la contabilidad?',
@@ -81,7 +83,7 @@ const faqSchema = {
                 <h3>{item.question}</h3>
                 <span class="text-blue-800 transition-transform group-open:rotate-45 text-2xl leading-none" aria-hidden="true">+</span>
               </summary>
-              <p class="mt-4 text-slate-600 leading-relaxed">{item.answer}</p>
+              <p class="mt-4 text-slate-600 leading-relaxed">{item.link ? <>{item.answer.split(item.link.text)[0]}<a href={item.link.href} class="font-bold text-blue-800 hover:underline">{item.link.text}</a>{item.answer.split(item.link.text).slice(1).join(item.link.text)}</> : item.answer}</p>
             </details>
           ))}
         </div>

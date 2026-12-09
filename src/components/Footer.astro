@@ -24,21 +24,19 @@ if (!deHref) {
   }
 }
 
-// Spanish: own page, else the es alternate, else the Spanish homepage (no Spanish subpages yet)
+// Spanish: own page, else the es alternate, else the Spanish homepage
 const esHref = isEs ? path : (altFor('es') || '/es/');
 const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-200';
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
 const homeHref = isDe ? '/de/' : isEs ? '/es/' : '/';
-// Bookkeeping has its own DE/ES page, 5C, DNV and health insurance their own DE pages; the other service links (and 5C/DNV/health insurance on ES) still point at the EN pages.
-const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
-const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
-const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : '/greece/digital-nomad-visa/';
-const healthHref = isDe ? '/de/krankenversicherung-griechenland/' : '/greece/health-insurance/';
-// 5C calculator: own DE page; ES keeps the EN page until the ES page is live.
-// AFM: own DE page; ES keeps the EN page until the ES page is live.
-const afmHref = isDe ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/';
-const calculatorHref = isDe ? '/de/5c-steuerrechner/' : '/greece/5c-tax-calculator/';
+// All service pages and the 5C calculator have their own DE and ES pages.
+const bookkeepingHref = isDe ? '/de/buchhaltung-griechenland/' : isEs ? '/es/contabilidad-grecia/' : '/greece/ongoing-bookkeeping/';
+const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : isEs ? '/es/reduccion-50-por-ciento/' : '/greece/50-percent-tax-break/';
+const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : isEs ? '/es/visado-nomada-digital-grecia/' : '/greece/digital-nomad-visa/';
+const healthHref = isDe ? '/de/krankenversicherung-griechenland/' : isEs ? '/es/seguro-medico-grecia/' : '/greece/health-insurance/';
+const afmHref = isDe ? '/de/steuernummer-afm-griechenland/' : isEs ? '/es/numero-fiscal-afm-grecia/' : '/greece/tax-number-afm/';
+const calculatorHref = isDe ? '/de/5c-steuerrechner/' : isEs ? '/es/calculadora-5c/' : '/greece/5c-tax-calculator/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 // Partners link is hidden on /greece/tax-number-afm/ (house rule: that page must not change).
 const showPartnersLink = !path.startsWith('/greece/tax-number-afm');
@@ -159,7 +157,7 @@ const showPartnersLink = !path.startsWith('/greece/tax-number-afm');
     
     <!-- Partners -->
     <div class="border-t border-slate-100 py-8">
-      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">{t('Partners', 'Partner', 'Socios')}</h4>
+      <h4 class="font-bold text-slate-900 mb-5 uppercase tracking-wider text-sm">{t('Partners', 'Partner', 'Colaboradores')}</h4>
       <div class="flex flex-wrap items-center gap-8 md:gap-12">
         <a href={healthHref} class="shrink-0 flex flex-col items-start opacity-70 hover:opacity-100 grayscale hover:grayscale-0 transition" aria-label={t('BDAE – health insurance partner', 'BDAE – Partner für Krankenversicherung', 'BDAE – socio de seguro médico')}>
           <img src="/images/partners/bdae.svg" alt="BDAE" class="h-8 w-auto" width="120" height="32" loading="lazy" />
