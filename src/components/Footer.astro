@@ -36,8 +36,8 @@ const taxBreakHref = isDe ? '/de/50-prozent-steuererleichterung/' : '/greece/50-
 const dnvHref = isDe ? '/de/digital-nomad-visum-griechenland/' : '/greece/digital-nomad-visa/';
 const healthHref = isDe ? '/de/krankenversicherung-griechenland/' : '/greece/health-insurance/';
 // 5C calculator: own DE page; ES keeps the EN page until the ES page is live.
-// AFM: own DE page; ES keeps the EN page until the ES page is live.
-const afmHref = isDe ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/';
+// AFM: own DE and ES pages.
+const afmHref = isDe ? '/de/steuernummer-afm-griechenland/' : isEs ? '/es/numero-fiscal-afm-grecia/' : '/greece/tax-number-afm/';
 const calculatorHref = isDe ? '/de/5c-steuerrechner/' : '/greece/5c-tax-calculator/';
 const t = (en, de, es) => (isDe ? de : isEs ? es : en);
 // Partners link is hidden on /greece/tax-number-afm/ (house rule: that page must not change).

@@ -4,10 +4,10 @@ const de = lang === 'de';
 const es = lang === 'es';
 const currentPath = Astro.url.pathname;
 const homeHref = de ? '/de/' : es ? '/es/' : '/';
-// Bookkeeping has its own DE/ES page, 5C and AFM their own DE pages; on ES, AFM and 5C still point at the EN pages.
+// Bookkeeping and AFM have their own DE/ES pages, 5C its own DE page; on ES, 5C still points at the EN page.
 const bookkeepingHref = de ? '/de/buchhaltung-griechenland/' : es ? '/greece/ongoing-bookkeeping/' : '/greece/ongoing-bookkeeping/';
 const taxBreakHref = de ? '/de/50-prozent-steuererleichterung/' : '/greece/50-percent-tax-break/';
-const afmHref = de ? '/de/steuernummer-afm-griechenland/' : '/greece/tax-number-afm/';
+const afmHref = de ? '/de/steuernummer-afm-griechenland/' : es ? '/es/numero-fiscal-afm-grecia/' : '/greece/tax-number-afm/';
 
 const navLinks = [
   { path: afmHref, label: de ? 'Steuernummer (AFM)' : es ? 'Número fiscal (AFM)' : 'Tax Number (AFM)' },

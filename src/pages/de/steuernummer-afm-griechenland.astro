@@ -6,8 +6,12 @@ import RelatedGuides from '../../components/RelatedGuides.astro';
 import TrustPromise from '../../components/TrustPromise.astro';
 
 // German translation of src/pages/greece/tax-number-afm.astro (same layout and sections).
-// No alternates/hreflang: the EN page is a Google Ads landing page and stays unchanged (no return link),
-// so a one-sided hreflang would be invalid. The footer switcher falls back to / and /es/.
+// hreflang only between DE and ES: the EN page is a Google Ads landing page and stays unchanged (no return link),
+// so it is not listed here. The footer switcher falls back to / for English.
+const alternates = [
+  { lang: 'de', href: '/de/steuernummer-afm-griechenland/' },
+  { lang: 'es', href: '/es/numero-fiscal-afm-grecia/' },
+];
 
 const faq = [
   {
@@ -40,7 +44,7 @@ const faqSchema = {
 };
 ---
 
-<Layout title="Steuernummer (AFM) in Griechenland | taxomade" description="Griechische Steuernummer (AFM) für Ausländer: Wir bereiten Ihren Antrag vor und reichen ihn per Vollmacht bei der AADE ein. Meist 3–10 Tage, für Nicht-EU-Bürger länger." image="/og-default.jpg" lang="de">
+<Layout title="Steuernummer (AFM) in Griechenland | taxomade" description="Griechische Steuernummer (AFM) für Ausländer: Wir bereiten Ihren Antrag vor und reichen ihn per Vollmacht bei der AADE ein. Meist 3–10 Tage, für Nicht-EU-Bürger länger." image="/og-default.jpg" lang="de" alternates={alternates}>
   <!-- Section 1: Hero (Conversion Optimized) -->
   <div class="relative pt-32 pb-8 md:pt-40 md:pb-32 overflow-hidden bg-slate-50">
     <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
