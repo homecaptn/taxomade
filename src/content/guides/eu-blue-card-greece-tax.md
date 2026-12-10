@@ -2,6 +2,7 @@
 title: "EU Blue Card in Greece: The Tax Side (2026)"
 description: "EU Blue Card or skilled-work permit for Greece in 2026: Article 5C eligibility, the 2 July deadline, payroll, EFKA, tax residency, family and AFM/AMKA."
 pubDate: 2026-11-30
+updatedDate: 2026-12-10
 category: "tax"
 faq:
   - question: "Can EU Blue Card holders get the 50% tax break in Greece?"
@@ -32,7 +33,7 @@ You have a job offer from a Greek company and you are not an EU citizen. The per
 
 ## The permit, briefly
 
-Greece implements the EU Blue Card through the highly qualified employment rules of the Migration Code (Law 5038/2023, amended by Law 5275/2026), run by the [Ministry of Migration and Asylum](https://migration.gov.gr/). The employer first files an approval request; you then get a national visa, enter Greece and apply online for the residence permit. The [government procedure page](https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Approval_of_employment_for_a_highly_qualified_third-country_national_(Article_27_of_Law_5038/2023)) sets the salary floor at **1.6 times the average gross annual salary in Greece** but states no euro amount, so ask your employer which figure it applies. Other permits for Greek employment follow the same tax logic: Greek employer, Greek payroll, Greek EFKA.
+Greece implements the EU Blue Card through the highly qualified employment rules of the Migration Code (Law 5038/2023, amended by Law 5275/2026), run by the [Ministry of Migration and Asylum](https://migration.gov.gr/). The employer first files an approval request; you then get a national visa, enter Greece and apply online for the residence permit. Since February 2026 (Law 5275/2026), the Blue Card is issued for three years instead of two. The [government procedure page](https://en.mitos.gov.gr/index.php/%CE%94%CE%94:Approval_of_employment_for_a_highly_qualified_third-country_national_(Article_27_of_Law_5038/2023)) sets the salary floor at **1.6 times the average gross annual salary in Greece** but states no euro amount, so ask your employer which figure it applies. Other permits for Greek employment follow the same tax logic: Greek employer, Greek payroll, Greek EFKA.
 
 ## Article 5C: why Blue Card holders usually qualify
 
@@ -120,4 +121,4 @@ No. The Digital Nomad Visa forbids work for a Greek employer and business activi
 
 Only with their own qualifying Greek job or sole proprietorship and their own application. 5C is personal, even though married couples normally file one joint E1.
 
-*Rules as of November 2026 (sources: Income Tax Code (Law 4172/2013) arts. 4 and 5C; Law 5038/2023 as amended by Law 5275/2026, and the Ministry of Migration procedure pages for highly qualified employment; AADE decisions A.1087/2021 as amended by A.1138/2025; AADE 5C FAQ of 2 October 2025; Law 5246/2025; Law 5162/2024, art. 12, and e-EFKA circular 38/2024; e-EFKA circular 4/2026; Law 5355/2026, art. 21).*
+*Rules as of December 2026 (sources: Income Tax Code (Law 4172/2013) arts. 4 and 5C; Law 5038/2023 as amended by Law 5275/2026, and the Ministry of Migration procedure pages for highly qualified employment (updated 1 December 2026); AADE decisions A.1087/2021 as amended by A.1138/2025; AADE 5C FAQ of 2 October 2025; Law 5246/2025; Law 5162/2024, art. 12, and e-EFKA circular 38/2024; e-EFKA circular 4/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 21).*

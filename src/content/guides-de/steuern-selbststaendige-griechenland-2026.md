@@ -2,6 +2,7 @@
 title: "Steuern für Selbstständige & Freelancer in Griechenland 2026"
 description: "Steuern für Selbstständige und Freelancer in Griechenland 2026: neuer Tarif, EFKA, Umsatzsteuer, Vorauszahlung, Mindesteinkommen – mit Rechenbeispiel."
 pubDate: 2026-11-19
+updatedDate: 2026-12-10
 category: "tax"
 translationOf: "freelancer-taxes-greece-2026"
 faq:
@@ -53,9 +54,9 @@ Einen Freibetrag für betriebliche Einkünfte gibt es nicht: Die Steuerermäßig
 
 Seit dem Steuerjahr 2023 unterstellt Griechenland Selbstständigen ein [Mindesteinkommen](https://www.taxheaven.gr/law/4172/2013/arthro/28Α). Liegt Ihr erklärter Gewinn darunter, wird stattdessen dieses Mindesteinkommen besteuert.
 
-Grundlage ist der jährliche Mindestlohn des Steuerjahres (12.320 € für 2025: 880 € × 14). Nach dem sechsten Tätigkeitsjahr steigt er um 10 % für die Jahre 7–9, um weitere 10 % für die Jahre 10–12 und um nochmals 10 % ab Jahr 13. Dazu können Zuschläge kommen für Personalkosten und für einen Umsatz über dem Durchschnitt Ihrer Branche.
+Grundlage ist der jährliche Mindestlohn des Steuerjahres (12.320 € für 2025: 880 € × 14). Nach dem sechsten Tätigkeitsjahr steigt er um 10 % für die Jahre 7–9, um weitere 10 % für die Jahre 10–12 und um nochmals 10 % ab Jahr 13. Dazu können Zuschläge kommen für Personalkosten und für einen Umsatz über dem Durchschnitt Ihrer Branche. Haben Sie Angestellte und liegt das Ergebnis unter 30.000 €, darf das Mindesteinkommen nicht niedriger sein als das Jahresgehalt Ihres bestbezahlten Angestellten (höchstens 30.000 €).
 
-Ab dem Steuerjahr 2026 (Erklärungen, die 2027 abgegeben werden) streicht [Gesetz 5355/2026](https://www.taxheaven.gr/law/5355/2026) (Art. 8) die Zuschläge für Personalkosten und für einen Umsatz über dem Branchendurchschnitt sowie die Koppelung an das Gehalt des bestbezahlten Angestellten, wenn Sie vier Bedingungen gleichzeitig erfüllen: Ihre Rechnungen gehen an myDATA und Ihre Kassendaten werden übermittelt, Ihr Kartenterminal (POS) ist verknüpft und wird genutzt, wo das vorgeschrieben ist, Sie hatten in den letzten fünf Jahren keine Steuer- oder Arbeitsrechtsstrafen, und Sie haben Ihre Einkommensteuer- und Umsatzsteuererklärungen der letzten fünf Jahre abgegeben. Die Einzelheiten regelt ein gemeinsamer Ministerialerlass. Die Berechnung auf Basis des Mindestlohns und die 10-%-Aufschläge nach Tätigkeitsjahren bleiben bestehen.
+Ab dem Steuerjahr 2026 (Erklärungen, die 2027 abgegeben werden) streicht [Gesetz 5355/2026](https://www.taxheaven.gr/law/5355/2026) (Art. 8) die Zuschläge für Personalkosten und für einen Umsatz über dem Branchendurchschnitt sowie die Untergrenze beim Gehalt des bestbezahlten Angestellten, wenn Sie vier Bedingungen gleichzeitig erfüllen: Ihre Rechnungen gehen an myDATA und Ihre Kassendaten werden übermittelt, Ihr Kartenterminal (POS) ist verknüpft und wird genutzt, wo das vorgeschrieben ist, Sie hatten in den letzten fünf Jahren keine Steuer- oder Arbeitsrechtsstrafen, und Sie haben Ihre Einkommensteuer- und Umsatzsteuererklärungen der letzten fünf Jahre abgegeben. Die Einzelheiten regelt ein gemeinsamer Ministerialerlass. Die Berechnung auf Basis des Mindestlohns und die 10-%-Aufschläge nach Tätigkeitsjahren bleiben bestehen.
 
 Wichtig für Neuankömmlinge:
 
@@ -85,7 +86,7 @@ Der Regelsatz der Umsatzsteuer (griechisch ΦΠΑ) beträgt 24 %. Ob Sie sie ber
 - **Monatlich oder vierteljährlich:** Die meisten etablierten Selbstständigen mit einfacher Buchführung geben **vierteljährlich** ab. Nach [AADE-Entscheidung A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025) geben alle, die am oder nach dem 1. April 2025 begonnen haben, von Anfang an **monatlich** ab; wer zwischen Januar 2024 und März 2025 begonnen hat, gibt seit Juli 2025 monatlich ab. Nach 24 Monaten Tätigkeit ist auf Antrag ein Wechsel zur vierteljährlichen Abgabe möglich.
 - **Frist:** letzter Werktag des Monats nach Ende des Zeitraums.
 
-Seit dem 2. November 2026 müssen Rechnungen an griechische Unternehmen und an Unternehmen außerhalb der EU als E-Rechnung ausgestellt werden; Rechnungen an öffentliche Stellen (B2G) sind seit dem 1. September 2025 E-Rechnungen. Eine Übergangsfrist bis zum 31. Januar 2027 gilt nur für Unternehmen, die ihre Rechnungsmethode rechtzeitig angegeben haben. Siehe [E-Rechnung in Griechenland](/de/ratgeber/mydata-griechenland-erklaert/#e-rechnung-b2b-in-griechenland).
+Seit dem 2. November 2026 ([AADE-Entscheidung A.1197/2026](https://www.taxheaven.gr/circulars/55463/a-1197-2026)) müssen Rechnungen an griechische Unternehmen und an Unternehmen außerhalb der EU als E-Rechnung ausgestellt werden (Rechnungen an Geschäftskunden in anderen EU-Staaten sind noch nicht erfasst); Rechnungen an öffentliche Stellen (B2G) sind seit dem 1. September 2025 E-Rechnungen. Eine Übergangsfrist bis zum 31. Januar 2027, in der die bisherige Rechnungssoftware weiter genutzt werden kann, gilt nur für Unternehmen, die ihre E-Rechnungsmethode rechtzeitig angegeben haben. Siehe [E-Rechnung in Griechenland](/de/ratgeber/mydata-griechenland-erklaert/#e-rechnung-b2b-in-griechenland).
 
 ## 5. Steuervorauszahlung
 
@@ -147,4 +148,4 @@ Mit der Steuererklärung zahlen Sie zugleich eine Vorauszahlung auf die Steuer d
 
 Bei taxomade bereiten wir Ihre myDATA-Meldungen, Umsatzsteuererklärungen und die jährliche Steuererklärung vor und reichen sie ein, auf Deutsch, Englisch, Spanisch oder Griechisch, als Teil unserer [laufenden Buchhaltung](/greece/ongoing-bookkeeping/) ab 89 € im Monat (Seite auf Englisch). Dabei behalten wir Ihre EFKA-Klasse, die Umsatzsteuerzeiträume und die Vorauszahlung im Blick, damit Sie nichts davon überrascht. Schreiben Sie uns – wir prüfen Ihr Setup kostenlos.
 
-*Stand der Regeln: November 2026 (Quellen: Gesetz 5246/2025; Gesetz 5162/2024; Einkommensteuergesetz Art. 28A–29 und 69; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43 und 44a; EFKA-Rundschreiben 6/2026; Gesetz 5297/2026 Art. 249; AADE-Entscheidungen A.1049/2025, A.1011/2026 und A.1140/2026; Art. 53 Gesetz 5104/2024; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 8 und 12).*
+*Stand der Regeln: Dezember 2026 (Quellen: Gesetz 5246/2025; Gesetz 5162/2024; Einkommensteuergesetz Art. 28A–29 und 69; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43 und 44a; EFKA-Rundschreiben 6/2026; Gesetz 5297/2026 Art. 249; AADE-Entscheidungen A.1049/2025, A.1011/2026, A.1140/2026, A.1128/2025 in der Fassung von A.1197/2026 und Ο.3055/2026; Art. 53 Gesetz 5104/2024; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 8 und 12).*

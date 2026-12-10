@@ -2,7 +2,7 @@
 title: "Freelancer Taxes in Greece: 2026 Overview (Income Tax, EFKA, VAT)"
 description: "Greek freelancer taxes 2026: new income tax scale, EFKA from €250.77/month, VAT, the 55% advance tax and minimum income, with a worked example."
 pubDate: 2026-10-08
-updatedDate: 2026-11-14
+updatedDate: 2026-12-10
 category: "tax"
 translationOf: "steuern-selbststaendige-griechenland-2026"
 faq:
@@ -54,9 +54,9 @@ There is no tax-free allowance for business income: the tax credit that employee
 
 Since tax year 2023, Greece assumes a [minimum income for freelancers](https://www.taxheaven.gr/law/4172/2013/arthro/28Α). If your declared profit is lower, you are taxed on the minimum instead.
 
-The basis is the annual minimum wage of the tax year (€12,320 for 2025: €880 × 14). After your sixth year of activity it rises by 10% for years 7–9, by a further 10% for years 10–12 and by another 10% from year 13, and components for staff costs and for turnover above your sector's average can be added.
+The basis is the annual minimum wage of the tax year (€12,320 for 2025: €880 × 14). After your sixth year of activity it rises by 10% for years 7–9, by a further 10% for years 10–12 and by another 10% from year 13, and components for staff costs and for turnover above your sector's average can be added. If you have employees and the result is below €30,000, the minimum cannot be lower than the annual pay of your highest-paid employee (up to €30,000).
 
-From tax year 2026 (returns filed in 2027), [Law 5355/2026](https://www.taxheaven.gr/law/5355/2026) (art. 8) drops the add-ons for staff costs and for turnover above the sector average, and the highest-paid-employee rule, if you meet four conditions together: your invoices go to myDATA and your cash register data is transmitted, your POS is linked and used where required, you had no tax or labour penalties in the previous five years, and you filed your income tax and VAT returns for the previous five years. A joint ministerial decision will set the details. The minimum-wage basis and the 10% steps for years of activity stay.
+From tax year 2026 (returns filed in 2027), [Law 5355/2026](https://www.taxheaven.gr/law/5355/2026) (art. 8) drops the add-ons for staff costs and for turnover above the sector average, and the highest-paid-employee floor, if you meet four conditions together: your invoices go to myDATA and your cash register data is transmitted, your POS is linked and used where required, you had no tax or labour penalties in the previous five years, and you filed your income tax and VAT returns for the previous five years. A joint ministerial decision will set the details. The minimum-wage basis and the 10% steps for years of activity stay.
 
 What matters for newcomers:
 
@@ -86,7 +86,7 @@ The standard VAT rate is 24%. Whether you charge it depends on your clients. Bus
 - **Monthly or quarterly:** most established freelancers with simple books file **quarterly**. Under [AADE decision A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025), those who started on or after 1 April 2025 file **monthly** from the start, and those who started between January 2024 and March 2025 have filed monthly since July 2025; after 24 months of activity, they can switch to quarterly on request.
 - **Deadline:** last working day of the month after the period ends.
 
-Since 2 November 2026, invoices to Greek businesses and to businesses outside the EU have to be issued as e-invoices; invoices to public bodies (B2G) have been e-invoices since 1 September 2025. A transition period until 31 January 2027 only applies to businesses that declared their invoicing method in time. See [e-invoicing in Greece](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece).
+Since 2 November 2026 ([AADE decision A.1197/2026](https://www.taxheaven.gr/circulars/55463/a-1197-2026)), invoices to Greek businesses and to businesses outside the EU have to be issued as e-invoices (invoices to business clients in other EU countries are not covered yet); invoices to public bodies (B2G) have been e-invoices since 1 September 2025. A transition period until 31 January 2027, during which existing invoicing software can still be used, only applies to businesses that declared their e-invoicing method in time. See [e-invoicing in Greece](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece).
 
 ## 5. Advance tax
 
@@ -146,4 +146,4 @@ Freelancers with simple bookkeeping who started on or after 1 January 2024 file 
 
 When you file your tax return, you also pay an advance on next year's tax: 55% of this year's income tax on business income, minus tax already withheld. It is halved in the year you first earn business income. Law 5355/2026 (art. 12) cuts the rate to 50% from the return for tax year 2027, filed in 2028; the return for tax year 2026, filed in 2027, still carries 55%. The advance is credited against next year's tax bill.
 
-*Rules as of November 2026 (sources: Law 5246/2025; Law 5162/2024; Income Tax Code arts. 28A–29 and 69; VAT Code (Law 5144/2024) art. 43 and 44a; EFKA circular 6/2026; Law 5297/2026 art. 249; AADE decisions A.1049/2025, A.1011/2026 and A.1140/2026; Art. 53 Law 5104/2024; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8 and 12).*
+*Rules as of December 2026 (sources: Law 5246/2025; Law 5162/2024; Income Tax Code arts. 28A–29 and 69; VAT Code (Law 5144/2024) art. 43 and 44a; EFKA circular 6/2026; Law 5297/2026 art. 249; AADE decisions A.1049/2025, A.1011/2026, A.1140/2026, A.1128/2025 as amended by A.1197/2026, and Ο.3055/2026; Art. 53 Law 5104/2024; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8 and 12).*

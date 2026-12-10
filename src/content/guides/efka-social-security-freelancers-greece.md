@@ -2,7 +2,7 @@
 title: "Greek Social Security (EFKA) for Freelancers in 2026"
 description: "EFKA for freelancers in Greece in 2026: €250.77/month regular class, the €150.46 reduced class for new freelancers, what it covers, remote employees."
 pubDate: 2026-07-14
-updatedDate: 2026-11-29
+updatedDate: 2026-12-10
 category: "bookkeeping"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
@@ -94,4 +94,4 @@ Usually yes, if they physically work in Greece full-time: the EU rule is that yo
 
 EFKA registration, the application for the reduced class and keeping track of the monthly payment notices are part of taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included: we prepare and file, in English, German, Spanish or Greek. Late EFKA payments carry surcharges, so it's worth having someone watch the dates. Send us a message via WhatsApp or our contact form for a free compliance check.
 
-*Rules as of November 2026 (sources: Law 4387/2016 art. 39, ministerial decision Δ.15/Δ'/1865/23.01.2026, e-EFKA circulars 6/2026 and 14/2022, Regulations 883/2004 and 987/2009).*
+*Rules as of December 2026 (sources: Law 4387/2016 art. 39; ministerial decision Δ.15/Δ'/1865/23.01.2026 (ΦΕΚ Β' 318/29.01.2026); e-EFKA circulars 6/2026 and 14/2022; e-EFKA registration procedure for self-employed on mitos.gov.gr; Regulations 883/2004 and 987/2009).*
