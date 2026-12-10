@@ -4,6 +4,7 @@ description: "How to choose an accountant in Greece as an international: the cri
 pubDate: 2026-08-30
 updatedDate: 2026-11-07
 category: "bookkeeping"
+translationOf: "deutschsprachiger-buchhalter-griechenland"
 faq:
   - question: "How do I find an English-speaking accountant in Greece?"
     answer: "Look for a licensed accountant (Economic Chamber of Greece, Class A or B) who works in writing and digitally, publishes a clear scope and price, and has experience with foreign clients and platforms. Ask for the license number and what the monthly fee includes before you sign."

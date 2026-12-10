@@ -51,7 +51,7 @@ Fünf Ausgangsrechnungen im Monat sind ein anderer Auftrag als fünfzig. Die mei
 
 ### 3. Sprache und Service
 
-Betreuung auf Englisch, Deutsch oder Griechisch, digitale Belegverarbeitung, schriftliche Bestätigungen und zugesicherte Antwortzeiten: Das ist das Full-Service-Segment, und dort landen die meisten Zugezogenen. Worauf Sie bei der Auswahl achten sollten, steht im Ratgeber [Englischsprachiger Buchhalter in Griechenland](/guides/english-speaking-accountant-greece/) (Englisch).
+Betreuung auf Englisch, Deutsch oder Griechisch, digitale Belegverarbeitung, schriftliche Bestätigungen und zugesicherte Antwortzeiten: Das ist das Full-Service-Segment, und dort landen die meisten Zugezogenen. Worauf Sie bei der Auswahl achten sollten, steht im Ratgeber [Deutschsprachiger Buchhalter in Griechenland](/de/ratgeber/deutschsprachiger-buchhalter-griechenland/).
 
 ### 4. Personal
 

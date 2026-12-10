@@ -54,7 +54,7 @@ Wenn Sie das zuerst klären, wird die restliche Übergabe deutlich leichter, und
 
 Schauen Sie nicht nur auf den Monatspreis. Fragen Sie, was tatsächlich enthalten ist: Umsatzsteuererklärungen, myDATA, die jährliche Steuererklärung, die E-Rechnung? Und wie schnell bekommen Sie eine Antwort? Prüfen Sie außerdem, ob der Buchhalter bei der Wirtschaftskammer Griechenlands (ΟΕΕ) zugelassen ist. Nur ein zugelassener Buchhalter darf Ihre betrieblichen Erklärungen unterschreiben und einreichen.
 
-Zur Einordnung der Preise: Ein klassischer lokaler Buchhalter kostet etwa 30–60 € im Monat, einzelne Erklärungen werden aber oft extra berechnet. Digitale Full-Service-Buchhaltung mit allen Erklärungen und Betreuung in Ihrer Sprache liegt bei 100–200 € im Monat. Die Details stehen im Ratgeber [Was kostet ein Buchhalter in Griechenland?](/de/ratgeber/buchhalter-griechenland-kosten/). Eine Checkliste, worauf Sie bei der Auswahl achten sollten, finden Sie im Ratgeber [Englischsprachiger Buchhalter in Griechenland](/guides/english-speaking-accountant-greece/) (Englisch).
+Zur Einordnung der Preise: Ein klassischer lokaler Buchhalter kostet etwa 30–60 € im Monat, einzelne Erklärungen werden aber oft extra berechnet. Digitale Full-Service-Buchhaltung mit allen Erklärungen und Betreuung in Ihrer Sprache liegt bei 100–200 € im Monat. Die Details stehen im Ratgeber [Was kostet ein Buchhalter in Griechenland?](/de/ratgeber/buchhalter-griechenland-kosten/). Eine Checkliste, worauf Sie bei der Auswahl achten sollten, finden Sie im Ratgeber [Deutschsprachiger Buchhalter in Griechenland](/de/ratgeber/deutschsprachiger-buchhalter-griechenland/).
 
 ## Schritt 3: Vollmacht in myAADE erteilen
 
