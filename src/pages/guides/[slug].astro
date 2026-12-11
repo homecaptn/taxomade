@@ -11,9 +11,13 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const alternates = entry.data.translationOf
-  ? [{ lang: 'en', href: `/guides/${entry.id}/` }, { lang: 'de', href: `/de/ratgeber/${entry.data.translationOf}/` }]
-  : [];
+// Translations: German via translationOf (slug in guides-de), Spanish via the guides-es entry that points here
+const esEntry = (await getCollection('guides-es')).find((g) => g.data.translationOf === entry.id);
+const translations = [
+  ...(entry.data.translationOf ? [{ lang: 'de', href: `/de/ratgeber/${entry.data.translationOf}/` }] : []),
+  ...(esEntry ? [{ lang: 'es', href: `/es/guias/${esEntry.id}/` }] : []),
+];
+const alternates = translations.length > 0 ? [{ lang: 'en', href: `/guides/${entry.id}/` }, ...translations] : [];
 
 // Map category to a specific service URL for the back button / CTA
 const serviceUrls = {
