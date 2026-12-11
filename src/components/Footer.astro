@@ -24,8 +24,9 @@ if (!deHref) {
   }
 }
 
-// Spanish: own page, else the es alternate, else the Spanish homepage
-const esHref = isEs ? path : (altFor('es') || '/es/');
+// Spanish: own page, else the es alternate, else the Spanish guides index (from the EN/DE guides index) or the Spanish homepage
+const isGuidesIndex = /^\/(guides|de\/ratgeber)\/?$/.test(path);
+const esHref = isEs ? path : (altFor('es') || (isGuidesIndex ? '/es/guias/' : '/es/'));
 const pill = 'inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all duration-200';
 const active = 'bg-white text-slate-900 shadow-sm ring-1 ring-slate-200';
 const inactive = 'text-slate-500 hover:text-slate-900 hover:bg-white/60';
