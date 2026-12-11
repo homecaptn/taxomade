@@ -2,7 +2,7 @@
 title: "Golden Visa Greece: Tax Obligations for Holders (2026)"
 description: "What Golden Visa holders owe Greece each year: tax residence, E1 and E2 returns, ENFIA, the Airbnb ban, work limits and the €100,000 and 7% regimes."
 pubDate: 2026-11-09
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -119,4 +119,4 @@ Not on the Golden Visa. The investor permit gives no right to any form of employ
 
 ENFIA, the annual property tax, assessed on what you own on 1 January, and the municipal property fee charged through the electricity bill: TAP until 2026, the Local Development Fee (TTA) from 2027. If you let the property long-term, the rent is taxed at 15% to 45% and you file an E1 return with form E2.
 
-*Rules as of November 2026 (sources: Migration Code (Law 5038/2023) arts. 95 and 100, as amended by Law 5100/2024, art. 64, and Law 5275/2026, art. 29; Law 4446/2016, art. 111; Income Tax Code arts. 4, 5A, 5B, 5C and 33; AADE FAQs for non-residents (November 2025) and on short-term rentals; AADE decisions A.1069/2024 and A.1147/2026; Law 2130/1993, art. 24; Law 5314/2026 (Local Government Code), arts. 392–396 and 448; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 16).*
+*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) arts. 95 and 100, as amended by Law 5100/2024, art. 64, and Law 5275/2026, art. 29; Law 4446/2016, art. 111; Income Tax Code arts. 4, 5A, 5B, 5C and 33; AADE FAQs for non-residents (November 2025) and on short-term rentals; AADE decisions A.1069/2024 and A.1147/2026; Law 2130/1993, art. 24; Law 5314/2026 (Local Government Code), arts. 392–396 and 448; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 16).*

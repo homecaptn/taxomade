@@ -2,11 +2,11 @@
 title: "Germany to Greece: Double Tax in the Year You Move (2026)"
 description: "The year you move from Germany to Greece: who taxes which months, dual residence, late invoices and bonuses, exit tax timing and the papers you need."
 pubDate: 2026-11-14
-updatedDate: 2026-11-27
+updatedDate: 2026-12-11
 category: "tax"
 faq:
   - question: "Do I pay tax in Germany and Greece in the year I move?"
-    answer: "You file in both, but each country taxes a different part of the year. Germany taxes your income up to the date you leave, and your Greek earnings afterwards only raise the German rate. Greece taxes your worldwide income from your first day of residence and credits German tax on German-source income from that period, up to the Greek tax on it."
+    answer: "You file in both, but each country taxes a different part of the year. Germany taxes your income up to the date you leave, plus German-source income afterwards; your Greek earnings after the move only raise the German rate. Greece taxes your worldwide income from your first day of residence and credits German tax on German-source income from that period, up to the Greek tax on it."
   - question: "When do I become tax resident in Greece after moving from Germany?"
     answer: "If you stay more than 183 days in any 12-month period, Greece treats you as resident from your first day of presence. A permanent home or centre of vital interests in Greece can make you resident even with fewer days. Germany's unlimited tax liability ends when you give up your German home and habitual abode."
   - question: "What if I keep my flat in Germany after moving to Greece?"
@@ -21,7 +21,7 @@ The year you move from Germany to Greece is when double taxation actually happen
 
 ## The short answer
 
-- **Germany taxes you until you leave.** One German return for the year covers the months before your move plus German-source income afterwards. Your Greek earnings aren't taxed in Germany, but they raise your German rate (Greek rent does not).
+- **Germany taxes you until you leave.** One German return for the year covers the months before your move plus German-source income afterwards. Your Greek earnings aren't taxed in Germany, but they raise your German rate (Greek rent only for the months after the move).
 - **Greece taxes you from your first day here**, provided you stay more than 183 days in any 12-month period. From that day, Greece taxes worldwide income.
 - **The danger zone is overlap:** a German flat you keep, invoices for German work paid after the move, bonuses, German rent, and GmbH shares.
 - **Make the dates match:** your German deregistration, your arrival in Greece and the start of your Greek registration should tell the same story.
@@ -31,7 +31,7 @@ The year you move from Germany to Greece is when double taxation actually happen
 
 ### Germany: one return, two periods
 
-German income tax is annual, but residence can end mid-year. Under [§2(7) EStG](https://dejure.org/gesetze/EStG/2.h.html), German-source income from the months after you leave is included in that one resident assessment. Your Greek income for the rest of the year isn't taxed in Germany, but under [§32b(1) no. 2 EStG](https://www.gesetze-im-internet.de/estg/__32b.html) it counts towards the rate on your German income (Progressionsvorbehalt). Rent from Greek property is different: while you are German resident, the treaty exempts it and, as EU property income, it does not raise your rate ([§ 32b(1) sentence 2 no. 3 EStG](https://www.gesetze-im-internet.de/estg/__32b.html)).
+German income tax is annual, but residence can end mid-year. Under [§2(7) EStG](https://dejure.org/gesetze/EStG/2.h.html), German-source income from the months after you leave is included in that one resident assessment. Your Greek income for the rest of the year isn't taxed in Germany, but under [§32b(1) no. 2 EStG](https://www.gesetze-im-internet.de/estg/__32b.html) it counts towards the rate on your German income (Progressionsvorbehalt). Rent from Greek property depends on when it was earned. For the months before you leave, the treaty exempts it (Articles XIII and XVII(2)) and, because the property is in the EU, it does not raise your rate ([§32b(1) sentence 2 no. 3 EStG](https://www.gesetze-im-internet.de/estg/__32b.html)). That EU exception applies only to treaty-exempt income, as the Federal Fiscal Court confirmed in 2025 ([BFH, I R 5/22](https://rewis.io/urteile/urteil/xx4-21-05-2025-i-r-522/)). Greek rent from the months after you leave falls under no. 2 instead, so it does count towards the rate.
 
 ### Greece: resident from day one
 
@@ -96,7 +96,7 @@ Greece's normal rates aren't low under the German test. But a preferential regim
 1. **German deregistration certificate** (Abmeldebescheinigung), dated to match your arrival in Greece.
 2. **Greek registration** as a resident with your Greek address in the tax register, plus your business or employment start.
 3. **German certificate of residence** for earlier years from your Finanzamt. AADE may ask for it in a 5C application to confirm you weren't Greek resident before.
-4. **Greek certificate of tax residence**, issued online by AADE in Greek and English for the current year or earlier years you filed as a resident (see [how to get the Greek tax residency certificate](/guides/greek-tax-residency-certificate/)). German banks and tax offices may ask for it.
+4. **Greek certificate of tax residence**, issued online by AADE in Greek and English for the current year or earlier years back to 2014 (see [how to get the Greek tax residency certificate](/guides/greek-tax-residency-certificate/)). German banks and tax offices may ask for it.
 5. **German tax assessment and wage tax statement** for the move year. These are your proof for every Greek credit.
 
 If both countries still tax the same income, Article XX lets you ask your residence country's tax authority to settle it with the other.
@@ -109,7 +109,7 @@ The Greek return for the move year is where credits are claimed and where most m
 
 ### Do I pay tax in Germany and Greece in the year I move?
 
-You file in both, but each country taxes a different part of the year. Germany taxes your income up to the date you leave, and your Greek earnings afterwards only raise the German rate. Greece taxes your worldwide income from your first day of residence and credits German tax on German-source income from that period, up to the Greek tax on it.
+You file in both, but each country taxes a different part of the year. Germany taxes your income up to the date you leave, plus German-source income afterwards; your Greek earnings after the move only raise the German rate. Greece taxes your worldwide income from your first day of residence and credits German tax on German-source income from that period, up to the Greek tax on it.
 
 ### When do I become tax resident in Greece after moving from Germany?
 
@@ -127,4 +127,4 @@ Germany allocates salary to the period in which it was earned. A bonus for work 
 
 On the day your unlimited German tax liability ends, usually the day you give up your German home. If you hold at least 1% of a corporation and were taxable in Germany for at least 7 of the last 12 years, the gain on the shares is taxed as if you had sold them that day. Since 2022, EU moves get no open-ended deferral, only seven annual instalments on application.
 
-*Rules as of November 2026 (sources: Germany–Greece tax treaty of 18 April 1966, Arts. II, XI, XIII, XVII, XX; EStG §§2(7), 32b, 39(4); AO §8; AStG §§2 and 6; BMF letter of 12 December 2023 as amended 19 December 2025; Greek Income Tax Code art. 4; AADE).*
+*Rules as of December 2026 (sources: Germany–Greece tax treaty of 18 April 1966, Arts. II, XI, XIII, XVII, XX; EStG §§2(7), 32b, 39(4); BFH judgment of 21 May 2025, I R 5/22; AO §8; AStG §§2 and 6; BMF letter of 12 December 2023 as amended 19 December 2025; Greek Income Tax Code art. 4; AADE).*

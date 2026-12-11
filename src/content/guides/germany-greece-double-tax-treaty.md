@@ -2,7 +2,7 @@
 title: "Germany–Greece Double Tax Treaty Explained (2026): Freelancers, Employees, Pensioners"
 description: "The 1966 Germany–Greece tax treaty in practice: tie-breaker, the 183-day rule, freelancers, remote employees, pensions, rent, dividends and tax credits."
 pubDate: 2026-11-02
-updatedDate: 2026-11-23
+updatedDate: 2026-12-11
 category: "tax"
 faq:
   - question: "Is there a double tax treaty between Germany and Greece?"
@@ -14,7 +14,7 @@ faq:
   - question: "What happens if Germany and Greece both treat me as tax resident?"
     answer: "The tie-breaker in Article II decides: permanent home; if you have one in both countries, centre of vital interests; then habitual abode; then nationality. Failing that, the two tax authorities agree between themselves."
   - question: "How do I get a Greek tax residence certificate?"
-    answer: "Through AADE's online application with your TAXISnet credentials. The certificate is issued immediately in Greek and English for the current year or any earlier year back to 2014 for which you filed as a Greek resident, with an electronic seal and a QR code. AADE states it needs no apostille; a signed paper version can be requested if a country insists."
+    answer: "Through AADE's online application with your TAXISnet credentials. AADE checks eligibility automatically and issues the certificate in Greek and English for the current year or any earlier year back to 2014, with an electronic seal and a QR code. If the other country requires an apostille, AADE issues a signed paper version on request, which can then be apostilled."
 ---
 
 Will you pay tax twice after moving from Germany to Greece? Usually not. The treaty decides which country taxes which income; the other exempts it or gives a credit. For the German exit itself (deregistration, year of departure, social security, exit tax), see our [Germany to Greece moving guide](/guides/moving-to-greece-from-germany-tax-guide/).
@@ -72,7 +72,7 @@ The treaty counts 183 days in the tax year; Greek domestic law counts any 12-mon
 
 **You live in Germany and work six weeks from Crete.** Under 183 days, German employer, no Greek establishment: the salary stays taxable only in Germany.
 
-To stop German wage tax on Greek workdays, you or the employer can apply to the employer's tax office (Betriebsstättenfinanzamt) for an exemption certificate; see the [BMF letter on wages under tax treaties](https://www.bvl-verband.de/fileadmin/user_upload/2023-12-12-steuerliche-behandlung-arbeitslohn-nach-doppelbesteuerungsabkommen.pdf). Social security follows separate EU rules; see the [Germany guide](/guides/moving-to-greece-from-germany-tax-guide/) and [Article 5C for remote workers](/guides/5c-for-eu-remote-workers/).
+To stop German wage tax on Greek workdays, you or the employer can apply to the employer's tax office (Betriebsstättenfinanzamt) for an exemption certificate; see the [BMF letter on wages under tax treaties](https://www.bvl-verband.de/fileadmin/user_upload/2023-12-12-steuerliche-behandlung-arbeitslohn-nach-doppelbesteuerungsabkommen.pdf) of 12 December 2023, amended on 19 December 2025. Social security follows separate EU rules; see the [Germany guide](/guides/moving-to-greece-from-germany-tax-guide/) and [Article 5C for remote workers](/guides/5c-for-eu-remote-workers/).
 
 ## Pensioners
 
@@ -93,12 +93,12 @@ The Finanzamt Neubrandenburg handles pensioners abroad and may ask for proof of 
 
 For Greek residents, [Article XVII(1)](https://datenbank.nwb.de/Dokument/94976_XVII/) uses the **credit method**: German tax on German-source income is deducted from your Greek tax. Under Article 9 of the Greek Income Tax Code, the credit [may not exceed the Greek tax attributable to that income](https://aade.gr/en/greeks-abroad-non-residents/income-taxation/taxation-non-greek-sourced-income-obtained-greek-tax-residents-pit). If Germany taxed more, you don't get the difference back in Greece.
 
-Germany, for its residents, generally exempts Greek income but uses it to set the rate on other income ([Article XVII(2)](https://datenbank.nwb.de/Dokument/94976_XVII/)). Greek salaries still raise the rate this way; rent from Greek property does not, because Greece is in the EU ([§ 32b(1) sentence 2 no. 3 EStG](https://www.gesetze-im-internet.de/estg/__32b.html)). Greek dividends and interest, plus a few items such as directors' fees, are the exception: Germany credits the Greek tax instead.
+Germany, for its residents, generally exempts Greek income but uses it to set the rate on other income ([Article XVII(2)](https://datenbank.nwb.de/Dokument/94976_XVII/)). Greek salaries still raise the rate this way; rent from Greek property does not, because Greece is in the EU ([§32b(1) sentence 2 no. 3 EStG](https://www.gesetze-im-internet.de/estg/__32b.html)). In the year you move, that applies only to rent from the months before you leave; see [the year of the move](/guides/germany-greece-double-tax-year-of-move/). Greek dividends and interest, plus a few items such as directors' fees, are the exception: Germany credits the Greek tax instead.
 
 ## Avoiding double tax in practice
 
 1. **Settle your residence** in both countries.
-2. **Get a Greek tax residence certificate** [online from AADE](https://aade.gr/en/node/9902).
+2. **Get a Greek tax residence certificate** [online from AADE](https://aade.gr/en/node/9902); see our [guide to the Greek tax residency certificate](/guides/greek-tax-residency-certificate/).
 3. **Sort out payroll** before the first salary.
 4. **Declare German income in Greece** and keep German assessments or withholding statements as proof for the credit.
 5. **If both countries still tax you**, Article XX lets you ask your residence country's tax authority to resolve it with the other side.
@@ -127,6 +127,6 @@ The tie-breaker in Article II decides: permanent home; if you have one in both c
 
 ### How do I get a Greek tax residence certificate?
 
-Through AADE's online application with your TAXISnet credentials. The certificate is issued immediately in Greek and English for the current year or any earlier year back to 2014 for which you filed as a Greek resident, with an electronic seal and a QR code. AADE states it needs no apostille; a signed paper version can be requested if a country insists. Details in our [guide to the Greek tax residency certificate](/guides/greek-tax-residency-certificate/).
+Through AADE's online application with your TAXISnet credentials. AADE checks eligibility automatically and issues the certificate in Greek and English for the current year or any earlier year back to 2014, with an electronic seal and a QR code. If the other country requires an apostille, AADE issues a signed paper version on request, which can then be apostilled.
 
-*Rules as of November 2026 (Germany–Greece tax treaty of 18 April 1966, Arts. II, VI, VII, XI, XII, XIII, XVII, XX, as modified by the MLI from 2025; Greek Income Tax Code arts. 4 and 9; AADE; BMF letter of 12 December 2023).*
+*Rules as of December 2026 (sources: Germany–Greece tax treaty of 18 April 1966, Arts. II, VI, VII, XI, XII, XIII, XVII, XX, as modified by the MLI from 2025; Greek Income Tax Code arts. 4 and 9; EStG §32b; AADE FAQ on tax residence certificates; BMF letter of 12 December 2023 as amended 19 December 2025).*
