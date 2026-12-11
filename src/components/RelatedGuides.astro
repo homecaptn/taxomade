@@ -8,7 +8,8 @@ export interface Props {
   /** Slugs that are always shown first, regardless of how new other guides are. */
   pinned?: string[];
   /** 'de' shows the German guides (guides-de, /de/ratgeber/) with German labels.
-   *  'es' shows the English guides (there are no Spanish guides) with Spanish labels. */
+   *  'es' shows the Spanish guides (guides-es, /es/guias/) first and fills up with English guides
+   *  ("en inglés"); an English guide with a Spanish translation is replaced by that translation. */
   lang?: 'en' | 'de' | 'es';
 }
 
@@ -21,17 +22,28 @@ const esCategoryLabels: Record<string, string> = { dnv: 'Visado', afm: 'Número 
 
 // Fetch guides and filter by category
 const allGuides = await getCollection(de ? 'guides-de' : 'guides');
+// Spanish pages: Spanish guides first; their English originals are left out (no duplicates)
+const esGuides = es ? await getCollection('guides-es') : [];
+const esFor = (enSlug) => esGuides.find(guide => guide.data.translationOf === enSlug);
+const isEsGuide = (guide) => es && esGuides.includes(guide);
+const hrefFor = (guide) => isEsGuide(guide) ? `/es/guias/${guide.id}/` : `${base}/${guide.id}/`;
+const byDate = (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
 
-// Pinned guides keep their given order and never drop out of the list
+// Pinned guides keep their given order and never drop out of the list (Spanish version if there is one)
 const pinnedGuides = pinned
-  .map(slug => allGuides.find(guide => guide.id === slug))
+  .map(slug => esFor(slug) || allGuides.find(guide => guide.id === slug))
   .filter(guide => guide !== undefined);
 
 // Fill the remaining slots with the latest guides of this category
-const latestGuides = allGuides
-  .filter(guide => category ? guide.data.category === category : true)
-  .filter(guide => !pinned.includes(guide.id))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const inCategory = (guide) => category ? guide.data.category === category : true;
+const latestGuides = [
+  ...esGuides.filter(inCategory).filter(guide => !pinnedGuides.includes(guide)).sort(byDate),
+  ...allGuides
+    .filter(inCategory)
+    .filter(guide => !pinned.includes(guide.id))
+    .filter(guide => !esFor(guide.id))
+    .sort(byDate),
+];
 
 const categoryGuides = [...pinnedGuides, ...latestGuides].slice(0, 3);
 
@@ -50,7 +62,7 @@ if (categoryGuides.length === 0) {
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       {categoryGuides.map(guide => (
-        <a href={`${base}/${guide.id}/`} class="group block bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 transition-all duration-200">
+        <a href={hrefFor(guide)} class="group block bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:border-blue-200 hover:bg-blue-50/50 transition-all duration-200">
           <div class="flex items-center text-xs font-bold text-slate-500 mb-4 uppercase tracking-wider">
             <span class="text-blue-800 bg-blue-100 px-2 py-1 rounded">{de ? (deCategoryLabels[guide.data.category] || guide.data.category) : es ? (esCategoryLabels[guide.data.category] || guide.data.category) : guide.data.category}</span>
             <span class="mx-2">•</span>
@@ -62,13 +74,13 @@ if (categoryGuides.length === 0) {
               })}
             </time>
           </div>
-          <h3 lang={es ? 'en' : undefined} class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-800 transition-colors">
+          <h3 lang={es && !isEsGuide(guide) ? 'en' : undefined} class="text-xl font-bold text-slate-900 mb-3 group-hover:text-blue-800 transition-colors">
             {guide.data.title}
           </h3>
-          <p lang={es ? 'en' : undefined} class="text-slate-600 text-sm line-clamp-3">
+          <p lang={es && !isEsGuide(guide) ? 'en' : undefined} class="text-slate-600 text-sm line-clamp-3">
             {guide.data.description}
           </p>
-          <div class="mt-6 flex items-center text-sm font-bold text-blue-800">{de ? <>Ratgeber lesen </> : es ? <>Leer la guía (en inglés) </> : <>
+          <div class="mt-6 flex items-center text-sm font-bold text-blue-800">{de ? <>Ratgeber lesen </> : es ? (isEsGuide(guide) ? <>Leer la guía </> : <>Leer la guía (en inglés) </>) : <>
             Read Guide
             </>}<svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
           </div>
