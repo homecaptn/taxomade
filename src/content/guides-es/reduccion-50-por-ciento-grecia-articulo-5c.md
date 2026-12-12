@@ -13,7 +13,7 @@ faq:
   - question: "¿Qué documentos demuestran que no era residente fiscal en Grecia?"
     answer: "Solo para los años en los que los registros griegos no te muestran ya como no residente: un certificado de residencia fiscal de la administración tributaria extranjera (o el formulario de residencia del convenio de doble imposición); si no existe, tu liquidación o declaración de la renta en el extranjero; y si no hay ninguna de las dos, un certificado de residencia de otra autoridad pública. Los formularios del convenio no necesitan apostilla ni traducción."
   - question: "¿Qué pasa si rechazan mi solicitud del 5C por falta de documentos?"
-    answer: "Puedes presentar los documentos que faltan hasta el 31 de marzo del año siguiente. Hacienda revoca entonces el rechazo y dicta una nueva resolución para el año original."
+    answer: "Puedes presentar los documentos que faltan hasta el 31 de marzo del año siguiente. La administración tributaria revoca entonces el rechazo y dicta una nueva resolución para el año original."
   - question: "¿Puedo acogerme al 5C si trabajo en remoto para una empresa extranjera?"
     answer: "No como empleado de una empresa extranjera sin presencia en Grecia. Lo habitual es darte de alta como autónomo en Grecia y facturar a la empresa extranjera como cliente, o trabajar para un empleador griego o para la sucursal griega de una empresa extranjera."
   - question: "¿Pueden solicitar el 5C los titulares del visado de nómada digital?"
@@ -78,7 +78,7 @@ El plazo depende de cuándo empieza tu empleo o tu actividad ([AADE](https://www
 
 Si empezaste el 2 de julio o antes y presentas la solicitud con retraso, pero dentro del año siguiente, el régimen se desplaza a ese año; pasado ese plazo, la oportunidad se pierde.
 
-El procedimiento sigue la decisión A.1087/2021, en la redacción de la [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). Si eres asalariado, el sistema comprueba tu empleo automáticamente en el registro ERGANI (para el personal del sector público, en el sistema de gestión de personal del Ministerio del Interior, según la A.1096/2026); si todo coincide, la resolución es inmediata. Si no, subes documentos, normalmente un certificado de residencia fiscal de tu país anterior, y Hacienda resuelve en un plazo de 60 días. Si te pide más documentos, tienes 30 días para aportarlos; si rechaza la solicitud porque faltan, aún puedes presentarlos hasta el 31 de marzo del año siguiente (A.1138/2025).
+El procedimiento sigue la decisión A.1087/2021, en la redacción de la [A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025). Si eres asalariado, el sistema comprueba tu empleo automáticamente en el registro ERGANI (para el personal del sector público, en el sistema de gestión de personal del Ministerio del Interior, según la A.1096/2026); si todo coincide, la resolución es inmediata. Si no, subes documentos, normalmente un certificado de residencia fiscal de tu país anterior, y la administración tributaria resuelve en un plazo de 60 días. Si te pide más documentos, tienes 30 días para aportarlos; si rechaza la solicitud porque faltan, aún puedes presentarlos hasta el 31 de marzo del año siguiente (A.1138/2025).
 
 El 5C puede combinarse con el artículo 5A o el 5B si cumples los requisitos de cada uno ([preguntas frecuentes de la AADE sobre el 5C](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)). Una vez aprobado, tu empleador solo retiene impuesto sobre la mitad sujeta, y la exención aparece también en tu declaración anual.
 
@@ -114,7 +114,7 @@ Facturar a tu antiguo empleador desde una nueva actividad individual en Grecia f
 
 El régimen termina a partir del año en que trasladas tu residencia fiscal al extranjero, o si tu empleo griego o tu actividad individual se interrumpe durante más de 12 meses sin que empiece uno nuevo. Además, te comprometes a quedarte al menos dos años, contados desde el 1 de enero de tu primer año del 5C.
 
-Un cambio de empleador, o un nuevo empleo o actividad dentro de esos 12 meses, se comunica en la misma solicitud de myAADE; una nueva resolución cubre entonces los años restantes. Si te vas y vuelves dentro del periodo de siete años, puedes solicitarlo de nuevo, pero solo para los años que quedan, nunca más allá de siete años desde tu inicio original.
+Un cambio de empleador, o un nuevo empleo o actividad dentro de esos 12 meses, debe comunicarse en la misma solicitud de myAADE; una nueva resolución cubre entonces los años restantes. Si te vas y vuelves dentro del periodo de siete años, puedes solicitarlo de nuevo, pero solo para los años que quedan, nunca más allá de siete años desde tu inicio original.
 
 ## Novedad de 2026: el carried interest
 
@@ -136,7 +136,7 @@ Solo para los años en los que los registros griegos no te muestran ya como no r
 
 ### ¿Qué pasa si rechazan mi solicitud del 5C por falta de documentos?
 
-Puedes presentar los documentos que faltan hasta el 31 de marzo del año siguiente. Hacienda revoca entonces el rechazo y dicta una nueva resolución para el año original.
+Puedes presentar los documentos que faltan hasta el 31 de marzo del año siguiente. La administración tributaria revoca entonces el rechazo y dicta una nueva resolución para el año original.
 
 ### ¿Puedo acogerme al 5C si trabajo en remoto para una empresa extranjera?
 
