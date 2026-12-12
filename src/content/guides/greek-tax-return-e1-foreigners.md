@@ -2,7 +2,7 @@
 title: "Greek Tax Return (E1) for Foreigners: Step by Step (2026)"
 description: "How to file the Greek E1 tax return as a foreigner: who must file, E1/E2/E3, myAADE access, deadlines, the 4/3/2% discount, foreign income and fines."
 pubDate: 2026-11-06
-updatedDate: 2026-11-28
+updatedDate: 2026-12-12
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -57,7 +57,7 @@ The E2 and E3 feed into the E1. For rent, see [rental income tax for foreign own
 
 ## Step 4: Check the pre-filled data
 
-AADE pre-fills much of the return from employers, banks, lease declarations and [myDATA](/guides/mydata-greece-explained/). For tax year 2025, AADE fully pre-filled around 1.36 million returns, mostly of employees and pensioners ([AADE, 16 March 2026](https://www.aade.gr/sites/default/files/2026-03/dt_16.3.2026._0.pdf)). Those not filed or corrected by 16 April 2026 were submitted automatically: about 889,000.
+AADE pre-fills much of the return from employers, banks, lease declarations and [myDATA](/guides/mydata-greece-explained/). For tax year 2025, AADE fully pre-filled around 1.36 million returns, mostly of employees and pensioners ([AADE, 16 March 2026](https://www.aade.gr/sites/default/files/2026-03/dt_16.3.2026._0.pdf)). Those not filed or corrected by 16 April 2026 were submitted automatically: about 889,000 ([AADE, 17 April 2026](https://www.aade.gr/sites/default/files/2026-04/dt_17.04.2026.docx)).
 
 Pre-filled does not mean correct. AADE usually does not know your foreign income, tax paid abroad or recent family changes.
 
@@ -114,7 +114,7 @@ You can file an amended return. Before the deadline, there is no fine. After it,
 
 ## Late filing: what it costs
 
-Fines are fixed by [Art. 53 Law 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53):
+Fines are fixed by [Art. 53 Law 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), as applied in [AADE circular E.2059/2025](https://www.aade.gr/sites/default/files/2025-08/e2059_2025pro.pdf):
 
 - **Late original return showing €100 of tax or less** (including zero or a refund): no fine.
 - **Above €100, no business books** (employees, pensioners, landlords): **€100**.
@@ -153,4 +153,4 @@ As a Greek tax resident, you declare your foreign income in the E1 together with
 
 Up to €100 of tax, including zero or a refund, there is no fine. Above that, the fine is €100, or €250 (simple books) or €500 (double-entry books) if the return covers business income. It is issued automatically when you file.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 9, 67(3) and (6) and 69; Law 5297/2026 art. 249; AADE decision A.1140/2026 (ΦΕΚ Β' 4274/13.07.2026); Art. 53 Law 5104/2024; AADE guidance and FAQ for non-residents (November 2025); AADE press release of 16 March 2026 and auto-submission figures of April 2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 9, 67(3) and (6) and 69; Law 5297/2026 art. 249; AADE decision A.1140/2026 (ΦΕΚ Β' 4274/13.07.2026); Art. 53 Law 5104/2024; AADE circular E.2059/2025; AADE guidance and FAQ for non-residents (November 2025); AADE press releases of 16 March and 17 April 2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*

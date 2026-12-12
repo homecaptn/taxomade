@@ -2,7 +2,7 @@
 title: "Greek Tax Residency Certificate: How to Get It (2026)"
 description: "How to get a Greek tax residency certificate online from AADE, which years it covers, what banks and foreign tax offices need it for, and why it fails."
 pubDate: 2026-11-15
-updatedDate: 2026-11-28
+updatedDate: 2026-12-12
 category: "tax"
 faq:
   - question: "How do I get a tax residency certificate in Greece?"
@@ -155,4 +155,4 @@ No. AADE no longer completes or stamps other countries' forms. You fill in the f
 
 AADE's FAQ of December 2025 lists the current year and past years back to 2014, although AADE's older service page still mentions only the current or previous year. Future years are not possible. For any past year, you need a Greek tax return for that year filed as a resident.
 
-*Rules as of November 2026 (sources: AADE decision A.1052/2023, ΦΕΚ Β' 2907/03.05.2023; AADE TRC FAQ of 23 December 2025; AADE FAQ for non-residents, November 2025; AADE press release of 3 May 2023; AADE TRC service page; Income Tax Code art. 4).*
+*Rules as of December 2026 (sources: AADE decision A.1052/2023, ΦΕΚ Β' 2907/03.05.2023; AADE TRC FAQ of 23 December 2025; AADE FAQ for non-residents, November 2025; AADE press release of 3 May 2023; AADE TRC service page; Income Tax Code art. 4).*
