@@ -2,6 +2,7 @@
 title: "Invoicing Foreign Clients From Greece: What Must Be on the Invoice (2026)"
 description: "Invoicing foreign clients from Greece: mandatory fields, reverse charge wording, VIES check, myDATA invoice types 2.2/2.3, currency and common mistakes."
 pubDate: 2026-11-13
+updatedDate: 2026-12-13
 category: "bookkeeping"
 faq:
   - question: "What must a Greek invoice to a foreign client include?"
@@ -84,7 +85,7 @@ If you use the €10,000 [small business exemption](/guides/vat-small-business-e
 
 ## Currency, exchange rate and language
 
-**Currency.** You can invoice in USD, GBP or CHF. Article 9(2) of Law 4308/2014 only requires that any VAT amount on the invoice is also shown in euro. In myDATA, you report the currency (ISO code) and the exchange rate to the euro. Your books are kept in euro, so every foreign-currency invoice is converted. For VAT purposes, the VAT Code links the conversion to the exchange rate used for customs, which is based on ECB rates ([art. 24(3) and 25(3), Law 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/24)). Agree the rate source with your accountant and apply it consistently. Payment differences from rate movements are booked as exchange gains or losses, not as a changed invoice.
+**Currency.** You can invoice in USD, GBP or CHF. Article 9(2) of Law 4308/2014 only requires that any VAT amount on the invoice is also shown in euro. In myDATA, you report the currency (ISO code) and the exchange rate to the euro. Your books are kept in euro, so every foreign-currency invoice is converted. For VAT purposes, the VAT Code links the conversion to the exchange rate used for customs value under EU rules ([art. 24(3) and 25(3), Law 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/24)); under the Union Customs Code (art. 53) that rate is taken from ECB rates. Agree the rate source with your accountant and apply it consistently. Payment differences from rate movements are booked as exchange gains or losses, not as a changed invoice.
 
 **Language.** Law 4308/2014 does not prescribe a language for invoices. English invoices are normal for foreign clients, and since its April 2026 update [AADE's free timologio app](/guides/free-invoicing-greece-aade-timologio/) can issue them. Keep the Greek legal notes (reverse charge, exemption reason) in Greek next to the English wording. EU rules (Article 248a of the VAT Directive) let tax authorities request a translation for control purposes.
 
@@ -112,7 +113,7 @@ For services, the invoice is due **by the 15th of the month after the service is
 
 ## Getting it right from the first invoice
 
-Most of these mistakes happen once, in the setup: wrong default invoice type, wrong exemption code, no Φ4. At taxomade, we set up your invoice templates and exemption codes with you, then prepare and file your VAT returns, Φ4 statements and annual return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check of your current invoices.
+Most of these mistakes happen once, in the setup: wrong default invoice type, wrong exemption code, no Φ4. At taxomade, we set up your invoice templates and exemption codes with you, then prepare and file your VAT returns, Φ4 statements and annual return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check of your current invoices.
 
 ## Frequently asked questions
 
@@ -140,4 +141,4 @@ For services, by the 15th of the month after the service is completed at the lat
 
 Once an invoice has been issued and transmitted to myDATA, you don't delete or renumber it. You issue a credit note (myDATA type 5.1) linked to the original invoice and then a new, correct invoice with the next number in the series.
 
-*Rules as of November 2026 (sources: Council Directive 2006/112/EC arts. 44, 196 and 226; Law 4308/2014 (Greek Accounting Standards) arts. 9 and 11; VAT Code (Law 5144/2024) arts. 18, 24, 25 and 44a; AADE myDATA API documentation v2.0.2, appendices 8.1 and 8.3; A.1138/2020 as amended; A.1222/2020; A.1128/2025 as amended by A.1197/2026).*
+*Rules as of December 2026 (sources: Council Directive 2006/112/EC arts. 44, 196 and 226; Law 4308/2014 (Greek Accounting Standards) arts. 9 and 11; VAT Code (Law 5144/2024) arts. 18, 24, 25 and 44a; AADE myDATA API documentation v2.0.2, appendices 8.1 and 8.3; A.1138/2020 as amended; A.1222/2020; A.1128/2025 as amended by A.1197/2026).*

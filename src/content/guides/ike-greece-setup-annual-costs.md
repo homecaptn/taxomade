@@ -2,7 +2,7 @@
 title: "Setting Up an IKE in Greece: Process and Annual Costs (2026 Guide)"
 description: "How to form a Greek private company (IKE) in 2026, what it costs to set up and run each year, how it's taxed, and when it beats a sole proprietorship."
 pubDate: 2026-10-09
-updatedDate: 2026-11-14
+updatedDate: 2026-12-13
 category: "tax"
 translationOf: "ike-gruenden-griechenland-kosten"
 faq:
@@ -65,7 +65,7 @@ Four points matter here:
 
 - **Trade fee:** sole proprietors, including freelancers, no longer pay it since tax year 2024. Companies still do for premises in Attica (except the Attica islands), from their first year, under [Article 31 of Law 3986/2011](https://www.taxheaven.gr/news/44962/telos-epithdeymatos-egxeiridio-erwtapanthsewn-apo-thn-aade), until the fee ends in 2028 (see below). Some very small villages and islands were already exempt.
 - **EFKA:** the administrator, and the sole partner of a single-member IKE, are insured as self-employed (ministry circular [Δ.15/Δ'/619/2018](https://www.taxheaven.gr/circulars/28504)). Ordinary partners are not insured just for holding shares. The amounts are the same classes as for freelancers. Whether an administrator can use the reduced class for new insured persons (€150.46) depends on the individual case. See [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
-- **Accounting:** an IKE keeps double-entry books and files VAT returns monthly. Its annual financial statements must be published on GEMI; since 1 January 2026 GEMI fines missing filings automatically. Since 2 November 2026, invoices to Greek and non-EU businesses must also be issued as [e-invoices](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece); invoices to public bodies have been e-invoices since 1 September 2025. A transition period until 31 January 2027 only applies to companies that declared their invoicing method in time. In our experience, ongoing accounting for an IKE costs roughly twice as much as for a sole proprietorship.
+- **Accounting:** an IKE keeps double-entry books and files VAT returns monthly. Its annual financial statements must be published on GEMI; since 2 February 2026 GEMI fines missing filings if the company does not file within 10 working days of being asked to ([joint ministerial decision 46982/2025](https://www.ey.com/el_gr/technical/tax/tax-alerts/gemi-fines-2025); start date moved from 1 January by joint ministerial decision 104666/2025). Since 2 November 2026, invoices to Greek and non-EU businesses must also be issued as [e-invoices](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece); invoices to public bodies have been e-invoices since 1 September 2025. A transition period until 31 January 2027 only applies to companies that declared their invoicing method in time. In our experience, ongoing accounting for an IKE costs roughly twice as much as for a sole proprietorship.
 - **Staff:** once the company hires, payroll and employer social security (21.79% on top of gross pay) come on top. See [hiring your first employee in Greece](/guides/hiring-first-employee-greece/).
 
 **Trade-fee phase-out, now law.** [Law 5355/2026](https://www.taxheaven.gr/law/5355/2026) (ΦΕΚ Α' 188/13.11.2026, arts. 14 and 31) phases the fee out for companies and other legal entities. From tax year 2026, head offices and branches outside the Attica Region (including Thessaloniki) and on the Attica islands pay no fee. In the rest of Attica the fee still applies in full for 2026, is cut by 50% for tax year 2027 and is abolished from tax year 2028.
@@ -121,4 +121,4 @@ Yes. The administrator, and the sole partner of a single-member IKE, are insured
 
 It depends on your profit and plans. An IKE limits your liability and its tax rate is lower than the top personal rates, but it has higher fixed costs: double-entry bookkeeping, monthly VAT returns and, for premises in Attica up to tax year 2027, the trade fee. For smaller profits, a sole proprietorship is usually cheaper to run.
 
-*Rules as of November 2026 (sources: Law 4072/2012, gov.gr one-stop-shop procedure, Income Tax Code art. 58, 68 and 71, Law 5162/2024, Law 3986/2011 art. 31, AADE decision A.1197/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 14 and 31; the corporate advance-tax cut is an announcement, not yet law).*
+*Rules as of December 2026 (sources: Law 4072/2012, gov.gr one-stop-shop procedure, joint ministerial decision 38164/2025 (one-stop-shop fees), joint ministerial decisions 46982/2025 and 104666/2025 (GEMI fines), Income Tax Code art. 58, 68 and 71, Law 5162/2024, Law 3986/2011 art. 31, AADE decision A.1197/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 14 and 31; the corporate advance-tax cut is an announcement, not yet law).*
