@@ -17,15 +17,15 @@ faq:
     answer: "Al presentar la declaración de la renta pagas también un anticipo del impuesto del año siguiente: el 55 % del impuesto sobre la renta de este año por los ingresos de la actividad, menos las retenciones ya practicadas. En el primer año con ingresos de actividad se reduce a la mitad. La Ley 5355/2026 (art. 12) lo baja al 50 % a partir de la declaración del ejercicio 2027, que se presenta en 2028; la declaración del ejercicio 2026, que se presenta en 2027, todavía lleva el 55 %. El anticipo se descuenta del impuesto del año siguiente."
 ---
 
-Como autónomo en Grecia no pagas un solo impuesto, sino cinco cosas a la vez: el impuesto sobre la renta, la seguridad social (EFKA), el IVA, un pago a cuenta del impuesto del año siguiente y, en algunos casos, una renta mínima presunta. Además, 2026 trae una nueva escala del impuesto sobre la renta. Aquí tienes lo que se aplica, con cifras.
+Como autónomo en Grecia no pagas un solo impuesto, sino cinco conceptos a la vez: el impuesto sobre la renta, la seguridad social (EFKA), el IVA, un pago a cuenta del impuesto del año siguiente y, en algunos casos, una renta mínima presunta. Además, 2026 trae una nueva escala del impuesto sobre la renta. Aquí tienes lo que se aplica, con cifras.
 
 ## La respuesta corta
 
 - **Impuesto sobre la renta 2026:** del 9 % al 44 %, con tramos intermedios nuevos y más bajos desde el ejercicio 2026.
 - **EFKA:** **250,77 € al mes** en la categoría ordinaria más baja, más 10 € de cotización por desempleo para la mayoría de los autónomos. Solo los nuevos autónomos pueden solicitar, durante sus cinco primeros años, una categoría reducida de 150,46 € al mes.
 - **IVA:** tipo general del 24 %. La mayoría de los autónomos ya establecidos con contabilidad simplificada declaran **cada trimestre**; si diste de alta tu actividad desde el 1 de enero de 2024, declaras **cada mes** y puedes pasar al régimen trimestral tras 24 meses. Hasta 10.000 € de facturación puedes acogerte a una exención.
-- **Pago a cuenta:** el 55 % de tu impuesto sobre la renta por la actividad, que se paga además con la declaración (la mitad en tu primer año con ingresos de actividad). Baja al 50 % a partir de la declaración del ejercicio 2027, que se presenta en 2028 (Ley 5355/2026, art. 12).
-- **Renta mínima:** a partir de tu cuarto año, Grecia puede hacerte tributar por una renta mínima presunta aunque hayas ganado menos. Desde el ejercicio 2026, los autónomos que cumplen sus obligaciones ya no tienen los recargos por gastos de personal y por facturación (Ley 5355/2026, art. 8).
+- **Pago a cuenta:** el 55 % de tu impuesto sobre la renta por la actividad, que pagas junto con la declaración (la mitad en tu primer año con ingresos de actividad). Baja al 50 % a partir de la declaración del ejercicio 2027, que se presenta en 2028 (Ley 5355/2026, art. 12).
+- **Renta mínima:** a partir de tu cuarto año, Grecia puede hacerte tributar por una renta mínima presunta aunque hayas ganado menos. Desde el ejercicio 2026, los autónomos que cumplen sus obligaciones ya no pagan los recargos por gastos de personal y por facturación (Ley 5355/2026, art. 8).
 
 ## 1. Impuesto sobre la renta: la escala de 2026
 
@@ -53,7 +53,7 @@ Los ingresos de la actividad no tienen mínimo exento: el crédito fiscal de los
 
 Desde el ejercicio 2023, Grecia presume una [renta mínima para los autónomos](https://www.taxheaven.gr/law/4172/2013/arthro/28Α). Si el beneficio que declaras es menor, tributas por ese mínimo.
 
-La base es el salario mínimo anual del ejercicio (12.320 € en 2025: 880 € × 14). A partir de tu sexto año de actividad sube un 10 % en los años 7 a 9, otro 10 % en los años 10 a 12 y otro 10 % desde el año 13, y pueden sumarse componentes por gastos de personal y por una facturación superior a la media de tu sector. Si tienes empleados y el resultado queda por debajo de 30.000 €, el mínimo no puede ser inferior al salario anual de tu empleado mejor pagado (hasta 30.000 €).
+La base es el salario mínimo anual del ejercicio (12.320 € en 2025: 880 € × 14). Tras tu sexto año de actividad, sube un 10 % en los años 7 a 9, otro 10 % en los años 10 a 12 y otro 10 % desde el año 13, y pueden sumarse componentes por gastos de personal y por una facturación superior a la media de tu sector. Si tienes empleados y el resultado queda por debajo de 30.000 €, el mínimo no puede ser inferior al salario anual de tu empleado mejor pagado (hasta 30.000 €).
 
 Desde el ejercicio 2026 (declaraciones presentadas en 2027), la [Ley 5355/2026](https://www.taxheaven.gr/law/5355/2026) (art. 8) elimina los recargos por gastos de personal y por facturación superior a la media del sector, y también el suelo del empleado mejor pagado, si cumples a la vez cuatro condiciones: tus facturas van a myDATA y los datos de tu caja registradora se transmiten; tu terminal de pago con tarjeta está vinculado y se usa donde es obligatorio; no has tenido sanciones fiscales ni laborales en los cinco años anteriores; y has presentado tus declaraciones de la renta y de IVA de esos cinco años. Una decisión ministerial conjunta fijará los detalles. La base del salario mínimo y los aumentos del 10 % por años de actividad se mantienen.
 
@@ -89,7 +89,7 @@ Desde el 2 de noviembre de 2026 ([decisión de la AADE A.1197/2026](https://www.
 
 ## 5. Pago a cuenta
 
-Con tu declaración anual pagas un [anticipo del 55 %](https://www.taxheaven.gr/law/4172/2013/arthro/69) del impuesto del año siguiente, calculado sobre el impuesto de este año por los ingresos de la actividad, menos las retenciones que ya te hayan practicado tus clientes griegos. En el año en que obtienes ingresos de actividad por primera vez, el anticipo se reduce a la mitad, al 27,5 %. Las sociedades, como una IKE, pagan el 80 %. La [Ley 5355/2026](https://www.taxheaven.gr/law/5355/2026) (art. 12) baja el tipo al 50 % para las personas físicas con ingresos de actividad, empezando por el anticipo que se liquida con la declaración del ejercicio 2027, presentada en 2028. La declaración del ejercicio 2026, presentada en 2027, todavía lleva el 55 %. El anticipo se descuenta del impuesto del año siguiente, así que no se pierde, pero pesa en tu liquidez. Lo explicamos en [los costes ocultos de mudarse a Grecia](/guides/hidden-costs-moving-to-greece-advance-tax/) (en inglés).
+Con tu declaración anual pagas un [anticipo del 55 %](https://www.taxheaven.gr/law/4172/2013/arthro/69) del impuesto del año siguiente, calculado sobre el impuesto de este año por los ingresos de la actividad, menos las retenciones que ya te hayan practicado tus clientes griegos. En el año en que obtienes ingresos de actividad por primera vez, el anticipo se reduce a la mitad, al 27,5 %. Las sociedades, como una IKE, pagan el 80 %. La [Ley 5355/2026](https://www.taxheaven.gr/law/5355/2026) (art. 12) baja el tipo al 50 % para las personas físicas con ingresos de actividad a partir de la declaración del ejercicio 2027 (presentada en 2028); la del ejercicio 2026, presentada en 2027, todavía lleva el 55 %. El anticipo se descuenta del impuesto del año siguiente, así que no se pierde, pero pesa en tu liquidez. Lo explicamos en [los costes ocultos de mudarse a Grecia](/guides/hidden-costs-moving-to-greece-advance-tax/) (en inglés).
 
 ## Un ejemplo con cifras
 
@@ -117,11 +117,11 @@ Sin 5C, el impuesto es 900 € + 2.000 € + 2.600 € = 5.500 €. Con el [rég
 | EFKA | Cada mes, hasta el final del mes siguiente |
 | Declaración de IVA | Mensual o trimestral, hasta el último día hábil del mes siguiente |
 | Declaración anual de la renta (E1 personal con el anexo E3 de la actividad) | De mediados de marzo al 15 de julio (ampliado al 24 de julio en 2026) |
-| Pago del impuesto sobre la renta | De una vez hasta el último día hábil de julio, o en hasta 8 plazos mensuales desde finales de julio. Pagar todo en ese plazo da un descuento del 4 %, 3 % o 2 % si presentaste la declaración hasta el 15 de mayo, el 15 de junio o el plazo final (24 de julio en 2026) |
+| Pago del impuesto sobre la renta | En un solo pago hasta el último día hábil de julio, o en hasta 8 plazos mensuales desde finales de julio. Pagar todo en ese plazo da un descuento del 4 %, 3 % o 2 % si presentaste la declaración hasta el 15 de mayo, el 15 de junio o el plazo final (24 de julio en 2026) |
 
 ## Lo que cobramos nosotros
 
-En taxomade, la [contabilidad mensual para autónomos](/es/contabilidad-grecia/) cuesta **desde 89 €/mes**. myDATA, las declaraciones de IVA y la declaración anual de la renta están incluidas: las preparamos y las presentamos nosotros, en español, inglés, alemán o griego. Vigilamos tu categoría del EFKA, tus periodos de IVA y el pago a cuenta para que nada te pille por sorpresa. Escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis.
+En taxomade, la [contabilidad mensual para autónomos](/es/contabilidad-grecia/) cuesta **desde 89 €/mes**. myDATA, las declaraciones de IVA y la declaración anual de la renta están incluidas: las preparamos y las presentamos nosotros, en español, inglés, alemán o griego. Vigilamos tu categoría del EFKA, tus periodos de IVA y el pago a cuenta para que nada te tome por sorpresa. Escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis.
 
 ## Preguntas frecuentes
 
