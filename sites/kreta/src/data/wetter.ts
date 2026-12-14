@@ -1,6 +1,8 @@
 // Wetter für die Wetterleiste. Wird beim Build einmal von Open-Meteo geladen
 // (kein Aufruf im Browser der Besucher, also kein Tracking, keine Cookies).
-// Der Deploy-Workflow baut die Seite jeden Morgen neu, damit die Werte aktuell sind.
+// Es werden mehrere Tage geladen; ein kleines Skript im Browser zeigt den Tag,
+// der in Griechenland gerade "heute" ist. So stimmt das Datum auch dann, wenn der
+// tägliche Neubau (GitHub-Schedule, oft Stunden verspätet) noch nicht gelaufen ist.
 // Schlägt der Abruf fehl, wird die Leiste einfach nicht angezeigt.
 
 export interface WetterOrt {
@@ -11,10 +13,14 @@ export interface WetterOrt {
   text: string;
   icon: string;
 }
-export interface Wetter {
+export interface WetterTag {
+  iso: string; // z. B. "2026-11-23"
   datum: string; // z. B. "23.11.2026"
   orte: WetterOrt[];
 }
+export type Wetter = WetterTag[];
+
+const TAGE = 5;
 
 const ORTE = [
   { name: 'Chania', lat: 35.514, lon: 24.018 },
@@ -42,40 +48,50 @@ async function holeJson(url: string) {
 
 async function lade(): Promise<Wetter | null> {
   if (process.env.KRETA_WETTER_MOCK) {
-    return {
-      datum: '23.11.2026',
-      orte: ORTE.map((o, i) => ({ name: o.name, max: 19 + i, min: 12 + i, meer: 21, ...beschreibe(i % 3) })),
-    };
+    const heute = new Date();
+    return Array.from({ length: TAGE }, (_, t) => {
+      const d = new Date(heute.getTime() + t * 86400000);
+      const iso = d.toISOString().slice(0, 10);
+      const [y, mo, da] = iso.split('-');
+      return {
+        iso,
+        datum: `${da}.${mo}.${y}`,
+        orte: ORTE.map((o, i) => ({ name: o.name, max: 19 + i + t, min: 12 + i, meer: 21, ...beschreibe((i + t) % 3) })),
+      };
+    });
   }
   try {
     const lat = ORTE.map((o) => o.lat).join(',');
     const lon = ORTE.map((o) => o.lon).join(',');
     const wetter = await holeJson(
-      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FAthens&forecast_days=1`,
+      `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FAthens&forecast_days=${TAGE}`,
     );
     let meer: any[] = [];
     try {
       meer = await holeJson(
-        `https://marine-api.open-meteo.com/v1/marine?latitude=${lat}&longitude=${lon}&daily=sea_surface_temperature_max&timezone=Europe%2FAthens&forecast_days=1`,
+        `https://marine-api.open-meteo.com/v1/marine?latitude=${lat}&longitude=${lon}&daily=sea_surface_temperature_max&timezone=Europe%2FAthens&forecast_days=${TAGE}`,
       );
     } catch (e) {
       console.warn('[wetter] Meerestemperatur nicht verfügbar:', (e as Error).message);
     }
     const liste = Array.isArray(wetter) ? wetter : [wetter];
     const meerListe = Array.isArray(meer) ? meer : [meer];
-    const orte = ORTE.map((o, i) => {
-      const d = liste[i].daily;
-      const m = meerListe[i]?.daily?.sea_surface_temperature_max?.[0];
-      return {
-        name: o.name,
-        max: Math.round(d.temperature_2m_max[0]),
-        min: Math.round(d.temperature_2m_min[0]),
-        meer: typeof m === 'number' ? Math.round(m) : null,
-        ...beschreibe(d.weather_code[0]),
-      };
+    const tage: string[] = liste[0].daily.time;
+    return tage.map((iso, t) => {
+      const orte = ORTE.map((o, i) => {
+        const d = liste[i].daily;
+        const m = meerListe[i]?.daily?.sea_surface_temperature_max?.[t];
+        return {
+          name: o.name,
+          max: Math.round(d.temperature_2m_max[t]),
+          min: Math.round(d.temperature_2m_min[t]),
+          meer: typeof m === 'number' ? Math.round(m) : null,
+          ...beschreibe(d.weather_code[t]),
+        };
+      });
+      const [y, mo, da] = String(iso).split('-');
+      return { iso: String(iso), datum: `${da}.${mo}.${y}`, orte };
     });
-    const [y, mo, da] = String(liste[0].daily.time[0]).split('-');
-    return { datum: `${da}.${mo}.${y}`, orte };
   } catch (e) {
     console.warn('[wetter] Open-Meteo nicht erreichbar, Wetterleiste wird ausgeblendet:', (e as Error).message);
     return null;
