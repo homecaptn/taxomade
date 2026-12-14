@@ -1,21 +1,44 @@
 ---
 import { ladeWetter } from '../data/wetter';
-const w = await ladeWetter();
+const tage = await ladeWetter();
 ---
-{w && (
-  <section class="wetter" aria-labelledby="wetter-h">
+{tage && tage.length > 0 && (
+  <section class="wetter" aria-labelledby="wetter-h" data-wetter>
     <div class="wetter-kopf">
       <h2 id="wetter-h">Wetter auf Kreta heute</h2>
-      <p class="small">{w.datum} · Tageswerte</p>
+      <p class="small" data-wetter-datum>{tage[0].datum} · Tageswerte</p>
     </div>
-    <ul>
-      {w.orte.map((o) => (
-        <li>
-          <span class="w-ort">{o.name}</span>
-          <span class="w-temp"><span aria-hidden="true">{o.icon}</span> {o.max}°<small> / {o.min}°</small></span>
-          <span class="w-info">{o.text}{o.meer !== null && <> · Meer {o.meer}°</>}</span>
-        </li>
-      ))}
-    </ul>
+    {tage.map((tag, t) => (
+      <ul data-tag={tag.iso} hidden={t !== 0}>
+        {tag.orte.map((o) => (
+          <li>
+            <span class="w-ort">{o.name}</span>
+            <span class="w-temp"><span aria-hidden="true">{o.icon}</span> {o.max}°<small> / {o.min}°</small></span>
+            <span class="w-info">{o.text}{o.meer !== null && <> · Meer {o.meer}°</>}</span>
+          </li>
+        ))}
+      </ul>
+    ))}
   </section>
 )}
+
+<script is:inline>
+  // Zeigt den Tag, der in Griechenland gerade "heute" ist (die Werte für mehrere Tage stehen schon in der Seite).
+  (function () {
+    var box = document.querySelector('[data-wetter]');
+    if (!box) return;
+    var heute = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Athens', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var listen = box.querySelectorAll('ul[data-tag]');
+    var treffer = null;
+    listen.forEach(function (ul) { if (ul.getAttribute('data-tag') === heute) treffer = ul; });
+    if (!treffer) {
+      // Daten zu alt: Leiste lieber ausblenden als ein falsches Datum zeigen
+      var letzter = listen.length ? listen[listen.length - 1].getAttribute('data-tag') : '';
+      if (letzter && heute > letzter) box.hidden = true;
+      return;
+    }
+    listen.forEach(function (ul) { ul.hidden = ul !== treffer; });
+    var p = heute.split('-');
+    box.querySelector('[data-wetter-datum]').textContent = p[2] + '.' + p[1] + '.' + p[0] + ' · Tageswerte';
+  })();
+</script>
