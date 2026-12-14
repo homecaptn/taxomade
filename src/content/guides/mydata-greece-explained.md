@@ -2,7 +2,7 @@
 title: "myDATA & E-Invoicing in Greece Explained (2026)"
 description: "myDATA and B2B e-invoicing in Greece explained: what to report, MARK numbers, timing, who must e-invoice from November 2026 and penalties."
 pubDate: 2026-11-01
-updatedDate: 2026-12-04
+updatedDate: 2026-12-14
 category: "bookkeeping"
 translationOf: "mydata-griechenland-erklaert"
 faq:
@@ -59,7 +59,7 @@ The client's location matters for VAT and for e-invoicing, but not for myDATA. A
 
 ### Your expenses: classification
 
-Your suppliers report the invoices they issue *to you*. Those invoices then appear in your myDATA account and have to be **classified**: what kind of expense is it, and how does it count for VAT and income tax. In practice your accountant does this.
+Your suppliers report the invoices they issue *to you*. Those invoices then appear in your myDATA account and have to be **classified**: what kind of expense is it, and how does it count for VAT and income tax. In practice your accountant does this, usually as part of [monthly bookkeeping](/greece/ongoing-bookkeeping/).
 
 If a Greek supplier didn't report an invoice, or reported a lower amount than the real one, the obligation shifts to you: as the recipient, you report the omission before the VAT return deadline for that period ([A.1138/2020, art. 5](https://www.taxheaven.gr/news/66026/mydata-oi-allages-apo-112024-kai-oi-xronoi-diabibashs-poy-isxyoyn)).
 

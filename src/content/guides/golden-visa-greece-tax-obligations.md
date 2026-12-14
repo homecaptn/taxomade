@@ -2,7 +2,7 @@
 title: "Golden Visa Greece: Tax Obligations for Holders (2026)"
 description: "What Golden Visa holders owe Greece each year: tax residence, E1 and E2 returns, ENFIA, the Airbnb ban, work limits and the €100,000 and 7% regimes."
 pubDate: 2026-11-09
-updatedDate: 2026-12-11
+updatedDate: 2026-12-14
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -43,7 +43,7 @@ You can hold shares in a Greek [IKE](/guides/ike-greece-setup-annual-costs/), bu
 
 ## Your AFM stays
 
-You needed a [Greek AFM](/guides/what-is-greek-afm-number/) to buy, and it stays for life. What matters now is working myAADE access and current contact details: notices arrive there, in Greek. A tax representative has been optional since 9 September 2024 ([decision A.1069/2024](https://aade.gr/sites/default/files/2024-05/A1069_2024_FEK.pdf)); without one, notices are served at the foreign address and email you declare.
+You needed a [Greek AFM](/guides/what-is-greek-afm-number/) to buy, and it stays for life. What matters now is working myAADE access and current contact details: notices arrive there, in Greek. A tax representative has been optional since 9 September 2024 ([decision A.1069/2024](https://aade.gr/sites/default/files/2024-05/A1069_2024_FEK.pdf)); without one, notices are served at the foreign address and email you declare. Who still needs one, and how to appoint or remove one, is covered in the [fiscal representative guide](/guides/fiscal-representation-greece/).
 
 ## Annual obligations as a non-resident
 

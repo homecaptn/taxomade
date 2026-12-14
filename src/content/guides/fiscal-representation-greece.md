@@ -1,12 +1,16 @@
 ---
-title: "Fiscal Representative in Greece: Who Needs One in 2026"
-description: "Fiscal representative in Greece: optional for non-residents since 2024, still required for non-EU VAT. Who needs one, how to appoint and remove one."
+title: "Fiscal Representative in Greece: Do You Still Need One?"
+description: "Since September 2024 most non-residents don't need a fiscal representative in Greece. Here's who still does, what they do and how to appoint one."
 pubDate: 2026-11-16
-updatedDate: 2026-12-07
+updatedDate: 2026-12-14
 category: "tax"
 faq:
-  - question: "Do I need a tax representative in Greece as a non-resident?"
-    answer: "Not for income tax or property purposes. Since 9 September 2024, under AADE decision A.1069/2024, appointing a tax representative is optional for anyone tax resident abroad, EU or non-EU. If you don't appoint one, you declare your foreign address, foreign tax number and email, and accept that AADE sends all notices to those contact details."
+  - question: "Do I need a fiscal representative in Greece?"
+    answer: "Usually not. Since 9 September 2024, under AADE decision A.1069/2024, appointing a tax representative is optional for anyone tax resident abroad, EU or non-EU, including property owners and AFM holders. If you don't appoint one, you declare your foreign address, foreign tax number and email, and accept that AADE sends all notices to those contact details. The main exception is a business established outside the EU that registers for Greek VAT: it generally still needs a VAT tax agent."
+  - question: "What does a fiscal representative do in Greece?"
+    answer: "A general tax representative receives AADE's correspondence for you and handles formal matters such as registry updates. They don't file your returns unless separately engaged and authorised, can't sign contracts or sell property for you, and are not liable for your taxes. A VAT tax agent for a non-EU business does more: it takes on the business's Greek VAT obligations and is liable for that VAT."
+  - question: "How much does a fiscal representative cost in Greece?"
+    answer: "AADE charges nothing for the appointment. What you pay is the representative's own fee, and there is no standard market rate: relatives often do it for free, while lawyers and accountants usually include it in a package with the annual return, E9 and ENFIA checks. A VAT tax agent for a non-EU business costs considerably more, because it is liable for the VAT."
   - question: "Is a tax representative in Greece liable for my taxes?"
     answer: "Not under the general rule. Article 8(3) of the Tax Procedure Code (Law 5104/2024) states that the tax representative bears no liability for whether you meet your tax obligations. The VAT tax agent of a non-EU business is different: under Article 40 of the VAT Code (Law 5144/2024), that agent is liable for the VAT on the business's Greek transactions."
   - question: "How do I appoint a tax representative in Greece?"
@@ -24,6 +28,8 @@ You bought a flat on Crete, got an AFM through a lawyer, and a "tax representati
 This guide covers who needs a fiscal representative in Greece today, in both senses, what that person actually does, and how to appoint or remove one. For the tax number itself, see [what a Greek AFM is](/guides/what-is-greek-afm-number/).
 
 ## The short answer
+
+**Do you need a fiscal representative in Greece?** Usually not anymore:
 
 - **Individuals and companies tax resident abroad:** a fiscal (tax) representative is **optional** since 9 September 2024, whether you live in the EU or not. Without one, AADE sends everything to the email and foreign address you declared.
 - **Non-EU businesses registering for Greek VAT:** a **VAT tax agent** (φορολογικός αντιπρόσωπος) is generally still **mandatory**. EU businesses can register directly.
@@ -140,9 +146,17 @@ For clients living in Greece, we prepare and file the residence change that remo
 
 ## Frequently asked questions
 
-### Do I need a tax representative in Greece as a non-resident?
+### Do I need a fiscal representative in Greece?
 
-Not for income tax or property purposes. Since 9 September 2024, under AADE decision A.1069/2024, appointing a tax representative is optional for anyone tax resident abroad, EU or non-EU. If you don't appoint one, you declare your foreign address, foreign tax number and email, and accept that AADE sends all notices to those contact details.
+Usually not. Since 9 September 2024, under AADE decision A.1069/2024, appointing a tax representative is optional for anyone tax resident abroad, EU or non-EU, including property owners and AFM holders. If you don't appoint one, you declare your foreign address, foreign tax number and email, and accept that AADE sends all notices to those contact details. The main exception is a business established outside the EU that registers for Greek VAT: it generally still needs a VAT tax agent.
+
+### What does a fiscal representative do in Greece?
+
+A general tax representative receives AADE's correspondence for you and handles formal matters such as registry updates. They don't file your returns unless separately engaged and authorised, can't sign contracts or sell property for you, and are not liable for your taxes. A VAT tax agent for a non-EU business does more: it takes on the business's Greek VAT obligations and is liable for that VAT.
+
+### How much does a fiscal representative cost in Greece?
+
+AADE charges nothing for the appointment. What you pay is the representative's own fee, and there is no standard market rate: relatives often do it for free, while lawyers and accountants usually include it in a package with the annual return, E9 and ENFIA checks. A VAT tax agent for a non-EU business costs considerably more, because it is liable for the VAT.
 
 ### Is a tax representative in Greece liable for my taxes?
 

@@ -2,7 +2,7 @@
 title: "Renting an Apartment in Greece as a Foreigner (2026)"
 description: "Renting in Greece as a foreigner: AFM, deposits, the 3-year lease rule, AADE lease registration, the rent refund and the red flags to avoid."
 pubDate: 2026-09-20
-updatedDate: 2026-12-03
+updatedDate: 2026-12-14
 category: "lifestyle"
 faq:
   - question: "Do I need an AFM before I can rent in Greece?"
@@ -31,7 +31,7 @@ Here is how renting actually works, in the order you will encounter it.
 
 Before a lease can exist on paper, you need a Greek Tax Number. The landlord is obliged to declare your lease electronically to AADE, and your **AFM is the identifier AADE expects** for the tenant. Strictly speaking, [AADE's published FAQ on lease declarations](https://aade.gr/sites/default/files/2020-09/Συχνές%20Ερωτήσεις%20Απαντήσεις%20(ενημερωμένο%20με%201192_2020).pdf) allows a foreign tenant without an AFM to be recorded by passport number — but in practice landlords and agents treat the AFM as a precondition, and you need your TAXISnet credentials (which come with the AFM) to accept the declaration from your side.
 
-This creates a sequencing problem for new arrivals, and the practical answer is almost always the same: get the AFM first, bridge the gap with a short-term rental, then sign a long lease once the number is in hand. Our guide on [what an AFM is and how to get one](/guides/what-is-greek-afm-number/) covers that process — and it does not require a Greek address, so you can obtain one using a foreign address or a tax representative.
+This creates a sequencing problem for new arrivals, and the practical answer is almost always the same: get the AFM first, bridge the gap with a short-term rental, then sign a long lease once the number is in hand. Our guide on [what an AFM is and how to get one](/guides/what-is-greek-afm-number/) covers that process — and it does not require a Greek address, so you can obtain one using a foreign address or a [tax representative](/guides/fiscal-representation-greece/).
 
 ## 2. Budget for the Move-In Cost, Not the Rent
 

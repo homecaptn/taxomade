@@ -2,7 +2,7 @@
 title: "Inheriting Property in Greece as a Foreigner (2026)"
 description: "Greek inheritance tax for foreign heirs in 2026: categories A, B and C, the 9-month and 1-year deadlines, AFM, acceptance, costs and renouncing."
 pubDate: 2026-11-07
-updatedDate: 2026-11-30
+updatedDate: 2026-12-14
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -74,7 +74,7 @@ You can pay in up to **12 equal bimonthly instalments** of at least €500 (24 f
 
 ## Your AFM
 
-Every heir needs a Greek tax number: the return is filed under it and the notary cannot draft the deed without it. Non-residents apply online through myAADE with a video identification call, or through an accountant or lawyer under a power of attorney ([what a Greek AFM is](/guides/what-is-greek-afm-number/)). An AFM does not make you a Greek tax resident.
+Every heir needs a Greek tax number: the return is filed under it and the notary cannot draft the deed without it. Non-residents apply online through myAADE with a video identification call, or through an accountant or lawyer under a power of attorney ([what a Greek AFM is](/guides/what-is-greek-afm-number/)). An AFM does not make you a Greek tax resident, and as a non-resident heir you don't need a [tax representative](/guides/fiscal-representation-greece/) for it: since September 2024 the role is optional.
 
 ## Accepting the inheritance
 
@@ -150,4 +150,4 @@ Yes, by a declaration at the magistrate's court of the deceased's last residence
 
 Yes. The tax can be paid in up to 12 equal bimonthly instalments of at least €500 each (24 for minors). Paying the full amount by the first instalment deadline earns a 5% discount.
 
-*Rules as of November 2026 (sources: Law 5219/2025, arts. 75–87; AADE guidance for non-residents; Law 5303/2026 (ΦΕΚ Α' 81/22.5.2026), Civil Code arts. 1810, 1820, 1845–1848, 1892 and 1895 as reformed; AADE guidance on E9 for heirs; AADE circular E.2060/2022; § 21 ErbStG; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 13).*
+*Rules as of December 2026 (sources: Law 5219/2025, arts. 75–87; AADE guidance for non-residents; AADE decision A.1069/2024; Law 5303/2026 (ΦΕΚ Α' 81/22.5.2026), Civil Code arts. 1810, 1820, 1845–1848, 1892 and 1895 as reformed; AADE guidance on E9 for heirs; AADE circular E.2060/2022; § 21 ErbStG; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 13).*
