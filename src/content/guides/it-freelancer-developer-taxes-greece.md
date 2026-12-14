@@ -2,6 +2,7 @@
 title: "Taxes for IT Freelancers & Developers in Greece (2026)"
 description: "Developers freelancing from Greece in 2026: software KAD codes, VAT for EU and US clients, Upwork, Toptal and Deel, e-invoicing, EFKA, income tax and 5C."
 pubDate: 2026-11-25
+updatedDate: 2026-12-14
 category: "tax"
 faq:
   - question: "Which KAD code should a software developer use in Greece?"
@@ -11,7 +12,7 @@ faq:
   - question: "Do developers in Greece file VAT returns monthly or quarterly?"
     answer: "Freelancers with simple books who started on or after 1 January 2024 file monthly. After 24 months of activity they can switch to quarterly on request. Freelancers with simple books who started earlier file quarterly, and double-entry books mean monthly returns."
   - question: "Who do I invoice when I work through Upwork, Toptal or Deel?"
-    answer: "The company you have the contract with. On Upwork and with a standard Deel contractor contract that is usually the end client. With Toptal your talent agreement is with Toptal, and under Deel's Contractor of Record model you sign a contract with Deel. Every payout still needs an invoice from you that is transmitted to myDATA."
+    answer: "The company you have the contract with. On Upwork and with a standard Deel contractor contract that is usually the end client. With Toptal, it is the party named as your contracting party in your talent agreement, and under Deel's Contractor of Record model you sign a contract with Deel. Every payout still needs an invoice from you that is transmitted to myDATA."
   - question: "Do US clients withhold tax from Greek freelance developers?"
     answer: "Normally not. Under US rules, pay for services is taxed where the work is performed, so work done in Greece is not US-source income and is not subject to US withholding. US clients and platforms ask for a W-8BEN to document that you are not a US person."
   - question: "Can software developers who move to Greece get the 50% tax break?"
@@ -56,8 +57,8 @@ Pick the code for what you invoice most and add secondary codes for the rest.
 VAT and myDATA depend on **who you have the contract with**, not where the end user sits.
 
 - **Direct clients:** you invoice the company itself.
-- **Upwork:** your contract is with the client. Upwork's fee is a separate service it sells to you; with a valid VAT ID in your Upwork tax information, Upwork [does not collect VAT](https://support.upwork.com/hc/en-us/articles/31396875091219) from you.
-- **Toptal:** talent work for clients under a [talent agreement with Toptal, LLC](https://www.toptal.com/talent-tpaa), a US company. If Toptal is the contracting party named in your agreement and pays you, Toptal is your client.
+- **Upwork:** Upwork is not a party to your work for the client, so your contract is with the client. Upwork's fee is a separate service it sells to you; with a valid VAT ID in your Upwork tax information, Upwork [does not collect VAT](https://support.upwork.com/hc/en-us/articles/31396875091219) from you.
+- **Toptal:** you join the platform under an [agreement with Toptal, LLC](https://www.toptal.com/talent-tpaa), a US company, and each client engagement runs under a separate talent agreement. You invoice the party that agreement names as your contracting party.
 - **Deel as a contractor:** with a standard contractor contract, the client hires you and pays through Deel. Your contracting party is usually the client, and in Greece you issue your own invoice to it.
 - **Deel Contractor of Record:** here Deel [signs the contract with you](https://www.deel.com/contractor-of-record) and pays you. The Deel entity named in your agreement is your client.
 
@@ -115,7 +116,7 @@ Greek business clients withhold 20% income tax on invoices above €300, which y
 
 ## Deductible expenses for developers
 
-Expenses with a proper invoice in your business's name reduce taxable profit: laptops, monitors and peripherals, software licences and subscriptions (IDEs, SaaS tools, AI assistants), cloud and hosting costs, domains, courses and conferences, and paid EFKA contributions. Under [Article 24 of the Income Tax Code](https://www.taxheaven.gr/law/4172/2013/arthro/24), an asset costing up to **€1,500** can, by choice, be written off in full in the year of purchase; more expensive computers and software are depreciated at 20% a year.
+Expenses with a proper invoice in your business's name reduce taxable profit: laptops, monitors and peripherals, software licences and subscriptions (IDEs, SaaS tools, AI assistants), cloud and hosting costs, domains, courses and conferences, and paid EFKA contributions. Under [Article 24 of the Income Tax Code](https://www.taxheaven.gr/law/4172/2013/arthro/24), an asset costing less than **€1,500** can, by choice, be written off in full in the year of purchase; more expensive computers and software are depreciated at 20% a year.
 
 ## Freelancer, EoR employee or IKE?
 
@@ -147,7 +148,7 @@ Freelancers with simple books who started on or after 1 January 2024 file monthl
 
 ### Who do I invoice when I work through Upwork, Toptal or Deel?
 
-The company you have the contract with. On Upwork and with a standard Deel contractor contract that is usually the end client. With Toptal your talent agreement is with Toptal, and under Deel's Contractor of Record model you sign a contract with Deel. Every payout still needs an invoice from you that is transmitted to myDATA.
+The company you have the contract with. On Upwork and with a standard Deel contractor contract that is usually the end client. With Toptal, it is the party named as your contracting party in your talent agreement, and under Deel's Contractor of Record model you sign a contract with Deel. Every payout still needs an invoice from you that is transmitted to myDATA.
 
 ### Do US clients withhold tax from Greek freelance developers?
 
@@ -157,4 +158,4 @@ Normally not. Under US rules, pay for services is taxed where the work is perfor
 
 Yes, under Article 5C, if they were not Greek tax resident in 5 of the previous 6 years and either take a job with a Greek employer or register as self-employed in Greece. Remote employees of a foreign company without a Greek presence and Digital Nomad Visa holders are not eligible.
 
-*Rules as of November 2026 (sources: Income Tax Code (Law 4172/2013) arts. 5C, 24 and 29; Law 5246/2025; VAT Code (Law 5144/2024); AADE decisions A.1003/2026, A.1004/2026, A.1049/2025 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 12; e-EFKA circular 6/2026; IRS guidance on withholding for non-wage payments; Upwork, Toptal and Deel terms and help pages).*
+*Rules as of December 2026 (sources: Income Tax Code (Law 4172/2013) arts. 5C, 24, 29 and 64; Law 5246/2025; VAT Code (Law 5144/2024); AADE decisions A.1003/2026, A.1004/2026 (as amended by A.1118/2026), A.1049/2025 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 12; e-EFKA circular 6/2026; IRS guidance on withholding for non-wage payments; Upwork, Toptal and Deel terms and help pages).*

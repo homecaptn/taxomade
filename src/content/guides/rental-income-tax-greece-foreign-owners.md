@@ -2,7 +2,7 @@
 title: "Rental Income Tax in Greece for Foreign Property Owners (2026)"
 description: "How Greece taxes rent from long-term leases and Airbnb in 2026: the 15–45% scale, form E2, ENFIA, short-term rental rules and tax credit at home."
 pubDate: 2026-11-05
-updatedDate: 2026-11-29
+updatedDate: 2026-12-14
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -73,7 +73,7 @@ The return is filed from mid-March to 15 July of the following year. Late filing
 
 ### Stamp duty
 
-Residential leases carry no stamp duty. Commercial leases pay a 3.6% digital transaction fee on the rent, which replaced stamp duty; landlord and tenant agree who bears it, and the landlord declares it with the income tax return.
+Residential leases carry no stamp duty. Commercial leases not subject to VAT pay a 3.6% digital transaction fee on the rent, which replaced stamp duty; landlord and tenant agree who bears it, and the landlord declares it with the income tax return.
 
 ### The three-year exemption for empty homes
 
@@ -92,7 +92,7 @@ A short-term rental is a furnished let of up to 59 days per booking, with no ser
 - **Companies** letting short-term charge 13% VAT and are taxed as a business from the first property.
 - **Golden Visa properties** may not be let short-term at all ([Law 5100/2024](https://www.taxheaven.gr/law/5100/2024)); a breach is fined €50,000 and the residence permit is revoked.
 
-New AMA registrations are suspended in the 1st, 2nd and 3rd municipal districts of Athens (the city centre) and, since 1 July 2026, in the 1st municipal community of Thessaloniki, until 31 December 2026 ([housing ministry](https://stegasi.gov.gr/programs/prosorinoi-periorismoi-stis-vrachychronies-misthoseis/); [Law 5313/2026, art. 5](https://www.taxheaven.gr/law/5313/2026/arthro/5)). Breaches are fined 50% of the rental income, at least €20,000 (at least €40,000 for a repeat in the same year). If you sell or gift a registered property in these zones, its AMA is deleted and the new owner cannot register it while the freeze lasts. The government announced in September 2026 an extension to 31 December 2027; the joint ministerial decision had not been issued as of mid-November 2026.
+New AMA registrations are suspended in the 1st, 2nd and 3rd municipal districts of Athens (the city centre) and, since 1 July 2026, in the 1st municipal community of Thessaloniki, until 31 December 2026 ([housing ministry](https://stegasi.gov.gr/programs/prosorinoi-periorismoi-stis-vrachychronies-misthoseis/); [Law 5313/2026, art. 5](https://www.taxheaven.gr/law/5313/2026/arthro/5)). Breaches are fined 50% of the rental income, at least €20,000 (at least €40,000 for a repeat in the same year). If you sell or gift a registered property in these zones, its AMA is deleted and the new owner cannot register it while the freeze lasts. The government announced in September 2026 an extension to 31 December 2027, which takes effect through a joint ministerial decision under the same article.
 
 ## ENFIA comes on top
 
@@ -139,4 +139,4 @@ Usually yes. Greece taxes the rent first; your country of residence then exempts
 
 Not if you take legal action in time: by the filing deadline, a payment or eviction order must have been issued against the tenant, or you must have sued for eviction or the rent. You declare it under a special code and pay tax when you collect it.
 
-*Rules as of November 2026 (sources: Income Tax Code arts. 39 and 40, Law 4172/2013, as amended by Law 5246/2025; AADE decision A.1187/2026 (bank payment of rent); Tax Procedure Code art. 53, Law 5104/2024; AADE FAQ on short-term rentals; climate resilience fee: Law 5162/2024; Law 4446/2016 art. 111 as amended by Law 5313/2026, art. 5; Golden Visa short-let ban: Law 5100/2024; Germany–Greece treaty art. XVII; § 32b EStG; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 13; the 2027 Athens and Thessaloniki freeze is announced, not yet issued).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 39 and 40, Law 4172/2013, as amended by Law 5246/2025; AADE decision A.1187/2026 (bank payment of rent); Tax Procedure Code art. 53, Law 5104/2024; digital transaction fee: Law 5135/2024 as amended by Law 5177/2025; AADE FAQ on short-term rentals; climate resilience fee: Law 5162/2024; Law 4446/2016 art. 111 as amended by Law 5313/2026, art. 5; Golden Visa short-let ban: Law 5100/2024; Germany–Greece treaty art. XVII; § 32b EStG; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 13; joint ministerial decision 225563 ΕΞ 2025 (freeze until 31 December 2026)).*

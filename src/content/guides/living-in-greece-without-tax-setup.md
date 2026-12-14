@@ -2,7 +2,7 @@
 title: "Already Living in Greece Without a Tax Setup? A 2026 Fix-It Checklist"
 description: "Moved to Greece but never sorted out your taxes? Check tax residency, register your work, file late returns and see what the 2026 fines really are."
 pubDate: 2026-10-07
-updatedDate: 2026-11-14
+updatedDate: 2026-12-14
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -55,7 +55,7 @@ Skipping registration gets expensive. In a case reviewed on appeal in 2026 ([Δ�
 
 Freelancers whose Greek turnover stays at or below €10,000 in both the current and the previous year can opt for the [small-business VAT exemption](https://www.taxheaven.gr/circulars/51970/a-1011-2026) (Article 44a VAT Code, AADE decision A.1011/2026): new freelancers choose it in their registration declaration, existing ones apply online through the "My Requests" application in myAADE. That is why VAT returns apply "in most cases", not always.
 
-Since 2 November 2026, invoices to Greek businesses and to businesses outside the EU must also be issued as [e-invoices](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece), with a transition period until 31 January 2027 for businesses that declared their invoicing method in time; for most public contracts, this has applied since 1 September 2025.
+Since 2 November 2026, invoices to Greek businesses and to businesses outside the EU must also be issued as [e-invoices](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece), with a transition period until 31 January 2027 for businesses that declared their invoicing method in time; for invoices to public-sector bodies, it has applied since 1 September 2025, with some exceptions.
 
 Our guide on [setting up as a freelancer in Greece](/guides/freelancer-setup-greece/) walks through the registration, and [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/) explains social security.
 
@@ -115,4 +115,4 @@ Yes. If you are tax resident in Greece and work as a freelancer, you must regist
 
 Possibly, but the application has deadlines and conditions, including that you were not Greek tax resident in five of the last six years. Employees only qualify with a Greek employer or a Greek branch of a foreign company. Applying late can cost you a year of the benefit, so check your eligibility as soon as possible.
 
-*Rules as of November 2026 (sources: Tax Procedure Code, Law 5104/2024, arts. 53 and 57, as amended by Law 5301/2026; VAT Code art. 44a; Income Tax Code art. 4 and 5C; AADE decisions A.1011/2026 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*
+*Rules as of December 2026 (sources: Tax Procedure Code, Law 5104/2024, arts. 53 and 57, as amended by Law 5301/2026; VAT Code art. 44a; Income Tax Code art. 4 and 5C; AADE decisions A.1011/2026 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*
