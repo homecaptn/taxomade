@@ -18,7 +18,7 @@ faq:
 
 Si estás pensando en mudarte a Grecia para trabajar en remoto, seguramente ya has oído hablar de la [reducción del 50 % del artículo 5C](/es/guias/reduccion-50-por-ciento-grecia-articulo-5c/). Se aplica si no fuiste residente fiscal en Grecia en 5 de los últimos 6 años, y los titulares del visado de nómada digital no pueden acogerse. Pero el 5C solo reduce el impuesto sobre la renta. Hay un segundo gasto que casi todo el mundo descubre tarde: la seguridad social, el **EFKA**, que pagas completo con o sin 5C.
 
-En muchos países, la seguridad social es uno de los gastos más altos de un autónomo. En Grecia, la sanidad pública va incluida en tus cotizaciones al EFKA; si quieres un seguro privado además, lo explicamos en [seguro médico en Grecia](/es/seguro-medico-grecia/).
+En muchos países, la seguridad social es uno de los gastos más altos de un autónomo. En Grecia, la sanidad pública va incluida en tus cotizaciones al EFKA; si además quieres un seguro privado, encontrarás las opciones en [seguro médico en Grecia](/es/seguro-medico-grecia/).
 
 Un autónomo recién dado de alta en Grecia que solicita la categoría reducida paga unos **160 € al mes** (en 2026: 150,46 € más 10 € de cotización por desempleo para la mayoría de los autónomos) por sanidad pública y pensión. Así funciona el sistema.
 
@@ -79,9 +79,9 @@ Aquí equivocarse sale caro, así que conviene revisarlo antes de mudarte. Cómo
 
 ## En resumen
 
-Para calcular tus ingresos netos en Grecia, cuenta a la vez el impuesto sobre la renta y el EFKA. Con la categoría reducida de cinco años, la seguridad social de un nuevo autónomo es baja si la comparas con la de muchos otros países europeos.
+Para calcular tus ingresos netos en Grecia, cuenta a la vez el impuesto sobre la renta y el EFKA. Durante los cinco años de la categoría reducida, la seguridad social de un nuevo autónomo es baja si la comparas con la de muchos otros países europeos.
 
-Si además cumples los requisitos del 5C, la diferencia crece, porque el impuesto sobre la renta baja mientras el EFKA se mantiene. Haz los números con nuestra guía de [impuestos para autónomos en Grecia](/es/guias/impuestos-autonomos-grecia-2026/): ten en cuenta que el pago a cuenta también se aplica.
+Si además cumples los requisitos del 5C, la diferencia crece, porque el impuesto sobre la renta baja mientras el EFKA se mantiene. Haz los números con nuestra guía de [impuestos para autónomos en Grecia](/es/guias/impuestos-autonomos-grecia-2026/), sin olvidar el pago a cuenta, que también se aplica.
 
 ## Cómo te ayudamos
 
