@@ -87,7 +87,7 @@ Grecia cambió en 2025 las reglas sobre la frecuencia de las declaraciones, y el
 
 El plazo es el último día hábil del mes siguiente al periodo. Si tienes clientes empresariales en la UE, a la declaración mensual de IVA se suma la recapitulativa de cada mes. Es un ritmo más intenso de lo que la mayoría espera, y la razón principal por la que llevar la contabilidad por tu cuenta suele fallar a los pocos meses.
 
-Una declaración de IVA fuera de plazo se multa aunque salga a cero o con saldo a favor: **100 €**, con contabilidad simplificada o de partida doble. Si hay IVA a pagar, la multa es de **250 €** (contabilidad simplificada) o **500 €** (partida doble) ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), modificado por el [art. 37 de la Ley 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). La multa llega de forma automática, sin aviso previo.
+Una declaración de IVA presentada fuera de plazo se multa aunque salga a cero o con saldo a favor: **100 €**, lleves contabilidad simplificada o de partida doble. Si hay IVA a pagar, la multa es de **250 €** (contabilidad simplificada) o **500 €** (partida doble) ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), modificado por el [art. 37 de la Ley 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). La multa llega de forma automática, sin aviso previo.
 
 ### ¿Y la exención del IVA para pequeñas empresas?
 
