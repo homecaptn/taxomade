@@ -2,6 +2,7 @@
 title: "Greek VAT Small Business Exemption 2026: The €10,000 Threshold"
 description: "Who qualifies for Greece's €10,000 VAT exemption (art. 44a), how to opt in or out, what happens when you cross the limit and when charging VAT pays off."
 pubDate: 2026-11-12
+updatedDate: 2026-12-15
 category: "bookkeeping"
 image: "/images/guides/timologio_hero.png"
 faq:
@@ -110,7 +111,7 @@ This matters mainly if you sell to **private clients** in other EU countries whe
 
 Run the numbers before you register, not after. Once you are in the normal regime, the earliest move back is the next calendar year.
 
-At taxomade, we check which regime fits your client mix, then prepare and file the Δ211 declarations, Φ4 statements and VAT returns as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 a month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
+At taxomade, we check which regime fits your client mix, then prepare and file the Δ211 declarations, Φ4 statements and VAT returns as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, in English, German, Spanish or Greek. Send us a message on [WhatsApp](https://wa.me/491743426818) or through our contact form for a free compliance check.
 
 ## FAQ
 
@@ -138,4 +139,4 @@ The invoice carries no VAT and must include the note "Χωρίς Φόρο Προ
 
 Often, if most of your clients are VAT-registered businesses that can recover the VAT you charge, or if you have high costs with VAT on them. Exempt businesses cannot deduct input VAT. If you sell mainly to private individuals in Greece and have few costs, the exemption usually wins.
 
-*Rules as of November 2026 (sources: VAT Code, Law 5144/2024, arts. 44, 44a, 44c and 44d, art. 44a as inserted by art. 227 of Law 5222/2025; joint decisions A.1011/2026 and A.1010/2026; AADE FAQ on the special scheme for small businesses of 30 December 2025; AADE guide to the SME VAT system of 29 January 2026; Council Directive (EU) 2020/285).*
+*Rules as of December 2026 (sources: VAT Code, Law 5144/2024, arts. 44, 44a, 44c and 44d, art. 44a as inserted by art. 227 of Law 5222/2025; joint decisions A.1011/2026 and A.1010/2026; AADE FAQ on the special scheme for small businesses of 30 December 2025; AADE guide to the SME VAT system of 29 January 2026; Council Directive (EU) 2020/285).*

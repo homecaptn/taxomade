@@ -2,7 +2,7 @@
 title: "Switching Accountants in Greece: A Step-by-Step Guide (2026)"
 description: "How to switch accountants in Greece without gaps: myAADE authorizations, what your old accountant must hand over, best timing and how long it takes."
 pubDate: 2026-10-07
-updatedDate: 2026-11-12
+updatedDate: 2026-12-15
 category: "bookkeeping"
 translationOf: "buchhalter-wechseln-griechenland"
 faq:
@@ -34,7 +34,7 @@ Here's how to do it without leaving a gap in your filings.
 
 Most people switch for the same reasons:
 
-- **Late filings or fines** you only find out about afterwards. A late VAT return costs €100 even with nothing to pay, and €250 or €500 (depending on your books) if tax is due. A late income tax return is fined only above €100 of tax. AADE issues the fine when the late return is filed, with no warning letter first ([Article 53, Law 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)).
+- **Late filings or fines** you only find out about afterwards. A late VAT return costs €100 if it shows nothing to pay or a credit, and €250 or €500 (depending on your books) if tax is due ([Article 37, Law 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). A late income tax return is fined only above €100 of tax. AADE issues the fine when the late return is filed, with no warning letter first ([Article 53, Law 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)).
 - **No answers**, or answers that take days or weeks
 - **Language:** everything comes in Greek, nothing is explained
 - **Surprise extra fees** on top of the monthly price
@@ -53,7 +53,9 @@ Doing this first makes the rest of the handover much easier, and it gives your n
 
 ## Step 2: Choose your new accountant
 
-Look beyond the monthly price. Ask what is actually included: VAT returns, myDATA, the annual tax return, e-invoicing, and how quickly they reply. Check that they hold a licence from the Economic Chamber of Greece (ΟΕΕ): only a licensed accountant can sign and file your business returns. Our guide on [what an English-speaking accountant in Greece should offer](/guides/english-speaking-accountant-greece/) has a checklist, and [what accountants cost in Greece](/guides/accountant-cost-greece/) explains typical price ranges.
+Look beyond the monthly price. Ask what is actually included: VAT returns, myDATA, the annual tax return, e-invoicing, and how quickly they reply. Check that they hold a licence from the Economic Chamber of Greece (ΟΕΕ): only a licensed accountant can sign and file your business returns.
+
+As a rough guide, a traditional local accountant charges about €30–60 a month, often with individual filings billed extra. Full-service bookkeeping with all filings and support in your language runs €100–200 a month. Our guide on [what an English-speaking accountant in Greece should offer](/guides/english-speaking-accountant-greece/) has a checklist, and [what accountants cost in Greece](/guides/accountant-cost-greece/) explains typical price ranges.
 
 ## Step 3: Give your new accountant access in myAADE
 
@@ -122,4 +124,4 @@ Copies of all filed tax and VAT returns with proof of submission, your books and
 
 In our experience, a clean handover usually takes about a week once your records are available. It can take longer if your old accountant is slow to send documents or if past filings need correcting.
 
-*Rules as of November 2026 (sources: Art. 53 Law 5104/2024; VAT Code (Law 5144/2024) art. 43; myAADE menu names can change).*
+*Rules as of December 2026 (sources: Art. 53 Law 5104/2024, as amended by art. 37 Law 5301/2026; VAT Code (Law 5144/2024) art. 43; myAADE menu names can change).*

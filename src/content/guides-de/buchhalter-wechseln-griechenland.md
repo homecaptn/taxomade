@@ -3,6 +3,7 @@ title: "Buchhalter wechseln in Griechenland: Schritt für Schritt"
 description: "Buchhalter in Griechenland wechseln ohne Lücke: Vollmacht in myAADE, welche Unterlagen der alte Buchhalter übergeben muss, bester Zeitpunkt und Dauer."
 pubDate: 2026-11-21
 category: "bookkeeping"
+updatedDate: 2026-12-15
 translationOf: "switching-accountants-greece"
 faq:
   - question: "Kann ich in Griechenland mitten im Jahr den Buchhalter wechseln?"
@@ -33,7 +34,7 @@ So gelingt der Wechsel, ohne dass eine Lücke bei Ihren Erklärungen entsteht.
 
 Die meisten wechseln aus denselben Gründen:
 
-- **Verspätete Erklärungen oder Bußgelder**, von denen Sie erst hinterher erfahren. Eine verspätete Umsatzsteuererklärung kostet 100 €, auch wenn nichts zu zahlen ist, und 250 € oder 500 € (je nach Art Ihrer Buchführung), wenn Steuer fällig ist. Eine verspätete Einkommensteuererklärung wird erst dann mit einem Bußgeld belegt, wenn mehr als 100 € Steuer fällig sind. Die griechische Steuerbehörde (AADE) setzt das Bußgeld automatisch fest, sobald die verspätete Erklärung eingeht. Ein Mahnschreiben gibt es vorher nicht ([Art. 53, Gesetz 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)).
+- **Verspätete Erklärungen oder Bußgelder**, von denen Sie erst hinterher erfahren. Eine verspätete Umsatzsteuererklärung kostet 100 €, wenn sie keine Zahllast oder ein Guthaben ausweist, und 250 € oder 500 € (je nach Art Ihrer Buchführung), wenn Steuer fällig ist ([Art. 37, Gesetz 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). Eine verspätete Einkommensteuererklärung wird erst dann mit einem Bußgeld belegt, wenn mehr als 100 € Steuer fällig sind. Die griechische Steuerbehörde (AADE) setzt das Bußgeld automatisch fest, sobald die verspätete Erklärung eingeht. Ein Mahnschreiben gibt es vorher nicht ([Art. 53, Gesetz 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)).
 - **Keine Antworten**, oder Antworten erst nach Tagen oder Wochen.
 - **Sprache:** Alles kommt auf Griechisch, nichts wird erklärt.
 - **Überraschende Zusatzkosten** zum Monatspreis.
@@ -128,4 +129,4 @@ Nach unserer Erfahrung dauert eine saubere Übergabe meist etwa eine Woche, soba
 
 Die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Seite auf Englisch) bei taxomade kostet ab 89 €/Monat. myDATA, Umsatzsteuererklärungen und die jährliche Steuererklärung sind inklusive: Wir erstellen Ihre Erklärungen und reichen sie ein, auf Deutsch, Englisch, Spanisch oder Griechisch. Die Übergabe mit Ihrem alten Buchhalter koordinieren wir. Schreiben Sie uns per WhatsApp oder über das Kontaktformular – wir prüfen Ihre Buchhaltung kostenlos.
 
-*Stand der Regeln: November 2026 (Quellen: Art. 53 Gesetz 5104/2024; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43; Menübezeichnungen in myAADE können sich ändern).*
+*Stand der Regeln: Dezember 2026 (Quellen: Art. 53 Gesetz 5104/2024, geändert durch Art. 37 Gesetz 5301/2026; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43; Menübezeichnungen in myAADE können sich ändern).*
