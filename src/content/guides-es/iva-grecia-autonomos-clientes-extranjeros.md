@@ -87,7 +87,7 @@ Grecia cambió en 2025 las reglas sobre la frecuencia de las declaraciones, y el
 
 El plazo es el último día hábil del mes siguiente al periodo. Si tienes clientes empresariales en la UE, a la declaración mensual de IVA se suma la recapitulativa de cada mes. Es un ritmo más intenso de lo que la mayoría espera, y la razón principal por la que llevar la contabilidad por tu cuenta suele fallar a los pocos meses.
 
-Una declaración de IVA fuera de plazo se multa con **250 €** (contabilidad simplificada) o **500 €** (partida doble), **también cuando sale a cero o con saldo a favor** ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), circular de la AADE E.2059/2025). La multa llega de forma automática, sin aviso previo.
+Una declaración de IVA fuera de plazo se multa aunque salga a cero o con saldo a favor: **100 €**, con contabilidad simplificada o de partida doble. Si hay IVA a pagar, la multa es de **250 €** (contabilidad simplificada) o **500 €** (partida doble) ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), modificado por el [art. 37 de la Ley 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). La multa llega de forma automática, sin aviso previo.
 
 ### ¿Y la exención del IVA para pequeñas empresas?
 
@@ -131,4 +131,4 @@ Con contabilidad simplificada, quien se da de alta ahora declara cada mes desde 
 
 No. Se aplica a los servicios TBE (telecomunicaciones, radiodifusión y servicios prestados por vía electrónica) y a las ventas a distancia de bienes dentro de la UE. Los servicios ordinarios en directo a consumidores de la UE llevan IVA griego sea cual sea el volumen.
 
-*Normas vigentes a diciembre de 2026 (fuentes: arts. 44, 45, 58, 59 bis, 59 quater y 196 de la Directiva 2006/112/CE; arts. 18, 43 y 44a del Código del IVA (Ley 5144/2024); decisiones de la AADE A.1049/2025, A.1011/2026, A.1222/2020 y A.1197/2026; art. 53 de la Ley 5104/2024; circular de la AADE E.2059/2025).*
+*Normas vigentes a diciembre de 2026 (fuentes: arts. 44, 45, 58, 59 bis, 59 quater y 196 de la Directiva 2006/112/CE; arts. 18, 43 y 44a del Código del IVA (Ley 5144/2024); decisiones de la AADE A.1049/2025, A.1011/2026, A.1222/2020 y A.1197/2026; art. 53 de la Ley 5104/2024, modificado por el art. 37 de la Ley 5301/2026).*
