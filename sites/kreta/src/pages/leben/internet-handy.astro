@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const faq = [
+  { q: 'Was kostet Internet auf Kreta im Monat?', a: 'Ein Festnetz-Anschluss mit Glasfaser oder VDSL kostete 2026 meist 21 bis 36 € im Monat bei 24 Monaten Laufzeit. Ein Handyvertrag mit viel oder unbegrenztem Datenvolumen liegt bei 25 bis 41 €, Prepaid bei 10 bis 18 € für 30 Tage. Für beides zusammen planen die meisten Haushalte 40 bis 60 € im Monat ein.' },
+  { q: 'Gibt es Glasfaser auf Kreta?', a: 'Ja, in Heraklion, Chania, Rethymno und vielen größeren Orten an der Nordküste wird Glasfaser bis ins Haus ausgebaut. Ob Ihre Adresse schon angeschlossen ist, sehen Sie nur mit der genauen Adresse auf den Seiten der Anbieter. In Dörfern ist VDSL mit 24 bis 50 Mbit/s noch der Normalfall, im Hinterland teils nur langsames ADSL.' },
+  { q: 'Kann ich meine deutsche Handynummer auf Kreta behalten?', a: 'Zum Behalten ja, als Hauptnummer auf Dauer eher nicht. EU-Roaming ist nur für Reisen gedacht. Wer über vier Monate deutlich mehr im Ausland als in Deutschland ist und dort auch mehr verbraucht, kann vom Anbieter verwarnt werden und muss danach Aufschläge zahlen. Viele behalten die deutsche Nummer in einem günstigen Tarif für Bank und Behörden und nutzen für den Alltag eine griechische SIM.' },
+  { q: 'Brauche ich für einen Internet- oder Handyvertrag in Griechenland eine AFM?', a: 'Für einen Vertrag ja. Festnetz-Internet und Handyverträge laufen in Griechenland nur mit griechischer Steuernummer, Ausweis und meist einer griechischen IBAN. Eine Prepaid-SIM bekommen Sie dagegen schon am ersten Tag mit Reisepass oder Personalausweis im Shop.' },
+  { q: 'Lohnt sich Starlink auf Kreta?', a: 'Nur da, wo es kein brauchbares Festnetz und keinen guten Handyempfang gibt, also in abgelegenen Bergdörfern oder einzelnen Häusern im Hinterland. Die Hardware kostete 2026 rund 230 bis 350 €, der Monat rund 65 €. Überall, wo VDSL oder Glasfaser verfügbar ist, ist das Festnetz günstiger und stabiler.' },
+];
+---
+<Base
+  image="cafe"
+  imageAlt="Café in einer Altstadtgasse auf Kreta"
+  title="Internet auf Kreta 2026: Glasfaser, Handy, Starlink"
+  description="Internet auf Kreta 2026: Was Glasfaser, VDSL und Handyverträge kosten, welcher Anbieter wo gut ist, was Sie für den Vertrag brauchen und wann Starlink lohnt."
+  h1="Internet und Handy auf Kreta"
+  lead="Wer von Kreta aus arbeitet oder mit der Familie in Deutschland per Video spricht, braucht vor allem eines: stabiles Internet. In der Stadt ist das kein Problem mehr. Im Dorf entscheidet der Anschluss darüber, ob ein Haus für Sie taugt."
+  crumbs={[{ href: '/leben/', label: 'Leben auf Kreta' }, { href: '/leben/internet-handy/', label: 'Internet & Handy' }]}
+  faq={faq}
+>
+  <div class="box"><p><strong>Kurz gesagt:</strong> In den Städten an der Nordküste bekommen Sie 2026 Glasfaser mit 300 Mbit/s bis 1 Gbit/s für <strong>etwa 23 bis 36 € im Monat</strong>. Ein Handyvertrag mit unbegrenzten Daten kostet <strong>27 bis 41 €</strong>, Prepaid 10 bis 18 €. Für Verträge brauchen Sie eine AFM. Wichtigster Tipp: Prüfen Sie Internet und Handyempfang <strong>vor</strong> dem Mietvertrag oder Hauskauf, nicht danach.</p></div>
+
+  <h2>Die Anbieter auf Kreta</h2>
+  <p>Auf Kreta gibt es dieselben Anbieter wie im Rest Griechenlands. Drei davon haben eigene Mobilfunknetze und bieten auch Festnetz-Internet an:</p>
+  <ul>
+    <li><strong>Cosmote</strong> (gehört zur Telekom): das größte Netz, beim Handyempfang in Bergdörfern und an der Südküste meist vorne. Dafür oft etwas teurer.</li>
+    <li><strong>Vodafone:</strong> gutes Netz in Städten und an der Küste, häufig mit Rabatt-Aktionen für Neukunden.</li>
+    <li><strong>Nova:</strong> meist am günstigsten beim Festnetz, Mobilfunk in Städten gut, auf dem Land mit mehr Lücken.</li>
+  </ul>
+  <p>Daneben gibt es <strong>DEI Fiber</strong> vom Stromversorger mit sehr günstiger Glasfaser. Das Netz wächst bisher vor allem in Athen und auf dem Festland. Auf Kreta lohnt ein Blick auf die Verfügbarkeit, rechnen Sie aber nicht fest damit.</p>
+
+  <h2>Was Internet zu Hause kostet</h2>
+  <table>
+    <thead><tr><th>Anschluss (2026)</th><th>Preis pro Monat</th></tr></thead>
+    <tbody>
+      <tr><td>VDSL bis 50 Mbit/s</td><td>ca. 21–25 €</td></tr>
+      <tr><td>Glasfaser 100–300 Mbit/s</td><td>ca. 21–28 €</td></tr>
+      <tr><td>Glasfaser 500 Mbit/s</td><td>ca. 26–32 €</td></tr>
+      <tr><td>Glasfaser 1 Gbit/s</td><td>ca. 28–36 €, bei DEI Fiber ab 20 €</td></tr>
+      <tr><td>Starlink</td><td>ca. 65 € plus 230–350 € Hardware</td></tr>
+    </tbody>
+  </table>
+  <p>Fast immer ist ein Festnetz-Telefon mit Flatrate dabei, auch wenn Sie es nie benutzen. Die Preise gelten meist für eine <strong>Laufzeit von 24 Monaten</strong>. Achten Sie auf Lockangebote: Manche Anbieter senken den Preis nur für das erste Jahr und erhöhen ihn danach um rund 10 €. Wer vor Ablauf kündigt, zahlt eine Ablöse. Lassen Sie sich die Höhe vor der Unterschrift schriftlich geben.</p>
+
+  <h2>Glasfaser oder VDSL: Was gibt es wo?</h2>
+  <p>Der Ausbau läuft, aber ungleich. Als grobe Regel für 2026:</p>
+  <ul>
+    <li><strong>Heraklion, Chania, Rethymno</strong> und viele Neubauten in den Vororten: Glasfaser bis ins Haus ist an vielen Adressen buchbar, sonst gutes VDSL.</li>
+    <li><strong>Kleinere Städte</strong> wie Agios Nikolaos, Ierapetra, Sitia oder Kissamos: meist VDSL mit 50 bis 100 Mbit/s, Glasfaser in einzelnen Straßen.</li>
+    <li><strong>Dörfer und Urlaubsorte:</strong> VDSL mit 24 bis 50 Mbit/s ist üblich. Je weiter das Haus vom Verteilerkasten entfernt ist, desto langsamer.</li>
+    <li><strong>Bergdörfer und Einzelhäuser:</strong> oft nur ADSL mit wenigen Mbit/s oder gar kein Festnetz. Dann bleiben ein 4G/5G-Router oder Starlink.</li>
+  </ul>
+  <p>Für Videokonferenzen reichen 50 Mbit/s locker. Wichtiger als die Spitzengeschwindigkeit ist der Upload und dass die Leitung abends nicht einbricht. Für normales Homeoffice müssen Sie nicht auf Glasfaser bestehen. Für große Uploads, etwa Videos oder Architekturdateien, schon.</p>
+
+  <h2>Vor dem Mieten oder Kaufen prüfen</h2>
+  <p>Das ist der Punkt, an dem viele Neuankömmlinge Fehler machen. Ein Traumhaus mit Meerblick im Hinterland von Chania kann bedeuten: 4 Mbit/s und eine Balkenanzeige am Handy. So gehen Sie vor:</p>
+  <ol>
+    <li>Lassen Sie sich die <strong>genaue Adresse</strong> geben und prüfen Sie auf den Seiten von Cosmote, Vodafone und Nova, was dort verfügbar ist.</li>
+    <li>Machen Sie bei der Besichtigung einen <strong>Speedtest</strong> im bestehenden WLAN, falls es eines gibt, und fragen Sie nach der letzten Rechnung des Anbieters.</li>
+    <li>Testen Sie den <strong>Handyempfang in jedem Raum</strong>. Dicke Steinmauern alter Dorfhäuser schlucken viel Signal.</li>
+    <li>Fragen Sie die <strong>Nachbarn</strong>, welchen Anbieter sie haben. Das ist auf Kreta oft die ehrlichste Auskunft.</li>
+  </ol>
+  <p>Beim Hauskauf gehört das genauso auf die Liste wie Wasser und Zufahrt. Mehr dazu unter <a href="/leben/haus-kaufen/">Haus kaufen</a>.</p>
+
+  <h2>Was Sie für den Vertrag brauchen</h2>
+  <p>Für einen Internet- oder Handyvertrag verlangen die Anbieter:</p>
+  <ul>
+    <li>Ihre griechische <strong>Steuernummer (AFM)</strong>. Ohne AFM gibt es keinen Vertrag. Wie Sie sie bekommen, steht in der <a href="/checkliste/">Checkliste</a>.</li>
+    <li><strong>Personalausweis oder Reisepass</strong>.</li>
+    <li>Für das Festnetz den <strong>Mietvertrag</strong> oder Kaufvertrag mit der Adresse.</li>
+    <li>Meist eine <strong>griechische IBAN</strong> für die Abbuchung. Eine deutsche IBAN lehnen viele Systeme in der Praxis ab, obwohl das bei Lastschriften im Euroraum nicht erlaubt ist. Siehe <a href="/leben/bankkonto/">Bankkonto eröffnen</a>.</li>
+  </ul>
+  <p>Planen Sie Zeit ein. Bis der Techniker für einen neuen Glasfaser-Anschluss kommt, vergehen oft einige Wochen, in der Hauptsaison und in Dörfern auch länger. Schließen Sie den Vertrag deshalb ab, sobald der Mietvertrag unterschrieben ist. Wohnen Sie zur Miete, fragen Sie zuerst, ob der Vermieter seinen Anschluss weiterlaufen lässt. Das ist auf Kreta häufig und erspart Ihnen die Wartezeit.</p>
+
+  <h2>Handy: Prepaid oder Vertrag?</h2>
+  <p>Für die ersten Wochen reicht eine <strong>Prepaid-SIM</strong>. Sie bekommen sie in jedem Shop von Cosmote, Vodafone oder Nova mit Ausweis oder Reisepass, die Registrierung ist Pflicht. Pakete mit 5 bis 25 GB für 30 Tage kosten etwa 10 bis 18 €. Achtung: Auf jedes Aufladen zieht der Staat eine Abgabe von 10 % ab. Aus 15 € Guthaben werden also 13,50 €.</p>
+  <p>Sobald Sie AFM und Konto haben, lohnt meist ein <strong>Vertrag</strong>:</p>
+  <table>
+    <thead><tr><th>Handyvertrag (2026)</th><th>Preis pro Monat</th></tr></thead>
+    <tbody>
+      <tr><td>Telefonie-Flat plus 5–20 GB</td><td>ca. 18–28 €</td></tr>
+      <tr><td>Telefonie-Flat plus unbegrenzte Daten</td><td>ca. 27–41 €</td></tr>
+      <tr><td>Rabatt mit Festnetz beim selben Anbieter</td><td>oft 5–10 € weniger</td></tr>
+    </tbody>
+  </table>
+  <p>Handys sind in Griechenland teurer als in Deutschland, und die Datentarife sind es auch. Wer viel streamt, fährt mit einem unbegrenzten Vertrag oder einem günstigen Festnetz mit WLAN besser als mit vielen Prepaid-Paketen.</p>
+
+  <h2>Die deutsche Nummer behalten?</h2>
+  <p>Viele Banken, Behörden und Ärzte in Deutschland schicken Codes per SMS. Kündigen Sie die deutsche Nummer deshalb nicht vorschnell. Aber: EU-Roaming ohne Aufschlag gilt nur für Reisen. Prüft Ihr Anbieter über vier Monate und sieht, dass Sie überwiegend im Ausland sind und dort mehr surfen als in Deutschland, darf er Sie verwarnen und danach Aufschläge berechnen.</p>
+  <p>Die gängige Lösung: Die deutsche Nummer bleibt in einem kleinen Tarif oder als Prepaid-Karte im Zweithandy oder als zweite SIM, die griechische Nummer nutzen Sie für Alltag, Daten, Vermieter und Behörden. Viele Handys können beides gleichzeitig, eine als eSIM.</p>
+
+  <h2>Wenn kein Festnetz da ist</h2>
+  <ul>
+    <li><strong>4G/5G-Router:</strong> Alle drei Netzbetreiber bieten Router für zu Hause mit einer SIM-Karte an. Wo der Handyempfang gut ist, reicht das oft fürs Homeoffice. Achten Sie auf das Datenvolumen, manche Tarife sind gedeckelt. Testen Sie vorher mit einer Prepaid-SIM am Fenster, welches Netz am Haus am stärksten ist.</li>
+    <li><strong>Starlink:</strong> funktioniert auf ganz Kreta, wenn die Schüssel freie Sicht zum Himmel hat. Für abgelegene Häuser ist es oft die einzige gute Lösung. Kosten: siehe Tabelle oben, ohne Laufzeit.</li>
+    <li><strong>Stromausfälle:</strong> Bei Gewittern im Winter fällt auf dem Land manchmal der Strom aus. Eine kleine USV für Router und Laptop gibt es ab etwa 60 € und rettet die Videokonferenz.</li>
+  </ul>
+
+  <h2>Typische Fehler</h2>
+  <ul>
+    <li>Haus gemietet, ohne den Anschluss zu prüfen.</li>
+    <li>Den Vertrag mit Lockpreis unterschrieben, ohne auf den Preis ab dem 13. Monat zu schauen.</li>
+    <li>Die deutsche Nummer gekündigt und dann keinen TAN-Code der Bank mehr bekommen.</li>
+    <li>Im Sommer Wochen auf den Techniker gewartet, weil der Vertrag erst nach dem Einzug abgeschlossen wurde.</li>
+  </ul>
+
+  <p>Weiterlesen: <a href="/leben/arbeiten/">Arbeiten & Remote Work</a> · <a href="/leben/strom-nebenkosten/">Strom & Nebenkosten</a> · <a href="/leben/wohnung-mieten/">Wohnung mieten</a> · <a href="/leben/lebenshaltungskosten/">Lebenshaltungskosten</a></p>
+</Base>
