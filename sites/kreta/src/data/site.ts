@@ -45,6 +45,7 @@ export const LEBEN = [
   { href: '/leben/bankkonto/', label: 'Bankkonto eröffnen', kurz: 'Unterlagen, Ablauf, Kosten, Revolut und die 30-%-Regel' },
   { href: '/leben/lebenshaltungskosten/', label: 'Lebenshaltungskosten', kurz: 'Was ein Monat auf Kreta kostet, mit Beispielbudget' },
   { href: '/leben/strom-nebenkosten/', label: 'Strom & Nebenkosten', kurz: 'Stromtarife, hohe Rechnungen, Heizen, Wasser' },
+  { href: '/leben/internet-handy/', label: 'Internet & Handy', kurz: 'Glasfaser, Handyverträge, deutsche Nummer, Starlink' },
   { href: '/leben/aerzte-krankenversicherung/', label: 'Ärzte & Krankenversicherung', kurz: 'EOPYY, S1, private Versicherung, Krankenhäuser' },
   { href: '/leben/schulen-kinder/', label: 'Schulen & Kinder', kurz: 'Schulpflicht, griechische und private Schulen' },
   { href: '/leben/arbeiten/', label: 'Arbeiten & Remote Work', kurz: 'Jobs, Selbstständigkeit, Internet, Coworking' },
