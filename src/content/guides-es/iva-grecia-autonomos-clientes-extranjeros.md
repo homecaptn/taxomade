@@ -6,7 +6,7 @@ category: "bookkeeping"
 translationOf: "vat-freelancers-greece-foreign-clients"
 faq:
   - question: "¿Tengo que cobrar IVA griego a clientes del extranjero?"
-    answer: "A clientes empresariales, de la UE o de fuera de ella, no se cobra IVA griego por servicios B2B ordinarios. Las facturas a empresas de la UE llevan inversión del sujeto pasivo y exigen un número de IVA válido del cliente. A particulares de la UE se les cobra, por servicios ordinarios, IVA griego del 24 %."
+    answer: "A clientes empresariales, de la UE o de fuera de ella, no les cobras IVA griego por servicios B2B ordinarios. Las facturas a empresas de la UE llevan inversión del sujeto pasivo y exigen un número de IVA válido del cliente. A particulares de la UE, en servicios ordinarios, les cobras IVA griego del 24 %."
   - question: "¿Qué es la inversión del sujeto pasivo en facturas a empresas de la UE?"
     answer: "Traslada la obligación del IVA a tu cliente: facturas sin IVA griego y él declara el IVA al tipo de su país. La base legal son los artículos 44 y 196 de la Directiva del IVA de la UE; la factura debe mostrar los dos números de IVA y una mención a la inversión del sujeto pasivo."
   - question: "¿Tengo que darme de alta en VIES en Grecia?"
@@ -14,7 +14,7 @@ faq:
   - question: "¿Qué es la declaración recapitulativa (Φ4)?"
     answer: "Una declaración mensual con tus clientes empresariales de la UE, sus números de IVA y los importes facturados. Se presenta hasta el día 26 del mes siguiente a cada mes en que facturaste a empresas de la UE, aparte de la declaración de IVA. Si la presentas tarde, la multa es de 100 €."
   - question: "¿Con qué frecuencia declara el IVA un autónomo en Grecia?"
-    answer: "Quien se da de alta ahora declara cada mes desde el principio y, tras 24 meses de actividad, puede pasar a declarar cada trimestre a petición propia (decisión de la AADE A.1049/2025). Los autónomos con contabilidad simplificada que empezaron antes de 2024 declaran cada trimestre, con la opción de pasar al régimen mensual. Con contabilidad por partida doble se declara cada mes. El plazo es el último día hábil del mes siguiente al periodo."
+    answer: "Con contabilidad simplificada, quien se da de alta ahora declara cada mes desde el principio, igual que quienes empezaron entre enero de 2024 y marzo de 2025 (desde julio de 2025); tras 24 meses de actividad se puede pasar a declarar cada trimestre a petición propia (decisión de la AADE A.1049/2025). Los autónomos con contabilidad simplificada que empezaron antes de 2024 declaran cada trimestre, con la opción de pasar al régimen mensual. Con contabilidad por partida doble se declara cada mes. El plazo es el último día hábil del mes siguiente al periodo."
   - question: "¿El umbral OSS de 10.000 € se aplica a todos los servicios a consumidores de la UE?"
     answer: "No. Se aplica a los servicios TBE (telecomunicaciones, radiodifusión y servicios prestados por vía electrónica) y a las ventas a distancia de bienes dentro de la UE. Los servicios ordinarios en directo a consumidores de la UE llevan IVA griego sea cual sea el volumen."
 ---
@@ -70,7 +70,7 @@ Dos cosas siguen importando: la factura se comunica igualmente a [myDATA](/guide
 
 ## Particulares en la UE: cuándo se aplica el 24 % y cuándo no
 
-En los servicios ordinarios a particulares (coaching, consultoría o clases en directo, prestados por ti en tiempo real) se aplica la regla por defecto: IVA griego del 24 %, vivan donde vivan dentro de la UE.
+En los servicios ordinarios a particulares (coaching, consultoría o clases en directo) se aplica la regla por defecto: IVA griego del 24 %, vivan donde vivan dentro de la UE.
 
 La gran excepción son los **servicios prestados por vía electrónica**: los que se prestan por internet de forma esencialmente automatizada, como cursos grabados, descargas, suscripciones de software o streaming. Para estos (junto con las telecomunicaciones y la radiodifusión, los llamados "servicios TBE"), el IVA se debe en el país del cliente (artículo 58 de la Directiva). Es la misma regla por la que las plataformas de streaming cobran a cada suscriptor el IVA de su país.
 
@@ -82,12 +82,12 @@ Lo que marca la diferencia es **la automatización, no internet**. Una sesión e
 
 Grecia cambió en 2025 las reglas sobre la frecuencia de las declaraciones, y el cambio afecta justo a quienes llegan ahora:
 
-- **Si te das de alta ahora como autónomo**, declaras el IVA **cada mes** desde el principio; quienes empezaron entre enero de 2024 y marzo de 2025 también declaran cada mes desde julio de 2025. Tras 24 meses de actividad puedes pasar a declarar **cada trimestre** a petición propia ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Con contabilidad por partida doble se declara cada mes en cualquier caso ([art. 43 del Código del IVA, Ley 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/43)).
+- **Si te das de alta ahora como autónomo con contabilidad simplificada** (lo habitual), declaras el IVA **cada mes** desde el principio; quienes empezaron entre enero de 2024 y marzo de 2025 también declaran cada mes desde julio de 2025. Tras 24 meses de actividad puedes pasar a declarar **cada trimestre** a petición propia ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Con contabilidad por partida doble se declara cada mes en cualquier caso ([art. 43 del Código del IVA, Ley 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/43)).
 - **Los autónomos con contabilidad simplificada que empezaron antes de 2024** declaran **cada trimestre**, con la opción de pasar al régimen mensual.
 
 El plazo es el último día hábil del mes siguiente al periodo. Si tienes clientes empresariales en la UE, a la declaración mensual de IVA se suma la recapitulativa de cada mes. Es un ritmo más intenso de lo que la mayoría espera, y la razón principal por la que llevar la contabilidad por tu cuenta suele fallar a los pocos meses.
 
-Una declaración de IVA fuera de plazo se multa con **250 €** (contabilidad simplificada) o **500 €** (partida doble), **también cuando sale a cero** y no hay nada que pagar ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), circular E.2059/2025). La multa llega de forma automática, sin aviso previo.
+Una declaración de IVA fuera de plazo se multa con **250 €** (contabilidad simplificada) o **500 €** (partida doble), **también cuando sale a cero o con saldo a favor** ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), circular de la AADE E.2059/2025). La multa llega de forma automática, sin aviso previo.
 
 ### ¿Y la exención del IVA para pequeñas empresas?
 
@@ -109,7 +109,7 @@ Para el panorama completo de impuestos, consulta [impuestos para autónomos en G
 
 ### ¿Tengo que cobrar IVA griego a clientes del extranjero?
 
-A clientes empresariales, de la UE o de fuera de ella, no se cobra IVA griego por servicios B2B ordinarios. Las facturas a empresas de la UE llevan inversión del sujeto pasivo y exigen un número de IVA válido del cliente. A particulares de la UE se les cobra, por servicios ordinarios, IVA griego del 24 %.
+A clientes empresariales, de la UE o de fuera de ella, no les cobras IVA griego por servicios B2B ordinarios. Las facturas a empresas de la UE llevan inversión del sujeto pasivo y exigen un número de IVA válido del cliente. A particulares de la UE, en servicios ordinarios, les cobras IVA griego del 24 %.
 
 ### ¿Qué es la inversión del sujeto pasivo en facturas a empresas de la UE?
 
@@ -125,10 +125,10 @@ Una declaración mensual con tus clientes empresariales de la UE, sus números d
 
 ### ¿Con qué frecuencia declara el IVA un autónomo en Grecia?
 
-Quien se da de alta ahora declara cada mes desde el principio y, tras 24 meses de actividad, puede pasar a declarar cada trimestre a petición propia (decisión de la AADE A.1049/2025). Los autónomos con contabilidad simplificada que empezaron antes de 2024 declaran cada trimestre, con la opción de pasar al régimen mensual. Con contabilidad por partida doble se declara cada mes. El plazo es el último día hábil del mes siguiente al periodo.
+Con contabilidad simplificada, quien se da de alta ahora declara cada mes desde el principio, igual que quienes empezaron entre enero de 2024 y marzo de 2025 (desde julio de 2025); tras 24 meses de actividad se puede pasar a declarar cada trimestre a petición propia (decisión de la AADE A.1049/2025). Los autónomos con contabilidad simplificada que empezaron antes de 2024 declaran cada trimestre, con la opción de pasar al régimen mensual. Con contabilidad por partida doble se declara cada mes. El plazo es el último día hábil del mes siguiente al periodo.
 
 ### ¿El umbral OSS de 10.000 € se aplica a todos los servicios a consumidores de la UE?
 
 No. Se aplica a los servicios TBE (telecomunicaciones, radiodifusión y servicios prestados por vía electrónica) y a las ventas a distancia de bienes dentro de la UE. Los servicios ordinarios en directo a consumidores de la UE llevan IVA griego sea cual sea el volumen.
 
-*Normas vigentes a diciembre de 2026 (fuentes: arts. 44, 45, 58, 59 bis, 59 quater y 196 de la Directiva 2006/112/CE; arts. 18, 43 y 44a del Código del IVA (Ley 5144/2024); decisiones de la AADE A.1049/2025, A.1011/2026, A.1222/2020 y A.1197/2026; art. 53 de la Ley 5104/2024; circular E.2059/2025).*
+*Normas vigentes a diciembre de 2026 (fuentes: arts. 44, 45, 58, 59 bis, 59 quater y 196 de la Directiva 2006/112/CE; arts. 18, 43 y 44a del Código del IVA (Ley 5144/2024); decisiones de la AADE A.1049/2025, A.1011/2026, A.1222/2020 y A.1197/2026; art. 53 de la Ley 5104/2024; circular de la AADE E.2059/2025).*
