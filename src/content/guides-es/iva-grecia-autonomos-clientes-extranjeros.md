@@ -52,7 +52,7 @@ Los demás datos obligatorios y los tipos de factura de myDATA que debes usar es
 
 No puedes empezar a facturar a empresas de la UE sin más. Antes de tu primera operación intracomunitaria, tu número de IVA griego tiene que inscribirse en el registro intracomunitario (VIES) de la administración tributaria griega, la AADE ([información de la AADE](https://aade.gr/exypiretisi-enimerosi/hristikoi-odigoi/enarxi-epiheirimatikis-drastiriotitas/ti-prepei-na-gnorizete-ean-epithymeite-na)). Sin esa inscripción, tu número no se valida cuando tu cliente lo comprueba, y muchas empresas europeas no pagan facturas de un proveedor cuyo número no se valida.
 
-Es un trámite distinto de obtener tu AFM (el número fiscal griego) y de dar de alta tu actividad. Tu contable debería encargarse de él al preparar tu alta, **antes** de firmar con tu primer cliente extranjero, no después.
+Es un trámite aparte de obtener tu AFM (el número fiscal griego) y dar de alta tu actividad. Tu contable debería encargarse de él al preparar tu alta, **antes** de firmar con tu primer cliente extranjero, no después.
 
 ## La declaración mensual adicional: la recapitulativa
 
@@ -64,7 +64,7 @@ Se presenta por cada mes en que facturaste a empresas de la UE, **hasta el día 
 
 Con clientes empresariales de fuera de la UE la lógica es la misma: en los servicios B2B ordinarios (consultoría, software, diseño, marketing…) el servicio tributa donde está establecido el cliente. Como eso queda fuera de la UE, tu factura va sin IVA griego y sin mención de inversión del sujeto pasivo.
 
-Es la regla general, no una regla para todo: algunas categorías (servicios sobre inmuebles, eventos y otras) siguen sus propias reglas, y el derecho de la UE permite ajustes por "utilización o explotación efectivas" en ciertos casos (artículo 59 bis de la Directiva). Si tu trabajo no encaja en lo que son servicios ordinarios, consúltalo antes.
+Es la regla general, no una regla para todo: algunas categorías (servicios sobre inmuebles, eventos y otras) siguen sus propias reglas, y el derecho de la UE permite ajustes por "utilización o explotación efectivas" en ciertos casos (artículo 59 bis de la Directiva). Si tu trabajo no es un servicio ordinario, consúltalo antes.
 
 Dos cosas siguen importando: la factura se comunica igualmente a [myDATA](/guides/free-invoicing-greece-aade-timologio/) (en inglés) y tiene que clasificarse bien; y conviene guardar pruebas de que tu cliente es una empresa (contrato, datos de la empresa, número fiscal extranjero). Con particulares de fuera de la UE, el tratamiento depende del tipo de servicio; si son una parte importante de tus ingresos, pide una revisión concreta.
 
@@ -82,7 +82,7 @@ Lo que marca la diferencia es **la automatización, no internet**. Una sesión e
 
 Grecia cambió en 2025 las reglas sobre la frecuencia de las declaraciones, y el cambio afecta justo a quienes llegan ahora:
 
-- **Si te das de alta ahora como autónomo**, declaras el IVA **cada mes** desde el principio. Tras 24 meses de actividad puedes pasar a declarar **cada trimestre** a petición propia ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Con contabilidad por partida doble se declara cada mes en cualquier caso ([art. 43 del Código del IVA, Ley 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/43)).
+- **Si te das de alta ahora como autónomo**, declaras el IVA **cada mes** desde el principio; quienes empezaron entre enero de 2024 y marzo de 2025 también declaran cada mes desde julio de 2025. Tras 24 meses de actividad puedes pasar a declarar **cada trimestre** a petición propia ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Con contabilidad por partida doble se declara cada mes en cualquier caso ([art. 43 del Código del IVA, Ley 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/43)).
 - **Los autónomos con contabilidad simplificada que empezaron antes de 2024** declaran **cada trimestre**, con la opción de pasar al régimen mensual.
 
 El plazo es el último día hábil del mes siguiente al periodo. Si tienes clientes empresariales en la UE, a la declaración mensual de IVA se suma la recapitulativa de cada mes. Es un ritmo más intenso de lo que la mayoría espera, y la razón principal por la que llevar la contabilidad por tu cuenta suele fallar a los pocos meses.
@@ -101,7 +101,7 @@ La implantación va por fases: las empresas con más de un millón de euros de f
 
 ## Cómo te ayudamos
 
-La [contabilidad mensual](/es/contabilidad-grecia/) de taxomade cuesta **desde 89 €/mes** y está pensada justo para la facturación internacional: comunicación a myDATA, declaraciones de IVA (mensuales o trimestrales), alta en VIES, declaraciones recapitulativas y tu declaración anual de la renta. Las preparamos y las presentamos nosotros, en español, inglés, alemán o griego. Si estás empezando, o tu contable actual no te ha hablado de la mitad de estas obligaciones, escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis.
+La [contabilidad mensual](/es/contabilidad-grecia/) de taxomade cuesta **desde 89 €/mes** y está pensada justo para la facturación internacional: comunicación a myDATA, declaraciones de IVA (mensuales o trimestrales), alta en VIES, declaraciones recapitulativas y tu declaración anual de la renta. Preparamos y presentamos todo nosotros, en español, inglés, alemán o griego. Si estás empezando, o tu contable actual no te ha hablado de la mitad de estas obligaciones, escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis.
 
 Para el panorama completo de impuestos, consulta [impuestos para autónomos en Grecia](/es/guias/impuestos-autonomos-grecia-2026/); para los precios del mercado, [cuánto cuesta un contable en Grecia](/es/guias/cuanto-cuesta-un-contable-en-grecia/).
 
