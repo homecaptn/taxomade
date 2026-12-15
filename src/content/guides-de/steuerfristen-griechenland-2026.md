@@ -2,7 +2,7 @@
 title: "Steuerfristen in Griechenland 2026–2027: der Kalender"
 description: "Steuerfristen Griechenland 2026–2027: Steuererklärung und Raten, Umsatzsteuer, VIES, EFKA, ENFIA, 5C/5B-Anträge, E-Rechnung und Bußgelder bei Verspätung."
 pubDate: 2026-11-26
-updatedDate: 2026-12-12
+updatedDate: 2026-12-15
 category: "tax"
 translationOf: "greek-tax-deadlines-calendar-2026"
 faq:
@@ -17,7 +17,7 @@ faq:
   - question: "Wann ist die ENFIA 2026 fällig?"
     answer: "Die AADE hat die ENFIA-Bescheide 2026 im März ausgestellt. Sie zahlen auf einmal oder in bis zu 12 Monatsraten, die erste bis zum 31. März 2026, die letzte bis zum letzten Werktag im Februar 2027."
   - question: "Was kostet eine verspätete Steuererklärung in Griechenland?"
-    answer: "Das hängt von der Erklärung ab. Eine verspätete Umsatzsteuererklärung kostet 250 € bei einfacher oder 500 € bei doppelter Buchführung, auch wenn sie null oder ein Guthaben ausweist. Eine verspätete Einkommensteuererklärung mit höchstens 100 € Steuer bleibt ohne Bußgeld, darüber sind es 250 € oder 500 € bei betrieblichen Einkünften, sonst 100 €. Eine verspätete Zusammenfassende Meldung (VIES) kostet 100 €. Das Bußgeld wird festgesetzt, sobald Sie verspätet abgeben."
+    answer: "Das hängt von der Erklärung ab. Eine verspätete Umsatzsteuererklärung mit Zahllast kostet 250 € bei einfacher oder 500 € bei doppelter Buchführung, eine mit null oder Guthaben 100 €. Eine verspätete Einkommensteuererklärung mit höchstens 100 € Steuer bleibt ohne Bußgeld, darüber sind es 250 € oder 500 € bei betrieblichen Einkünften, sonst 100 €. Eine verspätete Zusammenfassende Meldung (VIES) kostet 100 €. Das Bußgeld wird festgesetzt, sobald Sie verspätet abgeben."
 ---
 
 Steuerärger in Griechenland entsteht selten durch hohe Sätze, sondern durch Termine. Eine verspätete Erklärung bringt ein festes Bußgeld, und eine Erinnerung vorher gibt es nicht. Dieser Kalender zeigt die Fristen für Selbstständige, Einzelunternehmer und kleine IKEs, jeweils mit Rechtsgrundlage.
@@ -50,7 +50,7 @@ Ob Sie monatlich oder vierteljährlich abgeben, hängt von Ihrer Buchführung un
 
 Die Erklärung ist bis zum **letzten Werktag des Monats nach Ende des Zeitraums** fällig. Monatlich: September bis Ende Oktober. Vierteljährlich: Juli bis September bis Ende Oktober. Gezahlt wird bis zum selben Tag. Wer pünktlich abgibt und mehr als 100 € schuldet, kann in zwei gleichen Raten zahlen, die zweite bis zum letzten Werktag des Folgemonats.
 
-Auch eine verspätete Erklärung ohne Zahllast oder mit Guthaben kostet 250 € (einfache) bzw. 500 € (doppelte Buchführung). Eine Nullmeldung muss also ebenfalls pünktlich eingehen.
+Auch eine verspätete Erklärung ohne Zahllast oder mit Guthaben kostet 100 €, bei einfacher wie bei doppelter Buchführung. Eine Nullmeldung muss also ebenfalls pünktlich eingehen.
 
 ### Zusammenfassende Meldung (VIES)
 
@@ -139,11 +139,14 @@ Eine Übergangsfrist läuft bis **31. Januar 2027**, aber nur, wenn Sie rechtzei
 
 ## Was eine verpasste Frist kostet
 
-Die Bußgelder für verspätete Erklärungen sind feste Beträge je Erklärung, geregelt in [Art. 53 des Steuerverfahrensgesetzes (Gesetz 5104/2024)](https://www.taxheaven.gr/law/5104/2024/arthro/53). Das System der AADE setzt sie automatisch fest, sobald Sie verspätet abgeben ([AADE-Rundschreiben E.2059/2025](https://www.aade.gr/sites/default/files/2025-08/e2059_2025pro.pdf)):
+Die Bußgelder für verspätete Erklärungen sind feste Beträge je Erklärung, geregelt in [Art. 53 des Steuerverfahrensgesetzes (Gesetz 5104/2024)](https://www.taxheaven.gr/law/5104/2024/arthro/53). Das System der AADE setzt sie automatisch fest, sobald Sie verspätet abgeben. Die Bußgelder zur Umsatzsteuer folgen der Änderung durch [Gesetz 5301/2026 Art. 37](https://www.taxheaven.gr/law/5301/2026/arthro/37), die rückwirkend für verspätete Erklärungen ab dem 19. April 2024 gilt:
 
-- **Verspätete Umsatzsteuererklärung**, ob mit Zahllast, null oder Guthaben: **250 €** bei einfacher, **500 €** bei doppelter Buchführung (100 € ohne Buchführungspflicht).
+- **Verspätete Umsatzsteuererklärung mit Zahllast:** **250 €** bei einfacher, **500 €** bei doppelter Buchführung.
+- **Verspätete Umsatzsteuererklärung mit null oder Guthaben:** **100 €**, bei einfacher wie bei doppelter Buchführung.
 - **Verspätete Einkommensteuererklärung** mit höchstens 100 € Steuer: kein Bußgeld. Darüber: **250 €** oder **500 €** bei betrieblichen Einkünften, sonst **100 €**.
 - **Verspätete Informationserklärung** (etwa die VIES-Meldung): **100 €**, unabhängig von der Buchführung.
+
+Haben Sie für eine verspätete Umsatzsteuererklärung mit null oder Guthaben seit dem 19. April 2024 schon ein Bußgeld von 250 € oder 500 € erhalten, wird es auf 100 € herabgesetzt. Was Sie darüber hinaus bezahlt haben, wird erstattet oder mit anderen Steuerschulden verrechnet.
 
 Bei verspäteter Zahlung kommen Zinsen hinzu. Haben Sie schon etwas verpasst, hält eine möglichst schnelle Abgabe den Schaden meist klein. Mehr zu den Kosten in [Steuern für Selbstständige in Griechenland 2026](/de/ratgeber/steuern-selbststaendige-griechenland-2026/).
 
@@ -175,6 +178,6 @@ Die AADE hat die ENFIA-Bescheide 2026 im März ausgestellt. Sie zahlen auf einma
 
 ### Was kostet eine verspätete Steuererklärung in Griechenland?
 
-Das hängt von der Erklärung ab. Eine verspätete Umsatzsteuererklärung kostet 250 € bei einfacher oder 500 € bei doppelter Buchführung, auch wenn sie null oder ein Guthaben ausweist. Eine verspätete Einkommensteuererklärung mit höchstens 100 € Steuer bleibt ohne Bußgeld, darüber sind es 250 € oder 500 € bei betrieblichen Einkünften, sonst 100 €. Eine verspätete Zusammenfassende Meldung (VIES) kostet 100 €. Das Bußgeld wird festgesetzt, sobald Sie verspätet abgeben.
+Das hängt von der Erklärung ab. Eine verspätete Umsatzsteuererklärung mit Zahllast kostet 250 € bei einfacher oder 500 € bei doppelter Buchführung, eine mit null oder Guthaben 100 €. Eine verspätete Einkommensteuererklärung mit höchstens 100 € Steuer bleibt ohne Bußgeld, darüber sind es 250 € oder 500 € bei betrieblichen Einkünften, sonst 100 €. Eine verspätete Zusammenfassende Meldung (VIES) kostet 100 €. Das Bußgeld wird festgesetzt, sobald Sie verspätet abgeben.
 
-*Stand der Regeln: Dezember 2026 (Quellen: Einkommensteuergesetz Art. 67, 68, 69 und 71; Gesetz 5297/2026 Art. 249; A.1140/2026; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43; A.1049/2025; A.1222/2020; A.1138/2020 Art. 6; EFKA-Rundschreiben 2/2017; Gesetz 4223/2013 Art. 8; A.1192/2026; A.1197/2026; Art. 53 Gesetz 5104/2024; AADE-Rundschreiben E.2059/2025; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 12).*
+*Stand der Regeln: Dezember 2026 (Quellen: Einkommensteuergesetz Art. 67, 68, 69 und 71; Gesetz 5297/2026 Art. 249; A.1140/2026; Umsatzsteuergesetz (Gesetz 5144/2024) Art. 43; A.1049/2025; A.1222/2020; A.1138/2020 Art. 6; EFKA-Rundschreiben 2/2017; Gesetz 4223/2013 Art. 8; A.1192/2026; A.1197/2026; Art. 53 Gesetz 5104/2024 in der Fassung von Gesetz 5301/2026 Art. 37; Gesetz 5355/2026 (ΦΕΚ Α' 188/13.11.2026) Art. 12).*

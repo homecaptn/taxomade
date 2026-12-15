@@ -2,7 +2,7 @@
 title: "Greek Tax Deadlines Calendar 2026–2027 for Freelancers and Small Businesses"
 description: "Greek tax deadlines 2026–2027: income tax return and instalments, VAT, VIES, EFKA, ENFIA, 5C/5B applications, e-invoicing and late-filing fines."
 pubDate: 2026-10-30
-updatedDate: 2026-12-12
+updatedDate: 2026-12-15
 translationOf: "steuerfristen-griechenland-2026"
 category: "tax"
 faq:
@@ -17,7 +17,7 @@ faq:
   - question: "When is ENFIA due in 2026?"
     answer: "AADE issued the 2026 ENFIA assessments in March. You can pay in one go or in up to 12 monthly instalments, the first by 31 March 2026 and the last by the last working day of February 2027."
   - question: "What is the fine for filing a tax return late in Greece?"
-    answer: "It depends on the return. A late VAT return costs €250 with simple books or €500 with double-entry books, even if it shows zero or a refund. A late income tax return showing €100 of tax or less is not fined; above that, the fine is €250 or €500 with business income, otherwise €100. A late VIES recapitulative statement costs €100. The fine is issued when you file late."
+    answer: "It depends on the return. A late VAT return costs €250 with simple books or €500 with double-entry books if it shows tax to pay, and €100 if it shows zero or a refund. A late income tax return showing €100 of tax or less is not fined; above that, the fine is €250 or €500 with business income, otherwise €100. A late VIES recapitulative statement costs €100. The fine is issued when you file late."
 ---
 
 Most tax trouble in Greece doesn't come from high rates. It comes from dates. A late return brings a fixed fine, and the system doesn't send a reminder first. This calendar covers the deadlines that apply to freelancers, sole traders and small IKEs, with the legal source for each.
@@ -50,7 +50,7 @@ Whether you file monthly or quarterly depends on your books and your start date 
 
 The return is due by the **last working day of the month after the period ends**. A monthly filer files September by the end of October. A quarterly filer files July–September by the end of October. Payment is due by the same date. If you file on time and owe more than €100, you can split the payment into two equal instalments, the second due by the last working day of the following month.
 
-A late VAT return is fined even if it shows nothing to pay or a refund (€250 with simple books, €500 with double-entry books), so a zero return still has to go in on time.
+A late VAT return is fined even if it shows nothing to pay or a refund (€100, whether you keep simple or double-entry books), so a zero return still has to go in on time.
 
 ### VIES recapitulative statement
 
@@ -139,11 +139,14 @@ A transition period runs until **31 January 2027**, but only if you filed a decl
 
 ## What a missed deadline costs
 
-Fines for late returns are fixed amounts per return, set by [Article 53 of the Tax Procedure Code (Law 5104/2024)](https://www.taxheaven.gr/law/5104/2024/arthro/53) and imposed with a fine notice, which AADE's system issues when you file late ([AADE circular E.2059/2025](https://www.aade.gr/sites/default/files/2025-08/e2059_2025pro.pdf)):
+Fines for late returns are fixed amounts per return, set by [Article 53 of the Tax Procedure Code (Law 5104/2024)](https://www.taxheaven.gr/law/5104/2024/arthro/53) and imposed with a fine notice, which AADE's system issues when you file late. The VAT fines below follow the amendment by [Law 5301/2026, art. 37](https://www.taxheaven.gr/law/5301/2026/arthro/37), which applies retroactively to late returns from 19 April 2024:
 
-- **Late VAT return**, whether it shows tax due, zero or a refund: **€250** with simple books, **€500** with double-entry books (€100 if you keep no books).
+- **Late VAT return with tax to pay:** **€250** with simple books, **€500** with double-entry books.
+- **Late VAT return showing zero or a refund:** **€100**, with simple or double-entry books.
 - **Late income tax return** showing €100 of tax or less: no fine. Above that: **€250** or **€500** with business income, otherwise **€100**.
 - **Late information return** (for example the VIES recapitulative statement): **€100**, whatever books you keep.
+
+If you already received a €250 or €500 fine for a late zero or refund VAT return since 19 April 2024, it is reduced to €100. Anything you paid above that is refunded or set off against other tax you owe.
 
 Late payment adds interest on top. If you've already missed something, filing as soon as possible usually keeps the damage small. More on the costs in [freelancer taxes in Greece](/guides/freelancer-taxes-greece-2026/).
 
@@ -175,6 +178,6 @@ AADE issued the 2026 ENFIA assessments in March. You can pay in one go or in up 
 
 ### What is the fine for filing a tax return late in Greece?
 
-It depends on the return. A late VAT return costs €250 with simple books or €500 with double-entry books, even if it shows zero or a refund. A late income tax return showing €100 of tax or less is not fined; above that, the fine is €250 or €500 with business income, otherwise €100. A late VIES recapitulative statement costs €100. The fine is issued when you file late.
+It depends on the return. A late VAT return costs €250 with simple books or €500 with double-entry books if it shows tax to pay, and €100 if it shows zero or a refund. A late income tax return showing €100 of tax or less is not fined; above that, the fine is €250 or €500 with business income, otherwise €100. A late VIES recapitulative statement costs €100. The fine is issued when you file late.
 
-*Rules as of December 2026 (sources: Income Tax Code art. 67, 68, 69 and 71, Law 5297/2026 art. 249, A.1140/2026, VAT Code (Law 5144/2024) art. 43, A.1049/2025, A.1222/2020, A.1138/2020 art. 6, EFKA circular 2/2017, Law 4223/2013 art. 8, A.1192/2026, A.1197/2026, Art. 53 Law 5104/2024, AADE circular E.2059/2025, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*
+*Rules as of December 2026 (sources: Income Tax Code art. 67, 68, 69 and 71, Law 5297/2026 art. 249, A.1140/2026, VAT Code (Law 5144/2024) art. 43, A.1049/2025, A.1222/2020, A.1138/2020 art. 6, EFKA circular 2/2017, Law 4223/2013 art. 8, A.1192/2026, A.1197/2026, Art. 53 Law 5104/2024 as amended by Law 5301/2026 art. 37, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 12).*
