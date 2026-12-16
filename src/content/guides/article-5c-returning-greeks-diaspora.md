@@ -2,7 +2,7 @@
 title: "Article 5C for Returning Greeks and the Diaspora (2026 Guide)"
 description: "Article 5C for returning Greeks and the diaspora: the 5-of-6-year test, proving foreign tax residence with a Greek AFM, deadlines and who qualifies."
 pubDate: 2026-10-31
-updatedDate: 2026-12-01
+updatedDate: 2026-12-16
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -28,7 +28,7 @@ This guide covers the points that are specific to the diaspora. For the general 
 - **Citizenship:** irrelevant. Greek citizens qualify on the same terms as anyone else.
 - **Key test:** you were **not Greek tax resident in at least 5 of the 6 years** before the move.
 - **Greek AFM, property or bank account:** not an obstacle in themselves, but if Greek records do not show you as resident abroad, you must prove your years abroad.
-- **Deadline:** start work by 2 July → apply by 31 December that year; start later → by 31 December of the following year. Filing late in the following year still works, but you lose the first year.
+- **Deadline:** start work by 2 July → apply by 31 December that year (apply later and the regime starts a year later); start after 2 July → by 31 December of the following year.
 
 ## The conditions, without the jargon
 
@@ -41,7 +41,7 @@ This guide covers the points that are specific to the diaspora. For the general 
 
 If you live outside the EU/EEA, check that your country is covered by condition 2 before you plan around 5C.
 
-Since 28 July 2025 the job no longer has to be a newly created position: Law 5222/2025 repealed that requirement (par. 6 of Article 5C), including for applications pending on that date. Since May 2026, people who move back to work for the Greek State under the public-sector pay rules can apply too ([AADE decision A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026)).
+Since 28 July 2025 the job no longer has to be a newly created position: Law 5222/2025 repealed that requirement (par. 6 of Article 5C), including for applications pending on that date. People who move back to work for the Greek State under the public-sector pay rules can apply too: [AADE decision A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026) (May 2026) set this out, including for applications filed since 28 July 2025.
 
 Don't confuse 5C with Articles 5A and 5B (investors and pensioners; see [5C vs the non-dom regime](/guides/article-5c-vs-non-dom-regime/)); returning retirees should look at [the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/). Moving with a non-Greek spouse? Each of you qualifies separately; see [moving to Greece with a Greek spouse](/guides/moving-to-greece-greek-spouse-partner-tax/).
 
@@ -59,7 +59,7 @@ A short spell abroad does not help: if you were Greek tax resident until 2023 an
 
 ## If you still have a Greek AFM, property or bank account
 
-Many in the diaspora kept their Greek AFM, inherited a flat or kept a Greek bank account. None of this disqualifies you by itself; an AFM is a tax number, not a residence status (see [what a Greek AFM is](/guides/what-is-greek-afm-number/)). What matters is how AADE's records list you. Under [decision A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025), the 5-of-6-year condition is checked against the tax administration's own records:
+Many in the diaspora kept their Greek AFM, inherited a flat or kept a Greek bank account. None of this disqualifies you by itself; an AFM is a tax number, not a residence status (see [what a Greek AFM is](/guides/what-is-greek-afm-number/)). What matters is what AADE's own records show: under [decision A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025), the 5-of-6-year condition is checked against them first:
 
 - **Records already show you as a foreign tax resident for five of the six years:** no documents needed.
 - **You never had a Greek AFM** (common if you were born abroad) **and apply for one for the first time** as a Greek tax resident: no documents needed for this condition.
@@ -77,7 +77,7 @@ A.1138/2025 lists the evidence for each year Greek records do not cover, in this
 
 Treaty forms are exempt from legalisation and translation, with special rules for the US, Turkey and Moldova; check apostille and translation rules for other documents.
 
-The application also asks for your **foreign tax identification number** and foreign address. Missing documents can be supplied within 30 days of being notified, and a rejection for missing documents is reviewed again if you submit them by 31 March of the following year.
+The application also asks for your **foreign tax identification number** and foreign address. If proof is missing, AADE notifies you and you have 30 days to supply it. If the application is rejected for missing documents, AADE reviews it again if you submit them by 31 March of the year after you applied.
 
 ## Which income qualifies
 
@@ -92,7 +92,7 @@ You apply online in myAADE with TAXISnet credentials, so you need a Greek AFM fi
 - **Start on or before 2 July:** apply by **31 December of the same year**. The regime covers that year. If you only apply during the following year, the regime starts in that following year.
 - **Start after 2 July:** apply by **31 December of the following year**. The regime starts in that following year.
 
-The seven years cannot be extended. If you stop working in Greece or move your tax residence away, the regime ends from that tax year onward ([Article 5C, par. 5](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ)). A new Greek job or business started within 12 months keeps it going for the remaining years ([AADE FAQ](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)).
+The seven years cannot be extended. If you change employer, notify AADE through the 5C application; a new decision covers the remaining years. If your job or business ends, the regime continues only if you start a new Greek job or business (either kind) within 12 months and notify AADE, and only for what is left of the original seven years. Otherwise, or if you move your tax residence away, it ends from that tax year onward ([Article 5C, par. 5](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); [AADE FAQ](https://www.aade.gr/sites/default/files/2025-10/FAQS_5G_KFE.pdf)).
 
 ## Frequently asked questions
 

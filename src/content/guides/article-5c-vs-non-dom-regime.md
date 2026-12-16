@@ -2,7 +2,7 @@
 title: "Article 5C vs Non-Dom Regime in Greece: 2026 Comparison"
 description: "Article 5C (50% exemption) vs Article 5A (€100,000 non-dom flat tax): what each covers, 2026 deadlines, break-even, and who should pick which."
 pubDate: 2026-07-18
-updatedDate: 2026-12-01
+updatedDate: 2026-12-16
 category: "tax"
 image: "/images/guides/cost_of_living_hero.png"
 faq:
@@ -20,7 +20,7 @@ faq:
     answer: "No. The Digital Nomad Visa does not allow work for a Greek employer or business activity in Greece, which is exactly what Article 5C requires. DNV holders are taxed under the normal rules once they become Greek tax residents."
 ---
 
-Greece has three special regimes for people who move their tax residency here. Two of them get compared constantly: **[Article 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ)**, the 50% income tax exemption for people who come to work, and **[Article 5A](https://www.taxheaven.gr/laws/view/index/law/4172/year/2013/article/5α)**, the €100,000 flat tax usually called the non-dom regime. (The third, [Article 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β), taxes foreign pensioners at a flat 7%: under AADE decision A.1192/2026 you apply by 31 October, for the year you move or the following year if you arrive by 2 July, and only for the following year if you arrive later.)
+Greece has three special regimes for people who move their tax residency here. Two of them get compared constantly: **[Article 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ)**, the 50% income tax exemption for people who come to work, and **[Article 5A](https://www.taxheaven.gr/laws/view/index/law/4172/year/2013/article/5α)**, the €100,000 flat tax usually called the non-dom regime. (The third, [Article 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β), taxes foreign pensioners at a flat 7%; more on it below.)
 
 The comparison is less of a contest than it looks, because the two regimes tax different income, and [AADE](https://aade.gr/sites/default/files/2025-11/forologika_kinitra.pdf) even allows holding 5C together with 5A or 5B. Here is what each one does, what it costs, and where the break-even lies.
 
@@ -39,7 +39,7 @@ Article 5C is for professionals, executives and freelancers who come to Greece t
 **Conditions:**
 - You were not Greek tax resident in 5 of the 6 years before the move.
 - You move from an EU/EEA state or a country with a tax cooperation agreement with Greece.
-- You work for a Greek entity or Greek permanent establishment, or run an individual business in Greece. The "new job position" requirement was removed in July 2025 (Law 5222/2025), and since May 2026 public-sector jobs qualify too ([A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026)).
+- You work for a Greek entity or Greek permanent establishment, or run an individual business in Greece. The "new job position" requirement was removed in July 2025 (Law 5222/2025), and public-sector jobs qualify too, as AADE set out in May 2026 for applications filed since 28 July 2025 ([A.1096/2026](https://www.taxheaven.gr/circulars/52732/a-1096-2026)).
 - You declare that you will stay at least two years.
 
 **Deadline:** if the job or business starts on or before 2 July, apply by 31 December of the same year; if it starts after 2 July, by 31 December of the following year ([AADE](https://www.aade.gr/psifiakes-ypiresies/eisodima/ypoboli-aitisis-ypagogis-se-eidiko-tropo-forologisis-arthro-5g-toy-kfe)). Applying later usually shifts the first year of the regime rather than killing it. Full details in [how the 50% tax break works](/guides/50-percent-tax-break-article-5c/).
@@ -109,7 +109,7 @@ Article 5C needs no break-even. It only ever reduces tax on income you would oth
 
 **Run the numbers on Article 5A if** you have large foreign-source income that Greece would tax on the full scale, or very large capital gains, and you can commit €500,000 to Greek investments. Model it with your actual income mix and foreign withholding before deciding; the answer is often "not worth it" below a few hundred thousand euros of foreign income.
 
-**Look at Article 5B instead if** you are retired and your income is a foreign pension: 7% flat on all foreign income for 15 years, with no investment requirement and the same 5-of-6-years test as 5C. See [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+**Look at Article 5B instead if** you are retired and your income is a foreign pension: 7% flat on all foreign income for 15 years, with no investment requirement and the same 5-of-6-years test as 5C. Under AADE decision A.1192/2026 you apply by 31 October, for the year you move or the following year if you arrive by 2 July, and only for the following year if you arrive later. See [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 Moving back with Greek roots? The same rules apply; see [Article 5C for returning Greeks](/guides/article-5c-returning-greeks-diaspora/).
 

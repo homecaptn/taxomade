@@ -2,7 +2,7 @@
 title: "VAT for Freelancers in Greece With Foreign Clients (2026 Guide)"
 description: "Reverse charge, VIES registration, recapitulative statements and the €10,000 OSS threshold — how Greek VAT actually works when your clients are abroad."
 pubDate: 2026-09-20
-updatedDate: 2026-11-12
+updatedDate: 2026-12-16
 category: "bookkeeping"
 faq:
   - question: "Do I charge VAT to clients outside Greece?"
@@ -14,7 +14,7 @@ faq:
   - question: "What is a recapitulative statement (Φ4)?"
     answer: "A monthly report listing your EU business clients, their VAT numbers, and invoice amounts — due by the 26th of the month after any month in which you invoiced EU businesses, separate from your VAT return. A late statement costs a €100 fine, issued when you file it."
   - question: "How often do freelancers in Greece file VAT returns?"
-    answer: "Single-entry businesses that started on or after 1 April 2025 file monthly from the start; those that started between January 2024 and March 2025 have filed monthly since July 2025. After 24 months of activity they can switch to quarterly on request. Double-entry businesses file monthly (Art. 43 VAT Code). Freelancers with single-entry books who started before 2024 file quarterly. Returns are due by the last working day of the month after the period ends."
+    answer: "Single-entry businesses that started on or after 1 April 2025 file monthly from the start; those that started between January 2024 and March 2025 have filed monthly since July 2025. After 24 months of activity they can switch to quarterly on request. Double-entry businesses file monthly (Art. 43 VAT Code). Freelancers with single-entry books who started before 2024 file quarterly, or monthly if they opt for it. Returns are due by the last working day of the month after the period ends."
   - question: "Does the €10,000 OSS threshold apply to all services to EU consumers?"
     answer: "No. It applies to TBE services — telecommunications, broadcasting and electronically supplied services — plus intra-EU distance sales of goods. Ordinary live services to EU consumers carry Greek VAT regardless of volume."
 ---
@@ -83,25 +83,25 @@ The dividing line is **automation, not the internet**. A live Zoom session is an
 Greece changed its filing rules in 2025, and it matters most for exactly the people reading this:
 
 - **Single-entry businesses that started activity on or after 1 April 2025** file VAT returns **monthly** from the start ([AADE decision A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Those that started between 1 January 2024 and 31 March 2025 have also filed monthly, since the July 2025 period. Once 24 months have passed since commencement, they can switch to quarterly on request. Double-entry businesses file monthly anyway ([VAT Code art. 43, Law 5144/2024](https://www.taxheaven.gr/law/5144/2024/arthro/43)).
-- **Established freelancers with single-entry books** (started before 2024) file **quarterly**, due the last working day of the month following the quarter.
+- **Established freelancers with single-entry books** (started before 2024) file **quarterly**, due the last working day of the month following the quarter, unless they opt for monthly returns.
 
 If you're registering as a freelancer now, plan for monthly VAT returns from day one — plus monthly recapitulative statements if you have EU business clients. That's a heavier cadence than most people expect, and the main reason DIY bookkeeping breaks down within months.
 
-A late VAT return is fined even when it shows nothing to pay: **€100** per return. If tax is due, the fine is **€250** with simple books and **€500** with double-entry books (Article 53, Law 5104/2024).
+A late VAT return is fined even when it shows nothing to pay or a credit: **€100** per return, with simple or double-entry books. If tax is due, the fine is **€250** with simple books and **€500** with double-entry books (Article 53, Law 5104/2024, as amended by [Article 37 of Law 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37), which applies retroactively to late returns from 19 April 2024).
 
 ### What about the small business VAT exemption?
 
 Freelancers whose Greek turnover stays at or under **€10,000** in both the current and the previous year can opt for the [small business exemption](/guides/vat-small-business-exemption-greece/) ([Art. 44a of the VAT Code](https://www.taxheaven.gr/law/5144/2024/arthro/44%CE%B1), AADE decision A.1011/2026): no Greek VAT on your domestic invoices, but also no deduction of VAT on your own costs. New businesses choose it in their registration declaration; existing ones apply through "My Requests" in myAADE, and it applies from approval. Cross the limit during the year and you move to the normal VAT regime immediately, starting with the invoice that takes you over it. Whether it pays off depends on your client mix and costs, so check it before you register.
 
-## E-invoicing: what changes in November 2026
+## E-invoicing: mandatory since November 2026
 
 Greece has made e-invoicing mandatory on top of myDATA — and the two are not the same thing. myDATA is the reporting layer (your invoice data reaches AADE); the e-invoicing mandate is about **how the invoice is issued**: through a certified e-invoicing provider or AADE's free tools (timologio or myDATAapp).
 
-The rollout is phased: businesses with revenue above €1 million came first on March 2, 2026, and all other businesses — freelancers included — must comply from **November 2, 2026** (originally October 1, 2026, then postponed by [AADE decision A.1197/2026](https://www.taxheaven.gr/circulars/55463/a-1197-2026)). A transition period runs until January 31, 2027, but only for businesses that declared their invoicing method in time. From February 1, 2027, invoices in scope can only be issued through the approved channels. The mandate covers B2B invoices to Greek businesses and invoices to non-EU businesses; invoices to the Greek public sector have had to be e-invoices since September 1, 2025. For invoices to EU-based businesses, e-invoicing remains optional. If you're setting up now, choose a compliant invoicing channel from the start — one migration you can simply skip. For a plain-English explanation, see our guide on [e-invoicing in Greece](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece).
+The rollout is phased: businesses with revenue above €1 million came first on March 2, 2026, and all other businesses — freelancers included — since **November 2, 2026** (originally October 1, 2026, then postponed by [AADE decision A.1197/2026](https://www.taxheaven.gr/circulars/55463/a-1197-2026)). A transition period runs until January 31, 2027, but only for businesses that declared their invoicing method in time. From February 1, 2027, invoices in scope can only be issued through the approved channels. The mandate covers B2B invoices to Greek businesses and invoices to non-EU businesses; invoices to the Greek public sector have had to be e-invoices since September 1, 2025. Invoices to EU-based businesses and to private customers are not covered (they still go to myDATA). If you're setting up now, choose a compliant invoicing channel from the start. Details in our guide on [e-invoicing in Greece](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece).
 
 ## What we charge at taxomade
 
-Ongoing bookkeeping for freelancers is **from €89 per month** (all-in, depending on volume), and cross-border invoicing is exactly what it's built for: myDATA transmission, VAT returns (monthly or quarterly), VIES registration and recapitulative statements, and your annual income tax return — we prepare and file all of it, in English, German, Spanish or Greek.
+Ongoing bookkeeping for freelancers is **from €89/month**, and cross-border invoicing is exactly what it's built for: myDATA transmission, VAT returns (monthly or quarterly), VIES registration and recapitulative statements, and your annual income tax return — we prepare and file all of it, in English, German, Spanish or Greek.
 
 If you're setting up now, or your current accountant hasn't mentioned half the obligations on this page, see what's included in our [ongoing bookkeeping service](/greece/ongoing-bookkeeping/) or [send us a message](https://wa.me/491743426818) for a free check.
 
@@ -127,10 +127,10 @@ A monthly report listing your EU business clients, their VAT numbers, and invoic
 
 ### How often do freelancers in Greece file VAT returns?
 
-Single-entry businesses that started on or after 1 April 2025 file monthly from the start; those that started between January 2024 and March 2025 have filed monthly since July 2025. After 24 months of activity they can switch to quarterly on request. Double-entry businesses file monthly (Art. 43 VAT Code). Freelancers with single-entry books who started before 2024 file quarterly. Returns are due by the last working day of the month after the period ends.
+Single-entry businesses that started on or after 1 April 2025 file monthly from the start; those that started between January 2024 and March 2025 have filed monthly since July 2025. After 24 months of activity they can switch to quarterly on request. Double-entry businesses file monthly (Art. 43 VAT Code). Freelancers with single-entry books who started before 2024 file quarterly, or monthly if they opt for it. Returns are due by the last working day of the month after the period ends.
 
 ### Does the €10,000 OSS threshold apply to all services to EU consumers?
 
 No. It applies to TBE services — telecommunications, broadcasting and electronically supplied services — plus intra-EU distance sales of goods. Ordinary live services to EU consumers carry Greek VAT regardless of volume.
 
-*Rules as of November 2026 (sources: EU VAT Directive art. 44, 45, 58, 59a, 59c and 196; VAT Code (Law 5144/2024) art. 18, 43 and 44a; A.1049/2025; A.1011/2026; A.1222/2020; A.1197/2026; Art. 53 Law 5104/2024).*
+*Rules as of December 2026 (sources: EU VAT Directive art. 44, 45, 58, 59a, 59c and 196; VAT Code (Law 5144/2024) art. 18, 43 and 44a; A.1049/2025; A.1011/2026; A.1222/2020; A.1197/2026; Art. 53 Law 5104/2024, as amended by art. 37 Law 5301/2026).*
