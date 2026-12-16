@@ -39,13 +39,13 @@ En la práctica, la AADE conoce tus ingresos facturados antes de que declares na
 
 **Tus gastos.** Tus proveedores comunican las facturas que *te* emiten. Aparecen en tu cuenta de myDATA y hay que **clasificarlas**: qué tipo de gasto es y cómo cuenta para el IVA y la renta. Normalmente lo hace tu contable dentro de la [contabilidad mensual](/es/contabilidad-grecia/).
 
-Si un proveedor griego no comunicó una factura, o lo hizo por menos de su importe real, la obligación pasa a ti: comunicas la omisión antes del plazo de la declaración de IVA de ese periodo.
+Si un proveedor griego no comunicó una factura, o lo hizo por menos de su importe real, la obligación pasa a ti: comunicas la omisión antes del plazo de la declaración de IVA de ese periodo ([A.1138/2020, art. 5](https://www.taxheaven.gr/news/66026/mydata-oi-allages-apo-112024-kai-oi-xronoi-diabibashs-poy-isxyoyn)).
 
 ## Cómo llegan las facturas a myDATA
 
 1. **Proveedor certificado de facturación electrónica**, una empresa privada autorizada por la AADE.
 2. **Software contable o ERP** conectado a myDATA.
-3. **timologio** (web) o **myDATAapp** (móvil), gratuitas, de la AADE. Para pocas facturas al mes suele bastar ([guía de timologio](/guides/free-invoicing-greece-aade-timologio/), en inglés).
+3. **timologio** (web) o **myDATAapp** (app móvil), gratuitas, de la AADE. Para pocas facturas al mes suele bastar ([guía de timologio](/guides/free-invoicing-greece-aade-timologio/), en inglés).
 4. **El formulario especial de registro** de la web de myDATA, solo para pequeñas empresas ([AADE](https://www.aade.gr/epiheiriseis/mydata-ilektronika-biblia-aade/mydata/eidiki-forma-katahorisis-diabibasi-parastatikon)): con contabilidad simplificada, hasta 50.000 € de facturación o hasta 50 facturas de venta el año anterior; con partida doble, hasta 50 facturas de venta. Para las facturas sujetas a factura electrónica solo vale durante la transición, y desde el 1 de febrero de 2027 ya no.
 5. **Cajas registradoras** en el comercio minorista.
 
@@ -62,13 +62,13 @@ Según la A.1138/2020 vigente ([resumen de taxheaven](https://www.taxheaven.gr/n
 | Facturas por proveedor, timologio o ERP | En tiempo real, al emitirlas |
 | Facturas por el formulario especial | Hasta el día siguiente a la emisión |
 | Clasificación de facturas de gastos de proveedores griegos | Hasta el plazo de la declaración de IVA del periodo (art. 6) |
-| Omisión de un proveedor, comunicada por ti | Antes del plazo de la declaración de IVA |
+| Omisión de un proveedor, comunicada por ti | Antes del plazo de la declaración de IVA (art. 5) |
 | Nóminas | Con la declaración de retenciones |
 | Amortizaciones y ajustes de cierre | Con la declaración de la renta |
 
 </div>
 
-myDATA va al ritmo de tus declaraciones de IVA. Si te das de alta ahora como autónomo, declaras el IVA **cada mes**; pasar a declarar cada trimestre solo es posible a petición propia tras 24 meses de actividad ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Una declaración de IVA presentada tarde cuesta **100 €** aunque no haya nada que pagar, y **250 €** (contabilidad simplificada) o **500 €** (partida doble) si hay IVA a pagar ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), modificado por el [art. 37 de la Ley 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). Todas las fechas: [calendario fiscal griego](/guides/greek-tax-deadlines-calendar-2026/) (en inglés).
+myDATA va al ritmo de tus declaraciones de IVA. Si te das de alta ahora como autónomo, declaras el IVA **cada mes**; pasar a declarar cada trimestre solo es posible a petición propia tras 24 meses de actividad ([decisión de la AADE A.1049/2025](https://www.taxheaven.gr/circulars/50029/a-1049-2025)). Una declaración de IVA presentada tarde cuesta **100 €** aunque no haya nada que pagar, y **250 €** (contabilidad simplificada) o **500 €** (partida doble) si hay IVA a pagar ([art. 53 de la Ley 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53), modificado por el [art. 37 de la Ley 5301/2026](https://www.taxheaven.gr/law/5301/2026/arthro/37)). Detalles en [IVA en Grecia para autónomos con clientes extranjeros](/es/guias/iva-grecia-autonomos-clientes-extranjeros/#con-qué-frecuencia-declaras-el-iva). Todas las fechas: [calendario fiscal griego](/guides/greek-tax-deadlines-calendar-2026/) (en inglés).
 
 ## Factura electrónica (B2B) en Grecia
 
@@ -99,7 +99,7 @@ myDATA es donde terminan los datos; la factura electrónica regula **cómo** se 
 Tienes dos opciones: **timologio o myDATAapp**, gratuitas y pensadas para autónomos, o **un proveedor certificado** inscrito en el registro de la AADE, al que a menudo puedes conectar tu software contable. El software contable por sí solo no es un canal autorizado.
 
 - **Solo timologio o myDATAapp desde el 2 de noviembre:** no hace falta declaración.
-- **Proveedor certificado:** el proveedor presenta en myAADE una declaración de inicio en los 10 días siguientes al inicio del contrato y tú la aceptas (sin respuesta en 10 días, se da por aceptada).
+- **Proveedor certificado:** el proveedor presenta en myAADE una declaración de inicio en los 10 días siguientes al inicio del contrato y tú la aceptas (sin respuesta en 10 días, se da por aceptada). Si el proveedor no la presenta a tiempo, la presentas tú en los 10 días siguientes.
 - **Para usar la transición:** necesitas esa declaración del proveedor o una declaración de uso de timologio, presentada a tiempo y con fecha de inicio no posterior al 2 de noviembre de 2026.
 
 La A.1197/2026 solo dice "en plazo"; la regla de fondo son 10 días desde el inicio (A.1112/2025, A.1129/2025), así que se entiende en general que el límite fue el **12 de noviembre de 2026** ([cronología de taxheaven](https://www.taxheaven.gr/news/74429/hlektronikh-timologhsh-b-periodos-analytiko-xronodiagramma-paradeigmata-erwthseis-kai-prostima)). Sin declaración a tiempo no hay transición.
@@ -114,21 +114,27 @@ Una factura que debía emitirse electrónicamente y no se emitió así cuenta co
 
 Una sola factura emitida por el canal equivocado puede salir más cara que un sistema correcto, sobre todo con herramientas gratuitas de la AADE.
 
+### Qué hacer ahora
+
+1. **Revisa tus clientes.** Con un solo cliente empresarial griego o de fuera de la UE ya estás incluido.
+2. **Elige un canal.** timologio para pocas facturas; un proveedor certificado para más volumen o si quieres conectar tu software.
+3. **Comprueba tu declaración.** Si se presentó a tiempo con inicio no posterior al 2 de noviembre de 2026, la transición se aplica hasta el 31 de enero de 2027: úsala para probar tu sistema. Si no, cada factura incluida ya tiene que pasar por un proveedor, timologio o myDATAapp.
+
 ## Errores frecuentes
 
 **Facturas que nunca llegaron.** Un PDF hecho a mano o un software que no está conectado. Según el [artículo 16(2)](https://www.taxheaven.gr/law/5104/2024/arthro/16), la AADE no puede fijar tus ingresos por debajo de lo que muestra myDATA, y los gastos cuyos documentos no se transmitieron no son deducibles.
 
-**Descuadres.** Facturas anuladas en papel pero no en myDATA, rectificativas emitidas como facturas nuevas, transmisiones duplicadas: diferencias que la AADE ve.
+**Descuadres.** Facturas anuladas en papel pero no en myDATA, notas de crédito emitidas como facturas nuevas, transmisiones duplicadas: diferencias que la AADE ve.
 
-**Clientes de la UE mal tratados.** La factura va sin IVA griego por la inversión del sujeto pasivo, pero en myDATA necesita la categoría de exención correcta y, normalmente, la declaración recapitulativa.
+**IVA mal aplicado a clientes de la UE.** La factura va sin IVA griego por la inversión del sujeto pasivo, pero en myDATA necesita la categoría de exención correcta y, normalmente, la declaración recapitulativa.
 
-Las facturas emitidas pero no transmitidas tienen su propia multa ([art. 58 del Código de Procedimiento Tributario](https://www.taxheaven.gr/law/5104/2024/arthro/58)): 10 % del valor neto de cada una, con un máximo de 250 € al día. Solo se aplicará desde la fecha que fije el ministro de Finanzas, y a diciembre de 2026 no nos consta esa decisión.
+Las facturas emitidas pero no transmitidas tienen su propia multa ([art. 58 del Código de Procedimiento Tributario](https://www.taxheaven.gr/law/5104/2024/arthro/58)): 10 % del valor neto de cada una, con un máximo de 250 € al día, y la mitad si los datos llegan tarde. Si faltan las nóminas, las amortizaciones o los ajustes de cierre, son 250 € (contabilidad simplificada) o 500 € (partida doble) por año e infracción. Estas multas solo se aplicarán desde la fecha que fije el ministro de Finanzas, y a diciembre de 2026 no nos consta esa decisión.
 
 ## Tenerlo bajo control
 
 Con el sistema bien montado, myDATA da poco trabajo: un canal de facturación que lo transmite todo, un contable que clasifica los gastos antes de cada declaración de IVA y una revisión periódica de que myDATA cuadra con tus libros. Si tu contable actual no lo hace, [cambiar lleva alrededor de una semana](/guides/switching-accountants-greece/) (en inglés).
 
-La [contabilidad mensual](/es/contabilidad-grecia/) de taxomade cuesta **desde 89 €/mes**, todo incluido: te dejamos en un canal de facturación electrónica que cumple la norma, preparamos y presentamos las declaraciones necesarias, clasificamos tus gastos, preparamos y presentamos tus declaraciones de IVA y la anual, y comprobamos que myDATA cuadra con tus libros. Escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis. Más contexto en [impuestos para autónomos en Grecia](/es/guias/impuestos-autonomos-grecia-2026/) y [cuánto cuesta un contable en Grecia](/es/guias/cuanto-cuesta-un-contable-en-grecia/).
+La [contabilidad mensual](/es/contabilidad-grecia/) de taxomade cuesta **desde 89 €/mes**, todo incluido: te configuramos un canal de facturación electrónica que cumple la norma, preparamos y presentamos las declaraciones necesarias, clasificamos tus gastos, preparamos y presentamos tus declaraciones de IVA y la anual, y comprobamos que myDATA cuadra con tus libros. Escríbenos por [WhatsApp](https://wa.me/491743426818) o desde el [formulario de contacto](/es/contabilidad-grecia/#contact-form) y revisamos tu situación gratis. Más contexto en [impuestos para autónomos en Grecia](/es/guias/impuestos-autonomos-grecia-2026/) y [cuánto cuesta un contable en Grecia](/es/guias/cuanto-cuesta-un-contable-en-grecia/).
 
 ## Preguntas frecuentes
 

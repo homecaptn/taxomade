@@ -17,7 +17,7 @@ faq:
     answer: "Para autónomos y empresas, sí: los honorarios del contable son un gasto de la actividad según el art. 22 del Código del Impuesto sobre la Renta (Ley 4172/2013) y reducen la base imponible, siempre que estén facturados y contabilizados. Los honorarios por la declaración de la renta de un particular no son deducibles."
 ---
 
-Si eres autónomo, trabajas en remoto o tienes un pequeño negocio en Grecia, el contable no es opcional. Cada factura tiene que enviarse a myDATA. Desde el 2 de noviembre de 2026, la [factura electrónica entre empresas](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece) (en inglés) es obligatoria también para los pequeños negocios. A eso se suman las declaraciones de IVA y la [declaración anual de la renta](/guides/freelancer-taxes-greece-2026/) (en inglés). El sistema griego da por hecho que las presenta un profesional. Aquí tienes lo que cuesta en 2026 y lo que recibes a cambio.
+Si eres autónomo, trabajas en remoto o tienes un pequeño negocio en Grecia, el contable no es opcional. Cada factura tiene que enviarse a myDATA. Desde el 2 de noviembre de 2026, la [factura electrónica entre empresas](/es/guias/mydata-factura-electronica-grecia/#factura-electrónica-b2b-en-grecia) es obligatoria también para los pequeños negocios. A eso se suman las declaraciones de IVA y la [declaración anual de la renta](/guides/freelancer-taxes-greece-2026/) (en inglés). El sistema griego da por hecho que las presenta un profesional. Aquí tienes lo que cuesta en 2026 y lo que recibes a cambio.
 
 ## La respuesta corta
 
