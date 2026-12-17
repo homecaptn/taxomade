@@ -33,24 +33,24 @@ Si trabajas para tus propios clientes y trasladas tu residencia fiscal a Grecia,
 
 ## El alta en tres pasos
 
-Puedes hacerlo por tu cuenta, pero la mayoría de los recién llegados deja el primer alta en manos de un contable.
+Puedes hacerlo por tu cuenta, pero la mayoría de los recién llegados deja el alta inicial en manos de un contable.
 
 1. **AFM (número fiscal):** es tu número básico en Grecia y se solicita en línea a través de myAADE. El acceso a TAXISnet (las credenciales del portal tributario) se activa aparte. Más en [el número fiscal AFM en Grecia](/es/numero-fiscal-afm-grecia/).
-2. **Inicio de actividad (έναρξη εργασιών):** declaras tu actividad ante la administración tributaria (AADE) y eliges tus códigos de actividad (KAD), por ejemplo para desarrollo de software, consultoría o marketing. La inscripción en el registro mercantil (GEMI) solo hace falta si tu actividad se considera comercial; la mayoría de las actividades profesionales no la necesitan. Para desarrolladores: [impuestos para freelancers de IT](/guides/it-freelancer-developer-taxes-greece/) (en inglés).
-3. **AMKA y EFKA:** el AMKA es tu número de seguridad social. Tras el inicio de actividad, te inscribes en el EFKA, el organismo de seguridad social, **a más tardar el día 10 del mes siguiente**. Si se te pasa, el EFKA te inscribe de oficio, normalmente en la categoría 1. La categoría reducida solo se concede si la solicitas y dura cinco años desde el inicio de tu actividad, así que solicitarla tarde la acorta.
+2. **Inicio de actividad (έναρξη εργασιών):** declaras tu actividad ante la administración tributaria (AADE) y eliges tus códigos de actividad (KAD), por ejemplo para desarrollo de software, consultoría o marketing. La inscripción en el registro mercantil (GEMI) solo hace falta si tu actividad se considera comercial; la mayoría de las actividades profesionales no la necesitan. Si eres desarrollador, consulta [impuestos para freelancers de IT](/guides/it-freelancer-developer-taxes-greece/) (en inglés).
+3. **AMKA y EFKA:** el AMKA es tu número de seguridad social. Tras el inicio de actividad, te inscribes en el EFKA, el organismo de seguridad social, **a más tardar el día 10 del mes siguiente**. Si se te pasa, el EFKA te inscribe de oficio, normalmente en la categoría 1. La categoría reducida solo se concede si la solicitas y dura cinco años desde el inicio de tu actividad: si la pides tarde, la disfrutas menos tiempo.
 
 ## Gastos mensuales: las cotizaciones al EFKA
 
 Las cotizaciones al EFKA no son un porcentaje de tus ingresos: eliges una categoría con un importe fijo.
 
 - **Categorías ordinarias:** en 2026 la más baja cuesta **250,77 € al mes**, más 10 € de cotización por desempleo para la mayoría de los autónomos.
-- **Categoría reducida para nuevos autónomos:** durante tus cinco primeros años asegurado como autónomo puedes solicitar una categoría de **150,46 € al mes** (2026). Con los 10 € de desempleo, son **unos 160 €**. Cuenta desde tu primer seguro como autónomo, no por cada negocio.
+- **Categoría reducida para nuevos autónomos:** durante tus cinco primeros años asegurado como autónomo puedes solicitar una categoría de **150,46 € al mes** (2026). Con los 10 € de desempleo, son **unos 160 €**. Los cinco años cuentan desde tu primera afiliación como autónomo, no por cada negocio.
 
 Las cotizaciones se pagan cada mes con un código de pago RF, hasta el último día hábil del mes siguiente; una cuenta bancaria griega lo facilita. Más en [EFKA para autónomos](/es/guias/efka-grecia-cotizaciones-autonomos/).
 
 ## Facturación y myDATA
 
-Grecia comunica cada factura por vía electrónica a **myDATA**, los libros digitales de la administración tributaria. No basta con enviar un documento de Word (ver [myDATA y factura electrónica en Grecia](/es/guias/mydata-factura-electronica-grecia/)).
+En Grecia, cada factura se comunica por vía electrónica a **myDATA**, los libros digitales de la administración tributaria. No basta con enviarle al cliente un documento de Word (ver [myDATA y factura electrónica en Grecia](/es/guias/mydata-factura-electronica-grecia/)).
 
 - **Factura electrónica:** desde el 2 de noviembre de 2026, las facturas a empresas griegas y a empresas de fuera de la UE tienen que emitirse a través de un proveedor autorizado por la AADE o con las herramientas gratuitas de la AADE (timologio o myDATAapp). Las facturas a clientes empresariales de otros países de la UE todavía no están incluidas. El periodo transitorio hasta el 31 de enero de 2027 solo vale para quienes comunicaron a tiempo su método de facturación. Más en [la factura electrónica B2B](/es/guias/mydata-factura-electronica-grecia/#factura-electrónica-b2b-en-grecia).
 - **timologio:** la herramienta en línea gratuita de la AADE emite facturas que se sincronizan solas con myDATA; ver [la guía de timologio](/guides/free-invoicing-greece-aade-timologio/) (en inglés). Muchos autónomos prefieren, por comodidad, un programa de facturación de pago.
@@ -74,7 +74,7 @@ Los menores de 30 años y los padres y madres tienen tipos más bajos. Los detal
 
 Si no fuiste residente fiscal en Grecia en 5 de los últimos 6 años, puedes acogerte al [régimen del artículo 5C](/es/guias/reduccion-50-por-ciento-grecia-articulo-5c/): el 50 % de los ingresos de la actividad registrada queda exento del impuesto sobre la renta. Los titulares del visado de nómada digital no pueden acogerse.
 
-Además del impuesto, cuenta con el **pago a cuenta del 55 %** del impuesto del año siguiente. En tu primer año con ingresos de actividad se reduce a la mitad, y la Ley 5355/2026 (art. 12) lo baja al 50 % a partir de la declaración del ejercicio 2027, que se presenta en 2028. Desde tu cuarto año puede aplicarse además la renta mínima presunta. Las personas físicas ya no pagan la cuota anual de actividad (τέλος επιτηδεύματος).
+Además del impuesto, ten en cuenta el **pago a cuenta del 55 %** del impuesto del año siguiente. En tu primer año con ingresos de actividad se reduce a la mitad, y la Ley 5355/2026 (art. 12) lo baja al 50 % a partir de la declaración del ejercicio 2027, que se presenta en 2028. Desde tu cuarto año puede aplicarse además la renta mínima presunta. Las personas físicas ya no pagan la cuota anual de actividad (τέλος επιτηδεύματος).
 
 ## Tu calendario del año
 
@@ -101,7 +101,7 @@ Se imponen de forma automática y sin aviso previo ([art. 53 de la Ley 5104/2024
 
 Muchos extranjeros leen sobre el 5 % de impuesto sobre dividendos y piensan en abrir una sociedad (IKE). **Ese 5 % grava los beneficios que reparte la sociedad, después del 22 % del impuesto de sociedades, y no tiene nada que ver con los ingresos de un empresario individual.**
 
-Una IKE tiene además gastos fijos más altos: contabilidad por partida doble, declaraciones de IVA mensuales y, según dónde esté su local, la cuota anual de actividad. Con la Ley 5355/2026, desde el ejercicio 2026 ya no la pagan las sociedades con local fuera del Ática o en sus islas; en el resto del Ática se paga la mitad en 2027, y desde el ejercicio 2028 queda suprimida. Según nuestra experiencia, la contabilidad de una IKE cuesta aproximadamente el doble que la de un empresario individual. Para la mayoría, la empresa individual, con el 5C cuando es posible, sale más sencilla y más barata. Más en [cómo abrir una IKE en Grecia](/guides/ike-greece-setup-annual-costs/) (en inglés).
+Una IKE tiene además gastos fijos más altos: contabilidad por partida doble, declaraciones de IVA mensuales y, según dónde esté su local, la cuota anual de actividad. Con la Ley 5355/2026, desde el ejercicio 2026 ya no la pagan las sociedades con local fuera del Ática o en sus islas; en el resto del Ática se paga la mitad en el ejercicio 2027, y desde el ejercicio 2028 queda suprimida. Según nuestra experiencia, la contabilidad de una IKE cuesta aproximadamente el doble que la de un empresario individual. Para la mayoría, la empresa individual, con el 5C cuando es posible, sale más sencilla y más barata. Más en [cómo abrir una IKE en Grecia](/guides/ike-greece-setup-annual-costs/) (en inglés).
 
 ## Cómo te ayudamos con el alta
 
