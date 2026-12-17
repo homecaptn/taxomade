@@ -2,7 +2,7 @@
 title: "Greece Digital Nomad Visa 2026: Requirements and Fees"
 description: "Greece Digital Nomad Visa in 2026: the €3,500 income rule, consulate-only applications, documents, fees, renewal and why the DNV excludes Article 5C."
 pubDate: 2026-03-31
-updatedDate: 2026-12-01
+updatedDate: 2026-12-17
 category: "dnv"
 image: "/images/guides/dnv_guide_hero.png"
 faq:
@@ -29,7 +29,7 @@ The **Greece Digital Nomad Visa (DNV)** lets non-EU/EEA and non-Swiss citizens l
 - **Who:** non-EU/EEA/Swiss citizens working for employers or clients outside Greece.
 - **Income:** at least €3,500 a month net (employees and freelancers), +20% for a spouse, +15% per child.
 - **Process:** apply at a Greek consulate before travelling (Law 5275/2026), then apply in Greece for a two-year, renewable residence permit (type Z.1).
-- **Fees:** €75 visa fee and €1,000 permit fee, plus consular and card charges.
+- **Fees:** €75 visa fee and €1,000 permit fee (€150 per adult family member), plus consular and card charges.
 - **Tax:** after more than 183 days you are usually Greek tax resident and file a Greek return on worldwide income.
 - **No 5C:** DNV holders cannot use the 50% tax break.
 
@@ -67,14 +67,14 @@ The main documents are:
 
 ## Validity, timelines and fees
 
-**Validity.** The Type-D visa is valid for up to 12 months. The residence permit for digital nomads (type Z.1) is valid for **two years** and can be renewed for further two-year periods. File the renewal before the permit expires: under Law 5275/2026 a late renewal is still accepted up to three months after expiry, but with a €100 fine for each month of delay. After five years of legal residence, longer-term residence statuses can become available.
+**Validity.** The Type-D visa is valid for up to 12 months. The residence permit for digital nomads (type Z.1) is valid for **two years** and can be renewed as long as you still meet the conditions; official guidance describes two-year renewals, but confirm the term that applies when you renew. File the renewal before the permit expires: under Law 5275/2026 a late renewal is still accepted up to three months after expiry, but with a €100 fine for each month of delay. The DNV does not by itself give you a right to permanent residence or Greek citizenship; any later change of status is assessed separately, under its own conditions.
 
 **Timelines.** The consulate must respond within 10 days of a complete application; in practice, allow about a month. There is no fixed legal deadline for the permit decision; it typically takes several weeks to a few months.
 
 **Fees.**
 
 - Visa fee: **€75**, plus consular administrative charges that vary by consulate.
-- Residence permit fee: **€1,000** per applicant, plus a small fee for the electronic residence card.
+- Residence permit fee: **€1,000** for the main applicant and **€150** for each accompanying adult family member (minor children are generally exempt), plus **€16** per electronic residence card for everyone, children included.
 
 ## What the DNV means for your taxes
 
@@ -136,4 +136,4 @@ No. The DNV does not allow work for Greek employers or clients or business activ
 
 As a resident digital nomad you file a Greek return every year, and your foreign income has to be declared correctly against the treaty with your home country. We prepare and file the Greek return and the related registrations as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/); for the visa itself, see our [Digital Nomad Visa service](/greece/digital-nomad-visa/). Send us a message for a free check.
 
-*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) arts. 12 and 68, as amended by Law 5275/2026 (ΦΕΚ Α' 17/06.02.2026); Income Tax Code arts. 4 and 5C; AADE guide on tax incentives for new tax residents).*
+*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) arts. 12, 68 and 171, as amended by Law 5275/2026 (ΦΕΚ Α' 17/06.02.2026); joint ministerial decision 95391/2024, art. 10; Income Tax Code arts. 4 and 5C; AADE guide on tax incentives for new tax residents).*

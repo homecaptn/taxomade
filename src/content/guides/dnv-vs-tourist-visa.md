@@ -2,7 +2,7 @@
 title: "Greece Digital Nomad Visa vs. Tourist Visa (2026)"
 description: "Schengen 90/180 short stay vs Greece Digital Nomad Visa: work rules, the 2026 consulate-only process, tax residency and why 5C doesn't apply."
 pubDate: 2026-05-25
-updatedDate: 2026-12-01
+updatedDate: 2026-12-17
 category: "dnv"
 image: "/images/guides/dnv_vs_tourist_hero.png"
 faq:
@@ -18,7 +18,7 @@ faq:
     answer: "No. The DNV does not allow work for Greek employers or clients or business activity in Greece, which is exactly what Article 5C requires."
 ---
 
-With Greece becoming a hub for remote workers, a common question is: *"Can't I just work from Greece on my tourist visa?"* For a short holiday, the short stay is what you have. For anything longer, the legal and tax side looks very different. This guide compares the Schengen short stay with the Greece Digital Nomad Visa (DNV).
+With Greece becoming a hub for remote workers, a common question is: *"Can't I just work from Greece on my tourist visa?"* For a holiday, a short stay is all you need. For anything longer, the legal and tax side looks very different. This guide compares the Schengen short stay with the Greece Digital Nomad Visa (DNV).
 
 ## The short answer
 
@@ -30,7 +30,7 @@ With Greece becoming a hub for remote workers, a common question is: *"Can't I j
 
 ## 1. The Schengen short stay (90/180 rule)
 
-Citizens of countries such as the US, UK, Canada and Australia need no visa for a short stay: you can spend up to **90 days within any 180-day period** in the Schengen Area. The EU's planned [ETIAS travel authorisation](https://travel-europe.europa.eu/etias_en) (€20 fee, valid three years) will add an online pre-check before travel once it starts. It is not a visa and does not change the 90-day limit; check the official site for the start date. The Entry/Exit System (EES) already records entries and exits digitally, so the 90/180 count is checked automatically.
+Citizens of countries such as the US, UK, Canada and Australia need no visa for a short stay: you can spend up to **90 days within any 180-day period** in the Schengen Area. The EU's planned [ETIAS travel authorisation](https://travel-europe.europa.eu/etias_en) (€20 fee, valid three years or until your passport expires) will add an online pre-check before travel. It is not a visa and does not change the 90-day limit. As of December 2026 it is not in operation and no start date has been announced; check the official site. The Entry/Exit System (EES) already records entries and exits digitally, so the 90/180 count is checked automatically.
 
 The limits:
 
@@ -47,7 +47,7 @@ The DNV is for non-EU citizens who want to live in Greece while working remotely
 
 What it gives you:
 
-1. **Legal residence:** a national visa valid for up to 12 months, followed by a two-year renewable residence permit (type Z.1) that you apply for in Greece before the visa expires; the permit fee is €1,000.
+1. **Legal residence:** a national visa valid for up to 12 months, followed by a two-year renewable residence permit (type Z.1) that you apply for in Greece before the visa expires. The permit fee is €1,000 for the main applicant and €150 for each accompanying adult family member (minor children are generally exempt), plus €16 per residence card.
 2. **Compliance:** your stay matches what you actually do.
 3. **Schengen travel:** time in Greece on a Greek visa or residence permit does not count against the 90/180 rule. You can still visit other Schengen states for up to 90 days in any 180-day period ([Schengen Convention, art. 21](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:42000A0922(02))).
 
@@ -98,4 +98,4 @@ No. The DNV does not allow work for Greek employers or clients or business activ
 
 The DNV solves your immigration status, not your tax bill. We prepare and file the Greek returns for DNV holders as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/); send us a message for a free check before you move.
 
-*Rules as of December 2026 (sources: [Law 5038/2023 (Migration Code) art. 20 and 68](https://www.taxheaven.gr/law/5038/2023/arthro/68), [Law 5275/2026, Government Gazette A' 17/6.2.2026](https://www.taxheaven.gr/law/5275/2026), [Schengen Convention art. 21](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:42000A0922(02)), [European Commission: ETIAS](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en), Income Tax Code art. 4 and 5C).*
+*Rules as of December 2026 (sources: [Law 5038/2023 (Migration Code) arts. 20, 68 and 171](https://www.taxheaven.gr/law/5038/2023/arthro/68), [Law 5275/2026, Government Gazette A' 17/6.2.2026](https://www.taxheaven.gr/law/5275/2026), [Schengen Convention art. 21](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:42000A0922(02)), [European Commission: ETIAS](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en), Income Tax Code art. 4 and 5C).*
