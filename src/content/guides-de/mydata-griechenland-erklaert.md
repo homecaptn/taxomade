@@ -49,7 +49,7 @@ Jede Rechnung und jede Quittung, die Sie ausstellen, muss in myDATA ankommen. Da
 - Rechnungen an Kunden außerhalb der EU, etwa in der Schweiz,
 - Quittungen an Privatkunden.
 
-Der Sitz des Kunden spielt für die Umsatzsteuer und für die E-Rechnung eine Rolle, für myDATA nicht. Wer als Entwickler nur für eine deutsche Firma arbeitet, meldet trotzdem jede Rechnung. Wie die Umsatzsteuer dabei funktioniert, steht in [Umsatzsteuer bei ausländischen Kunden](/guides/vat-freelancers-greece-foreign-clients/) (Englisch).
+Der Sitz des Kunden spielt für die Umsatzsteuer und für die E-Rechnung eine Rolle, für myDATA nicht. Wer als Entwickler nur für eine deutsche Firma arbeitet, meldet trotzdem jede Rechnung. Wie die Umsatzsteuer dabei funktioniert, steht in [Umsatzsteuer bei Kunden im Ausland](/de/ratgeber/umsatzsteuer-griechenland-auslaendische-kunden/).
 
 ### Ausgaben: die Zuordnung
 

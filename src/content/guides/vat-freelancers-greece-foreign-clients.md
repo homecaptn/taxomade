@@ -4,6 +4,7 @@ description: "Reverse charge, VIES registration, recapitulative statements and t
 pubDate: 2026-09-20
 updatedDate: 2026-12-16
 category: "bookkeeping"
+translationOf: "umsatzsteuer-griechenland-auslaendische-kunden"
 faq:
   - question: "Do I charge VAT to clients outside Greece?"
     answer: "For business clients — EU or non-EU — no Greek VAT is charged on ordinary B2B services. EU business invoices use the reverse charge and require the client's valid VAT number. For private individuals in the EU, ordinary services carry Greek VAT at 24%."

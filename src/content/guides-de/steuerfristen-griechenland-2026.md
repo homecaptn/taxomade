@@ -54,7 +54,7 @@ Auch eine verspätete Erklärung ohne Zahllast oder mit Guthaben kostet 100 €,
 
 ### Zusammenfassende Meldung (VIES)
 
-Wer Unternehmen in anderen EU-Ländern Rechnungen stellt, etwa in Deutschland oder Österreich, gibt für jeden Monat mit solchen Leistungen eine Zusammenfassende Meldung (VIES) ab. Fällig ist sie bis zum **26. des Folgemonats**, oder am nächsten Werktag, wenn der 26. ein Feiertag ist ([AADE-Entscheidung A.1222/2020](https://www.taxheaven.gr/circulars/34379/a-1222-2020), Art. 2). Wie das mit dem Reverse-Charge-Verfahren zusammenhängt, steht in [Umsatzsteuer bei ausländischen Kunden](/guides/vat-freelancers-greece-foreign-clients/) (Englisch).
+Wer Unternehmen in anderen EU-Ländern Rechnungen stellt, etwa in Deutschland oder Österreich, gibt für jeden Monat mit solchen Leistungen eine Zusammenfassende Meldung (VIES) ab. Fällig ist sie bis zum **26. des Folgemonats**, oder am nächsten Werktag, wenn der 26. ein Feiertag ist ([AADE-Entscheidung A.1222/2020](https://www.taxheaven.gr/circulars/34379/a-1222-2020), Art. 2). Wie das mit dem Reverse-Charge-Verfahren zusammenhängt, steht in [Umsatzsteuer bei Kunden im Ausland](/de/ratgeber/umsatzsteuer-griechenland-auslaendische-kunden/).
 
 ### myDATA
 
