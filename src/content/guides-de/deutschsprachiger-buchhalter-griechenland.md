@@ -2,6 +2,7 @@
 title: "Deutschsprachiger Buchhalter in Griechenland: Checkliste"
 description: "Deutschsprachiger Buchhalter in Griechenland: worauf Sie bei der Auswahl achten sollten, die wichtigsten Warnsignale und fünf Fragen vor dem Vertrag."
 pubDate: 2026-12-10
+updatedDate: 2026-12-18
 category: "bookkeeping"
 translationOf: "english-speaking-accountant-greece"
 faq:
@@ -33,7 +34,7 @@ Ihr steuerlicher Alltag in Griechenland besteht aus Fristen:
 
 - **myDATA:** Jede Rechnung wird an die Steuerbehörde übermittelt. Mehr dazu im Ratgeber [myDATA in Griechenland](/de/ratgeber/mydata-griechenland-erklaert/).
 - **Umsatzsteuererklärungen:** Wer sich mit einfacher Buchführung am oder nach dem 1. Januar 2024 selbstständig gemacht hat, gibt [monatlich ab](https://www.taxheaven.gr/circulars/50029/a-1049-2025). Erst nach 24 Monaten Tätigkeit ist auf Antrag ein Wechsel zur vierteljährlichen Abgabe möglich. Etablierte Selbstständige, die vor 2024 begonnen haben, geben meist vierteljährlich ab. Bei einem Jahresumsatz von höchstens 10.000 € kommt die [Kleinunternehmerbefreiung](https://www.taxheaven.gr/circulars/51970/a-1011-2026) infrage.
-- **EFKA:** monatliche Sozialversicherungsbeiträge, 2026 mindestens 250,77 €, für die meisten zuzüglich 10 € Arbeitslosenversicherung. Nur neue Selbstständige können in ihren ersten fünf Jahren die ermäßigte Klasse von 150,46 € beantragen. Details im Ratgeber [Selbstständig machen in Griechenland](/de/ratgeber/selbststaendig-machen-griechenland/).
+- **EFKA:** monatliche Sozialversicherungsbeiträge, 2026 mindestens 250,77 €, für die meisten zuzüglich 10 € Arbeitslosenversicherung. Nur neue Selbstständige können in ihren ersten fünf Jahren die ermäßigte Klasse von 150,46 € (ebenfalls zuzüglich 10 €) beantragen. Details im Ratgeber [Selbstständig machen in Griechenland](/de/ratgeber/selbststaendig-machen-griechenland/).
 - **Jährliche Steuererklärung:** fällig im Juli.
 
 Probleme kommen schriftlich: ein Schreiben der Steuerbehörde AADE, eine Abweichung in myDATA oder ein festes Bußgeld. Eine verspätete Umsatzsteuererklärung kostet 100 €, wenn nichts zu zahlen ist, und 250 € (einfache Buchführung) oder 500 € (doppelte Buchführung), wenn Steuer fällig ist. Eine verspätete Zusammenfassende Meldung kostet 100 € ([Art. 53 Gesetz 5104/2024](https://www.taxheaven.gr/law/5104/2024/arthro/53)). Die Bußgelder kommen automatisch und ohne Vorwarnung.
@@ -46,7 +47,7 @@ Und Deutsch ist nur ein Teil davon: Ihre Kunden schreiben vielleicht auf Englisc
 
 ### 1. Ein zugelassener Buchhalter, nicht nur ein Büro
 
-In Griechenland erteilt die Wirtschaftskammer Griechenlands (ΟΕΕ) den Berufsausweis als Buchhalter und Steuerfachmann (λογιστής-φοροτεχνικός) in [Klasse A oder Klasse B](https://mitos.gov.gr/index.php/ΔΔ:Αναγγελία_για_την_Αναβάθμιση_σε_Λογιστή_Φοροτεχνικού_Α’_Τάξης) (Gesetz 2515/1997; die früheren Klassen C und D gibt es nicht mehr). Nur ein zugelassener Buchhalter darf beruflich für andere die Bücher führen und Erklärungen einreichen. Fragen Sie nach Klasse und Nummer. Ein seriöses Büro nennt sie Ihnen sofort.
+In Griechenland erteilt die Wirtschaftskammer Griechenlands (ΟΕΕ) den Berufsausweis als Buchhalter und Steuerfachmann (λογιστής-φοροτεχνικός) in [Klasse A oder Klasse B](https://mitos.gov.gr/index.php/ΔΔ:Αναγγελία_για_την_Αναβάθμιση_σε_Λογιστή_Φοροτεχνικού_Α’_Τάξης) (Gesetz 2515/1997, geändert durch Gesetz 4152/2013; die früheren Klassen C und D gibt es nicht mehr). Nur ein zugelassener Buchhalter darf beruflich für andere die Bücher führen und Erklärungen einreichen. Fragen Sie nach Klasse und Nummer. Ein seriöses Büro nennt sie Ihnen sofort.
 
 ### 2. Schriftliche, digitale Kommunikation
 
@@ -108,4 +109,4 @@ Meist etwa eine Woche. Der neue Buchhalter übernimmt Ihre Vollmachten in myAADE
 
 Die [laufende Buchhaltung](/de/buchhaltung-griechenland/) bei taxomade kostet für Selbstständige ab 89 €/Monat. myDATA, Umsatzsteuererklärungen und die jährliche Steuererklärung sind inklusive: Wir erstellen Ihre Erklärungen und reichen sie ein, bestätigen jede Einreichung schriftlich und betreuen Sie auf Deutsch, Englisch, Spanisch oder Griechisch. Zuständig ist unsere staatlich zertifizierte griechische Buchhalterin. Für eine IKE erstellen wir Ihnen ein Angebot. Schreiben Sie uns per [WhatsApp](https://wa.me/491743426818) oder über das Kontaktformular – wir prüfen Ihre Buchhaltung kostenlos.
 
-*Stand der Regeln: Dezember 2026 (Quellen: Gesetz 2515/1997 Art. 1; Abgabenordnung (Gesetz 5104/2024) Art. 53, geändert durch Gesetz 5301/2026 Art. 37; AADE-Entscheidungen A.1049/2025, A.1011/2026, A.1140/2026 und A.1197/2026; EFKA-Rundschreiben 6/2026; Preise sind Richtwerte des Marktes).*
+*Stand der Regeln: Dezember 2026 (Quellen: Gesetz 2515/1997 Art. 1, geändert durch Gesetz 4152/2013; Abgabenordnung (Gesetz 5104/2024) Art. 53, geändert durch Gesetz 5301/2026 Art. 37; AADE-Entscheidungen A.1049/2025, A.1011/2026, A.1140/2026 und A.1197/2026; EFKA-Rundschreiben 6/2026; Preise sind Richtwerte des Marktes).*

@@ -2,7 +2,7 @@
 title: "AADE timologio: Free Invoicing for Greek Freelancers (2026)"
 description: "Invoice as a freelancer in Greece with AADE's free timologio app: myDATA, MARK, VAT codes for foreign clients and e-invoicing from 2 November 2026."
 pubDate: 2026-07-07
-updatedDate: 2026-12-02
+updatedDate: 2026-12-18
 category: "bookkeeping"
 image: "/images/guides/timologio_hero.png"
 faq:
@@ -13,7 +13,7 @@ faq:
   - question: "Can I issue invoices in English with timologio?"
     answer: "Yes. The interface is in Greek, but since the April 2026 update the invoice itself can be issued in English, with your client's details, VAT numbers and the correct exemption wording for foreign clients."
   - question: "What is a MARK number on a Greek invoice?"
-    answer: "MARK (Μοναδικός Αριθμός Καταχώρησης) is the unique registration number myDATA assigns to every transmitted invoice, printed with a QR code. It proves the invoice is registered with the Greek tax authority."
+    answer: "MARK (Μοναδικός Αριθμός Καταχώρησης) is the unique registration number myDATA assigns to every transmitted invoice. Invoices issued through timologio show it together with a QR code. It proves the invoice is registered with the Greek tax authority."
 ---
 
 When you move your freelance business to a new country, one of the first practical questions is invoicing. Do you need accounting software? Do invoices need specific tax codes? How does VAT work across borders?
@@ -22,7 +22,7 @@ In Greece, the system has gone fully digital with **myDATA**, the electronic boo
 
 ## The short answer
 
-- **Every invoice** you issue in Greece must be transmitted to myDATA and carries a MARK number and QR code.
+- **Every invoice** you issue in Greece must be transmitted to myDATA and gets a MARK number; invoices issued through timologio also carry a QR code.
 - **timologio** is AADE's free web app that does this for you. No software subscription needed.
 - **From 2 November 2026** e-invoicing is mandatory for freelancers for invoices to Greek businesses and non-EU businesses (public-sector invoices since 1 September 2025), and timologio is one of the approved channels.
 - **It only issues invoices.** VAT returns, bookkeeping and the annual return are still your accountant's job.
@@ -32,7 +32,7 @@ In Greece, the system has gone fully digital with **myDATA**, the electronic boo
 
 Greece requires every business transaction to be reported electronically to **myDATA** (My Digital Accounting and Tax Application), run by the Independent Authority for Public Revenue (AADE).
 
-As a freelancer in Greece, every invoice you issue must be transmitted to myDATA. This generates a MARK number (the unique myDATA registration number) and a QR code on your invoice, proving it is registered with the state. With timologio, transmission happens the moment you issue the invoice.
+As a freelancer in Greece, every invoice you issue must be transmitted to myDATA. This generates a MARK number (the unique myDATA registration number), proving it is registered with the state. Invoices issued through timologio or a certified e-invoicing provider also carry a QR code. With timologio, transmission happens the moment you issue the invoice.
 
 Elsewhere, freelancers often pay a monthly subscription for invoicing software. In Greece, the basic tool is free.
 
@@ -91,7 +91,7 @@ Yes. The interface is in Greek, but since the April 2026 update the invoice itse
 
 ### What is a MARK number on a Greek invoice?
 
-MARK (Μοναδικός Αριθμός Καταχώρησης) is the unique registration number myDATA assigns to every transmitted invoice, printed with a QR code. It proves the invoice is registered with the Greek tax authority.
+MARK (Μοναδικός Αριθμός Καταχώρησης) is the unique registration number myDATA assigns to every transmitted invoice. Invoices issued through timologio show it together with a QR code. It proves the invoice is registered with the Greek tax authority.
 
 ## How taxomade can help
 

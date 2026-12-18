@@ -2,7 +2,7 @@
 title: "Greece vs Cyprus vs Portugal vs Spain for Freelancers 2026"
 description: "Greece, Cyprus, Portugal and Spain compared for freelancers in 2026: income tax, social security, newcomer tax regimes, nomad visas and VAT."
 pubDate: 2026-10-21
-updatedDate: 2026-12-02
+updatedDate: 2026-12-18
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -33,7 +33,7 @@ Greece, Cyprus, Portugal and Spain all pitch themselves to remote workers. For a
 | | Greece | Cyprus | Portugal | Spain |
 |---|---|---|---|---|
 | Income tax 2026 | 9–44% | 0% to €22,000, then 20–35% | 12.2–48% (+ up to 5% solidarity surcharge) | State + regional, roughly 19% to 45–54% |
-| Social security | Fixed: €150.46 (new) or €250.77/month + €10 | 16.6% + 4% GESY | 21.4% on 70% of service income; first ~12 months free | from about €205/month (minimum per band); €80 starter rate |
+| Social security | Fixed: €150.46 (new) or €250.77/month + €10 | 16.6% + 4% GESY | 21.4% on 70% of service income; first ~12 months free | from about €206/month (minimum per band); €80 starter rate |
 | Newcomer regime for freelancers | Art. 5C: 50% exempt, 7 years | None for typical newcomers (25% only for returning ex-residents; non-dom covers passive income) | IFICI: 20%, 10 years, eligible activities only; IRS Jovem up to age 35 | Beckham law: 24%, 6 years, innovative (ENISA-approved) entrepreneurs only |
 | Nomad visa threshold | €3,500/month net | €3,500/month net | €3,680/month | ~€2,849/month |
 | VAT standard / small-business limit | 24% / €10,000 | 19% / €15,600 | 23% / €15,000 | 21% / no exemption |
@@ -44,7 +44,7 @@ Greece, Cyprus, Portugal and Spain all pitch themselves to remote workers. For a
 
 **Cyprus** raised its tax-free band with the 2026 reform. Income up to [€22,000 is taxed at 0%](https://assets.kpmg.com/content/dam/kpmg/cy/pdf/2026/cyprus-tax-reform.pdf), then 20%, 25%, 30% and 35% above €72,000.
 
-**Portugal** runs nine brackets up to 48% above €86,634, plus a solidarity surcharge of 2.5% above €80,000 and 5% above €250,000 ([State Budget 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-pt/services/tax/documents/tax-alert-oe-2026.pdf)). [Decree-Law 212/2026](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-212-2026.pdf) cut the first six rates retroactively for 2026 income, so the scale now starts at 12.2%. Most freelancers use the simplified regime, where 75% of fees for listed professional services count as taxable income ([art. 31 CIRS](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx)), subject to a documented-expenses rule. In the first year of activity this share is cut by half, and by a quarter in the second, if you have no employment income.
+**Portugal** runs nine brackets up to 48% above €86,634, plus a solidarity surcharge of 2.5% above €80,000 and 5% above €250,000 ([State Budget 2026](https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-pt/services/tax/documents/tax-alert-oe-2026.pdf)). [Decree-Law 212/2026](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-212-2026.pdf) cut the first six rates retroactively for 2026 income, so the scale now starts at 12.2%. Most freelancers use the simplified regime, where 75% of fees for listed professional services count as taxable income ([art. 31 CIRS](https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs31.aspx)), subject to a documented-expenses rule. In the first year of activity this share is cut by half, and by a quarter in the second, if you have no employment or pension income in those years.
 
 **Spain** splits income tax into a [state scale of 9.5% to 24.5%](https://sede.agenciatributaria.gob.es/Sede/en_gb/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-estatal.html) plus a regional scale. Combined rates start around 19%, and the top rate ranges from about 45% to 54% depending on the region. New autónomos can reduce their net income by 20% in the first profitable year and the year after.
 
@@ -69,7 +69,7 @@ In Portugal, €50,000 of taxable income under the simplified regime corresponds
 
 **Portugal** charges [21.4% on 70% of service income](https://sisscontent.seg-social.pt/documents/10152/113014/folha_informativa.pdf/3190c94f-2c7a-4d12-b123-94a849917ef8), roughly 15% of fees, declared quarterly. Coverage normally starts in the twelfth month of activity, so the first year is largely contribution-free.
 
-**Spain** links the monthly fee to net income. For 2026 the minimum fee per band starts at about €205 a month (31.5% of a €653.59 base) and rises with income; you can choose a higher base. New autónomos can apply for a flat €80 rate for 12 months, extendable for another 12 if net income stays below the minimum wage.
+**Spain** links the monthly fee to net income. For 2026 the minimum fee per band starts at about €206 a month (31.5% of a €653.59 base, [Order PJC/297/2026](https://boe.es/buscar/pdf/2026/BOE-A-2026-7296-consolidado.pdf)) and rises with income; you can choose a higher base. New autónomos can apply for a flat €80 rate for 12 months, extendable for another 12 if net income stays below the minimum wage.
 
 ## Newcomer tax regimes
 
@@ -77,7 +77,7 @@ Most comparisons skip the key point: the headline regimes rarely fit a standard 
 
 **Greece: Article 5C.** If you were not Greek tax resident in 5 of the previous 6 years, move from an EU/EEA country or one with a tax cooperation agreement, and start a job or business in Greece, [50% of that income is exempt](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ) for seven years. Freelancing for foreign clients qualifies. EFKA is not reduced. Digital Nomad Visa holders are excluded. See [how the 50% break works](/guides/50-percent-tax-break-article-5c/). Greece also has the [€100,000 non-dom regime](/guides/article-5c-vs-non-dom-regime/) for foreign income, which requires a €500,000 investment and can run in parallel with 5C.
 
-**Cyprus: built for employees and investors.** The [50% exemption](https://taxsummaries.pwc.com/Cyprus/Individual/Income-determination) (pay above €55,000, 17 years) and the 20% exemption (capped at €8,550, 7 years) apply to employment income. A [25% exemption](https://kpmg.com/cy/en/insights/tax-alerts/income-tax-exemption-for-repatriation-to-cyprus.html) (capped at €25,000 a year, 7 years) that does cover business profits targets returning former residents. The non-dom status exempts dividends and interest from Special Defence Contribution for 17 years, which matters for investors more than for freelancers.
+**Cyprus: built for employees and investors.** The [50% exemption](https://taxsummaries.pwc.com/Cyprus/Individual/Income-determination) (pay above €55,000, 17 years) and the 20% exemption (capped at €8,550, 7 years) apply to employment income. A [25% exemption](https://kpmg.com/cy/en/insights/tax-alerts/income-tax-exemption-for-repatriation-to-cyprus.html) (capped at €25,000 a year, 7 years) that does cover business profits targets returning former residents. The non-dom status exempts dividends and interest from Special Defence Contribution, generally for up to 17 years of residence. Since 2026 it can be [extended by up to two five-year periods](https://kpmg.com/cy/en/insights/tax-alerts/circular-2-2026-extensions-of-the-non-dom-regime.html) against a lump sum of €250,000 per period, which matters for investors more than for freelancers.
 
 **Portugal: IFICI and IRS Jovem.** Under IFICI, eligible income is taxed at 20% for ten years if you were not resident in the previous five years. It covers self-employment only when the activity is on the list: research, teaching, highly qualified roles in qualifying companies, certified startups. A typical freelance designer or developer with foreign clients does not qualify. Freelancers up to 35 can instead use IRS Jovem, which exempts a falling share of income for ten years (100% in year one, then 75%, 50% and 25%, up to an annual cap); for a young freelancer it can beat 5C. It cannot be combined with IFICI.
 
@@ -133,4 +133,4 @@ Spain, at 200% of the minimum wage, about €2,849 a month in 2026. Greece and C
 
 No. Article 5C requires a job with a Greek employer or your own business activity in Greece, and the Digital Nomad Visa forbids both. DNV holders who become Greek tax residents are taxed under the normal rules.
 
-*Rules as of December 2026 (sources: Greece: Income Tax Code arts. 5C and 69, Law 5246/2025, Law 5355/2026 art. 12, EFKA circular 6/2026, A.1049/2025, A.1197/2026; Cyprus: Income Tax Law as amended from 1.1.2026, art. 8(21B), Social Insurance maximum insurable earnings 2026; Portugal: CIRS art. 31 and 68 (Decree-Law 212/2026), CIVA art. 53; Spain: IRPF state scale, RETA 2026 contribution order, [Royal Decree 126/2026](https://www.boe.es/eli/es/rd/2026/02/18/126/con)).*
+*Rules as of December 2026 (sources: Greece: Income Tax Code arts. 5C and 69, Law 5246/2025, Law 5355/2026 art. 12, EFKA circular 6/2026, A.1049/2025, A.1197/2026; Cyprus: Income Tax Law as amended from 1.1.2026, art. 8(21B), SDC Law art. 2(3) and Tax Department Circular 2/2026, Social Insurance maximum insurable earnings 2026; Portugal: CIRS art. 31 and 68 (Decree-Law 212/2026), CIVA art. 53; Spain: IRPF state scale, RETA contributions Order PJC/297/2026, [Royal Decree 126/2026](https://www.boe.es/eli/es/rd/2026/02/18/126/con)).*
