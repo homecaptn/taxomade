@@ -250,3 +250,15 @@ h1, h2, h3 { letter-spacing: -0.02em; }
 .k-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .k-danke { background: var(--sea-tint); border-radius: var(--radius); padding: 1.4rem; margin: 1.2rem 0 2rem; }
 .k-danke .hilfe-titel { color: var(--ink); }
+
+/* PDF gegen E-Mail */
+.pdfbox { background: var(--sea-tint); border-radius: var(--radius); padding: 1.3rem 1.4rem; margin: 2rem 0; }
+.pdfbox .pdf-titel { font-weight: 700; font-size: 1.1rem; margin-bottom: .4rem; }
+.pdfform { display: grid; gap: .8rem; margin-top: .9rem; }
+.pdf-zeile { display: flex; gap: .6rem; flex-wrap: wrap; }
+.pdf-zeile input { flex: 1 1 14rem; font: inherit; padding: .7rem .8rem; border: 1px solid #cfdbe0; border-radius: 10px; background: #fff; min-width: 0; }
+.pdf-zeile input:focus { outline: 2px solid var(--sea); outline-offset: 1px; }
+.pdfform .btn { border: 0; cursor: pointer; font: inherit; font-weight: 600; margin: 0; }
+.pdfform .k-check { display: flex; gap: .6rem; align-items: flex-start; font-size: .88rem; }
+.pdf-danke { margin-top: .9rem; }
+.pdf-danke .btn { margin-left: 0; }

@@ -1,0 +1,65 @@
+---
+// PDF gegen E-Mail-Adresse. Die Adresse geht über die bestehende taxomade-Funktion an info@taxomade.com,
+// der Leser bekommt das PDF sofort zum Download und den Link zusätzlich per Bestätigungsmail.
+import { KONTAKT, SITE } from '../data/site';
+const PDF = '/downloads/afm-anmeldung-kreta.pdf';
+const autoresponse = `Hallo,
+
+hier ist Ihre Checkliste "AFM und Anmeldung auf Kreta":
+${SITE.url}${PDF}
+
+Wenn Sie Fragen haben oder das nicht allein machen wollen, antworten Sie einfach auf diese E-Mail oder schreiben Sie uns auf WhatsApp.
+
+Viele Grüße
+Leonard & Manoli
+taxomade
+info@taxomade.com`;
+---
+<div class="pdfbox">
+  <p class="pdf-titel">AFM und Anmeldung auf Kreta: die Checkliste als PDF</p>
+  <p>Zwei Seiten zum Ausdrucken. Was die Polizei wirklich verlangt, wie lange jeder Schritt bei unseren Kunden gedauert hat und wo es gehakt hat.</p>
+  <form class="pdfform" data-endpoint={KONTAKT.api} novalidate>
+    <input type="hidden" name="_autoresponse" value={autoresponse} />
+    <div class="k-hp" aria-hidden="true"><label>Bitte leer lassen <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+    <label class="k-check"><input type="checkbox" name="ok" required /> <span>Ich bin einverstanden, dass meine E-Mail-Adresse gespeichert wird, um mir das PDF zu schicken und bei Fragen zu antworten. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span></label>
+    <div class="pdf-zeile">
+      <input type="email" name="email" required autocomplete="email" placeholder="Ihre E-Mail-Adresse" aria-label="Ihre E-Mail-Adresse" />
+      <button class="btn" type="submit">PDF holen</button>
+    </div>
+    <p class="k-fehler" role="alert" hidden></p>
+  </form>
+  <div class="pdf-danke" hidden>
+    <p><strong>Danke! Hier ist Ihr PDF.</strong> Den Link schicken wir Ihnen auch per E-Mail.</p>
+    <a class="btn" href={PDF} download>PDF herunterladen</a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('form.pdfform').forEach((form) => {
+    const fehler = form.querySelector<HTMLElement>('.k-fehler')!;
+    const danke = form.nextElementSibling as HTMLElement;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const zeigen = () => { form.hidden = true; danke.hidden = false; };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      fehler.hidden = true;
+      const fd = new FormData(form);
+      if (fd.get('website')) return;
+      const email = String(fd.get('email') || '').trim();
+      if (!/^\S+@\S+\.\S+$/.test(email)) { fehler.textContent = 'Bitte geben Sie eine gültige E-Mail-Adresse an.'; fehler.hidden = false; return; }
+      if (!fd.get('ok')) { fehler.textContent = 'Bitte bestätigen Sie kurz den Datenschutz-Hinweis.'; fehler.hidden = false; return; }
+      btn.disabled = true; btn.textContent = 'Einen Moment …';
+      try {
+        await fetch(form.dataset.endpoint!, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+          name: 'PDF-Download', email,
+          origin: 'PDF AFM und Anmeldung',
+          destination: 'Kreta (PDF-Download über kreta-auswandern.de)',
+          message: 'Hat die Checkliste "AFM und Anmeldung auf Kreta" heruntergeladen.',
+          configurator_data: `Lead: PDF AFM und Anmeldung\nSeite: ${location.pathname}`,
+          _autoresponse: fd.get('_autoresponse'),
+        }) });
+      } catch { /* Download trotzdem freigeben */ }
+      zeigen();
+    });
+  });
+</script>
