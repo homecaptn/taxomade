@@ -59,7 +59,7 @@ Jeder Mitarbeiter kostet eine monatliche Gebühr für die Lohnabrechnung: Gehäl
 
 ## Buchhaltung ist nicht Ihr größter Fixkostenposten
 
-Zur Einordnung: Neben der Buchhaltung zahlen Sie als Selbstständiger jeden Monat EFKA-Beiträge, unabhängig vom Gewinn. Neue Selbstständige können in ihren ersten fünf Jahren eine ermäßigte Sonderklasse von rund 150 € im Monat beantragen (2026: 150,46 €); die niedrigste reguläre Klasse liegt bei 250,77 €. Details im Ratgeber [EFKA für Selbstständige](/guides/efka-social-security-freelancers-greece/) (Englisch). Die Buchhaltung ist also meist nicht der größte Posten, aber der, an dem Fehler am teuersten werden.
+Zur Einordnung: Neben der Buchhaltung zahlen Sie als Selbstständiger jeden Monat EFKA-Beiträge, unabhängig vom Gewinn. Neue Selbstständige können in ihren ersten fünf Jahren eine ermäßigte Sonderklasse von rund 150 € im Monat beantragen (2026: 150,46 €); die niedrigste reguläre Klasse liegt bei 250,77 €. Details im Ratgeber [EFKA für Selbstständige](/de/ratgeber/efka-sozialversicherung-selbststaendige-griechenland/). Die Buchhaltung ist also meist nicht der größte Posten, aber der, an dem Fehler am teuersten werden.
 
 ## Unsere Preise
 

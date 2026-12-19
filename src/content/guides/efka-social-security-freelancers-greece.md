@@ -4,6 +4,7 @@ description: "EFKA for freelancers in Greece in 2026: €250.77/month regular cl
 pubDate: 2026-07-14
 updatedDate: 2026-12-10
 category: "bookkeeping"
+translationOf: "efka-sozialversicherung-selbststaendige-griechenland"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
   - question: "How much is EFKA for freelancers in Greece in 2026?"

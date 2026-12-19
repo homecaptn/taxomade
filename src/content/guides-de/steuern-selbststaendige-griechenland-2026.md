@@ -76,7 +76,7 @@ Sofern Sie nicht mit einer A1-Bescheinigung (dem EU-Formular, das bestätigt, da
 
 Für die meisten Selbstständigen kommt ein Beitrag zur Arbeitslosenversicherung von 10 € im Monat hinzu. Wählen Sie keine Klasse, werden Sie in Klasse 1 eingestuft. Realistisch sind 250,77 € also für die meisten das Minimum.
 
-Die ermäßigte Sonderklasse (Art. 39 des Gesetzes 4387/2016) steht nur neuen Selbstständigen in ihren ersten fünf Jahren offen, muss beantragt werden und lässt sich nur einmal nutzen. Gezahlte Beiträge mindern Ihren betrieblichen Gewinn. Mehr dazu: [EFKA für Selbstständige](/guides/efka-social-security-freelancers-greece/) (Englisch).
+Die ermäßigte Sonderklasse (Art. 39 des Gesetzes 4387/2016) steht nur neuen Selbstständigen in ihren ersten fünf Jahren offen, muss beantragt werden und lässt sich nur einmal nutzen. Gezahlte Beiträge mindern Ihren betrieblichen Gewinn. Mehr dazu: [EFKA für Selbstständige](/de/ratgeber/efka-sozialversicherung-selbststaendige-griechenland/).
 
 ## 4. Umsatzsteuer
 

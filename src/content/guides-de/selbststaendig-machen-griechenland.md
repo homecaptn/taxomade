@@ -45,7 +45,7 @@ EFKA-Beiträge richten sich nicht nach dem Einkommen. Sie wählen eine Beitragsk
 - **Reguläre Klassen:** 2026 liegt die niedrigste bei **250,77 € im Monat**, für die meisten Selbstständigen zuzüglich 10 € Arbeitslosenversicherung.
 - **Klasse für Neueinsteiger:** In den ersten fünf Jahren Ihrer Versicherung als Selbstständiger können Sie die ermäßigte Klasse von **150,46 € im Monat** (2026) beantragen. Gezählt wird ab Ihrer ersten Versicherung als Selbstständiger, nicht je Unternehmen.
 
-Die Beiträge zahlen Sie monatlich mit einem RF-Zahlungscode, fällig bis zum letzten Werktag des Folgemonats. Mehr in [EFKA für Selbstständige](/guides/efka-social-security-freelancers-greece/) (Englisch).
+Die Beiträge zahlen Sie monatlich mit einem RF-Zahlungscode, fällig bis zum letzten Werktag des Folgemonats. Mehr in [EFKA für Selbstständige](/de/ratgeber/efka-sozialversicherung-selbststaendige-griechenland/).
 
 ## Rechnungen und myDATA
 

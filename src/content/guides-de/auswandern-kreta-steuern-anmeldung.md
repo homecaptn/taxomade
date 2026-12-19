@@ -65,7 +65,7 @@ Lohn für Arbeit auf Kreta ist in Griechenland steuerpflichtig. Wer dauerhaft vo
 Der häufigere Weg: Sie melden ein Einzelunternehmen an und stellen Ihren Kunden Rechnungen, auch dem früheren Arbeitgeber.
 
 - **Geschäftsbeginn beim Finanzamt** mit Tätigkeitscodes (KAD). Ins Unternehmensregister GEMI müssen nur gewerbliche Tätigkeiten, die meisten freien Berufe nicht.
-- **EFKA:** Neue Selbstständige können fünf Jahre lang die ermäßigte Klasse wählen, 2026 **150,46 € im Monat** plus 10 € Arbeitslosenversicherung. Ohne Antrag gilt Klasse 1 mit 250,77 €. Siehe [EFKA für Selbstständige](/guides/efka-social-security-freelancers-greece/) (Englisch).
+- **EFKA:** Neue Selbstständige können fünf Jahre lang die ermäßigte Klasse wählen, 2026 **150,46 € im Monat** plus 10 € Arbeitslosenversicherung. Ohne Antrag gilt Klasse 1 mit 250,77 €. Siehe [EFKA für Selbstständige](/de/ratgeber/efka-sozialversicherung-selbststaendige-griechenland/).
 - **myDATA:** Jede Rechnung wird an die Plattform myDATA der Steuerbehörde gemeldet. Fehler und Verspätungen werden automatisch bestraft, ohne Vorwarnung.
 - **Umsatzsteuer:** Regelsatz 24 %, auch auf Kreta (ermäßigte Inselsätze gelten nur für einige Inseln der Ostägäis). Mit einfacher Buchführung geben Sie grundsätzlich vierteljährlich ab ([Art. 38 Umsatzsteuergesetz](https://www.taxheaven.gr/law/2859/2000/arthro/38)). Für Neugründer gilt eine Ausnahme: Wer seit dem 1. Januar 2024 angefangen hat, gibt nach [AADE-Entscheidung A.1049/2025](https://aade.gr/sites/default/files/2025-07/dt_03.07.2025.pdf) monatlich ab und kann erst 24 Monate nach Geschäftsbeginn auf vierteljährlich wechseln. Rechnungen an deutsche Unternehmen laufen im Reverse-Charge-Verfahren ohne griechische Umsatzsteuer.
 
