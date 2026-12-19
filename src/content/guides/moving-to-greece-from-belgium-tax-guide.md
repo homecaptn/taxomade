@@ -2,7 +2,7 @@
 title: "Moving to Greece from Belgium: Tax and Setup Guide (2026)"
 description: "Moving from Belgium to Greece: ending Belgian residency, the new exit tax on financial assets, the 2004 treaty, pensions, social security and Greek setup."
 pubDate: 2026-10-24
-updatedDate: 2026-12-02
+updatedDate: 2026-12-19
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -49,7 +49,7 @@ The [capital gains tax on financial assets](https://kpmg.com/be/en/insights/my-t
 
 For a move to Greece, the relief is automatic:
 
-- **Payment is deferred** for emigration to an EU/EEA state, without a guarantee.
+- **Payment is deferred** automatically for emigration to an EU/EEA state.
 - **The tax lapses** after 24 months if you have not sold the assets (or otherwise realised the gains) in that time. You confirm your tax residence and that you still hold the assets on a certificate due by the last day of the 14th and 26th month after the month of departure.
 - **You still report** the latent gains, even though nothing is paid.
 
@@ -75,9 +75,9 @@ Belgian property stays in the non-resident return; a home let to private tenants
 
 You stop your Belgian self-employed activity (enterprise counter, VAT, your social insurance fund), register as a sole trader in Greece and invoice from there.
 
-- **Belgian business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT; the Belgian small-business exemption no longer applies ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
-- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA, from about €150 per month for new freelancers ([EFKA guide](/guides/efka-social-security-freelancers-greece/)), not with INASTI/RSVZ. A Belgian A1 only helps for temporary postings or if you also work substantially in Belgium.
-- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Belgian clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) halved only in your first year with business income.
+- **Belgian business clients** are invoiced without VAT under the reverse charge; most services to private clients carry Greek VAT. Your Belgian small-business exemption ends with your Belgian VAT registration; your Greek sole proprietorship follows Greek VAT rules ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
+- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA: €150.46 a month (plus €10 for most freelancers) in your first five years, otherwise from €250.77 ([EFKA guide](/guides/efka-social-security-freelancers-greece/)), not with INASTI/RSVZ. A Belgian A1 only helps for temporary postings or if you also work substantially in Belgium.
+- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Belgian clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) of 55%, halved only in your first year with business income and cut to 50% from the tax year 2027 return ([Law 5355/2026](https://www.taxheaven.gr/law/5355/2026), art. 12).
 
 Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/guides/freelancer-setup-greece/), [freelancer taxes 2026](/guides/freelancer-taxes-greece-2026/).
 
@@ -85,16 +85,16 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 
 ## 6. Retirees
 
-- **Tax:** under treaty Article 18(2), pensions paid under Belgian social security legislation are taxed in Belgium. You declare them in Greece as well, and Greece credits the Belgian tax up to the Greek tax on them. Private and company pensions are taxed only in Greece.
+- **Tax:** under the treaty, Belgium keeps the right to tax pensions paid under Belgian social security legislation. You declare them in Greece as well, and Greece credits the Belgian tax up to the Greek tax on them. Private and company pensions are taxed only in Greece.
 - **Payment:** the Federal Pensions Service [pays employee, self-employed and civil service pensions abroad](https://diplomatie.belgium.be/en/belgians-abroad/your-belgian-pension-abroad). Return the yearly certificate of life on time.
 - **Health:** with only a Belgian pension, you stay insured through Belgium and [register for Greek care with form S1](https://www.caami-hziv.fgov.be/system/files/documents/europa-F.pdf) from your Belgian health insurance fund.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Belgium keeps taxing statutory pensions; that Belgian tax is credited against the 7% up to the Greek tax on that income where the treaty lets the source country tax it (or there is no treaty), and any excess is not refunded (A.1192/2026, art. 5), so on those pensions 5B rarely saves anything and mainly pays off for private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year. Supporting documents can follow by 30 November of the year you apply (A.1192/2026, art. 4). 5B cannot be combined with the non-dom regime of Article 5A. Because the treaty lets Belgium tax statutory pensions, the Belgian tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). On those pensions 5B rarely saves anything; it mainly pays off for private pensions and other foreign income ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 Child benefit is regional. In Flanders, the [Groeipakket usually ends](https://www.vlaanderen.be/vlaams-groeipakket/je-gezin-heeft-banden-buiten-vlaanderen) at the end of the month you move abroad, unless a parent keeps working in Flanders or receives a Belgian benefit; the other regions have their own funds.
 
 ## 7. Article 5C: the 50% exemption
 
-If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (an IKE does not count, nor does a salary from your Belgian BV/SRL). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B. **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
+If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (business run through an IKE is not covered, though a salary from a Greek company, even your own, falls under the employment route; a salary from your Belgian BV/SRL does not count). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B ([AADE manual, v3.0](https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf)). **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
 
 ## How we can help
 
@@ -122,4 +122,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: CIR 92 art. 2 and 3; [FPS Finance: leaving Belgium](https://finance.belgium.be/en/private-individuals/international/leaving-belgium); Law of 6 April 2026 on the capital gains tax on financial assets and its Royal Decrees; [Belgium–Greece tax treaty of 25 May 2004](https://www.aade.gr/dl_assets/dos/Greece-Belgium.pdf), Law 3407/2005; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026; Law 5355/2026 art. 12).*
+*Rules as of December 2026 (sources: CIR 92 art. 2 and 3; [FPS Finance: leaving Belgium](https://finance.belgium.be/en/private-individuals/international/leaving-belgium); Law of 6 April 2026 on the capital gains tax on financial assets and its Royal Decrees; [Belgium–Greece tax treaty of 25 May 2004](https://www.aade.gr/dl_assets/dos/Greece-Belgium.pdf), Law 3407/2005; EU Regulation 883/2004; Belgian Programme Act of July 2025 (company emigration); Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; e-EFKA circular 6/2026; Law 5355/2026 art. 12).*
