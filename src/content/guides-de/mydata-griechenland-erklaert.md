@@ -160,7 +160,7 @@ Eine einzige falsch ausgestellte Rechnung kann also mehr kosten als eine konform
 
 **Abweichungen zwischen myDATA, Büchern und Bankkonto.** Rechnungen, die auf Papier storniert wurden, aber nicht in myDATA; Gutschriften, die als neue Rechnung ausgestellt wurden; doppelte Übermittlungen. Jede davon sieht die AADE.
 
-**Falsche Behandlung ausländischer Kunden.** Eine Rechnung an ein deutsches Unternehmen enthält wegen des Reverse-Charge-Verfahrens keine griechische Umsatzsteuer, braucht in myDATA aber die richtige Befreiungskategorie und meist eine zusammenfassende Meldung (VIES). Mehr dazu in [Rechnungen an ausländische Kunden](/guides/invoicing-foreign-clients-greece/) (Englisch).
+**Falsche Behandlung ausländischer Kunden.** Eine Rechnung an ein deutsches Unternehmen enthält wegen des Reverse-Charge-Verfahrens keine griechische Umsatzsteuer, braucht in myDATA aber die richtige Befreiungskategorie und meist eine zusammenfassende Meldung (VIES). Mehr dazu in [Rechnungen an Kunden im Ausland](/de/ratgeber/rechnungen-auslaendische-kunden-griechenland/).
 
 ## Bußgelder bei myDATA
 

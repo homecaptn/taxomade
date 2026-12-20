@@ -49,7 +49,7 @@ Damit die Rechnung ohne Umsatzsteuer hält, müssen drei Dinge stimmen:
 2. **Beide Nummern stehen auf der Rechnung:** Ihre (EL + Ihre AFM) und die Ihres Kunden.
 3. **Die Rechnung enthält den Reverse-Charge-Hinweis.** Eine saubere Formulierung: *„Reverse charge – Articles 44 and 196 of Council Directive 2006/112/EC. VAT to be accounted for by the recipient.“*
 
-Die übrigen Pflichtangaben und die passenden Belegarten in myDATA stehen im Ratgeber [Rechnungen an ausländische Kunden](/guides/invoicing-foreign-clients-greece/) (Englisch).
+Die übrigen Pflichtangaben und die passenden Belegarten in myDATA stehen im Ratgeber [Rechnungen an Kunden im Ausland](/de/ratgeber/rechnungen-auslaendische-kunden-griechenland/).
 
 ## Der Schritt, den fast alle vergessen: die VIES-Registrierung
 

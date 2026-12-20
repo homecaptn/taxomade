@@ -4,6 +4,7 @@ description: "Invoicing foreign clients from Greece: mandatory fields, reverse c
 pubDate: 2026-11-13
 updatedDate: 2026-12-13
 category: "bookkeeping"
+translationOf: "rechnungen-auslaendische-kunden-griechenland"
 faq:
   - question: "What must a Greek invoice to a foreign client include?"
     answer: "Issue date, a unique sequential number, your Greek VAT number (EL + AFM) and your client's VAT or tax number, both full names and addresses, a description of the service, the service date if different, the net amount, the VAT rate and amount (or the legal reason why there is none), and the myDATA MARK once transmitted."
