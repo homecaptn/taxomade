@@ -2,14 +2,14 @@
 title: "Moving to Greece from France: Tax and Setup Guide (2026)"
 description: "Moving from France to Greece: ending French tax residency, exit tax, the 2022 tax treaty, French pensions, social security and Greek setup."
 pubDate: 2026-10-29
-updatedDate: 2026-12-02
+updatedDate: 2026-12-20
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "When does my French tax residency end if I move to Greece?"
     answer: "When you no longer meet any of the three criteria of article 4 B of the French tax code: your household or main place of stay is in France, your main professional activity is in France, or the centre of your economic interests is in France. One criterion is enough to keep you resident. If both countries claim you, the treaty decides, starting with your permanent home."
   - question: "Is there a tax treaty between France and Greece?"
-    answer: "Yes. A new convention signed in Athens on 11 May 2022 entered into force on 30 December 2023 and applies from 1 January 2024. It replaced the 1963 convention and includes a principal purpose test against treaty abuse. As of October 2026 it is in force."
+    answer: "Yes. A new convention signed in Athens on 11 May 2022 entered into force on 30 December 2023 and applies from 1 January 2024. It replaced the 1963 convention and includes a principal purpose test against treaty abuse. As of December 2026 it is in force."
   - question: "Is my French pension taxed in Greece or in France?"
     answer: "Private-sector and social security pensions, such as the state pension paid by the CNAV, are taxed only in Greece under Article 17 of the 2022 treaty. Pensions for public service, such as a former civil servant's pension, are taxed only in France, unless you are a Greek national resident in Greece without French nationality."
   - question: "Do I stay in the French social security system if I freelance from Greece?"
@@ -56,7 +56,7 @@ If you run a French SASU alone from Greece, Greece may treat it as resident beca
 
 ## 3. The 2022 tax treaty
 
-France and Greece signed a new convention in Athens on **11 May 2022**. France approved it by Law 2023-1232 and published it by [Decree 2024-16 of 9 January 2024](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000048898913/). It [entered into force on 30 December 2023](https://bofip.impots.gouv.fr/bofip/2711-PGP.html/identifiant=BOI-INT-CVB-GRC-20240911) and applies from 1 January 2024, replacing the convention of 21 August 1963. It includes a principal purpose test (Article 27) that denies treaty benefits where obtaining them was one of the principal purposes of an arrangement. As of October 2026 it is in force.
+France and Greece signed a new convention in Athens on **11 May 2022**. France approved it by Law 2023-1232 and published it by [Decree 2024-16 of 9 January 2024](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000048898913/). It [entered into force on 30 December 2023](https://bofip.impots.gouv.fr/bofip/2711-PGP.html/identifiant=BOI-INT-CVB-GRC-20240911) and applies from 1 January 2024, replacing the convention of 21 August 1963. It includes a principal purpose test (Article 27) that denies treaty benefits where obtaining them was one of the principal purposes of an arrangement. As of December 2026 it is in force.
 
 The [text of the convention](https://www.impots.gouv.fr/sites/default/files/media/10_conventions/grece/convention_franco-grecque_20220511_non_entree_en_vigueur.pdf) splits pensions in two:
 
@@ -71,7 +71,7 @@ Greece relieves double taxation under Article 21 by crediting French tax, capped
 |---|---|
 | Freelance work done from Greece | Greece, unless you have a permanent establishment in France |
 | Employment | Greece for work done from Greece; France can tax days worked in France |
-| Rent from French property | France, generally at a [minimum rate of 20%](https://www.impots.gouv.fr/sites/default/files/media/1_metier/5_international/actualite/fiches-relais/fiche_les-particularites-de-la-fiscalite-des-nr_vd_03-2026.pdf) (30% above €29,579) unless your average rate is lower; Greece credits |
+| Rent from French property | France, generally at a [minimum rate of 20%](https://www.impots.gouv.fr/sites/default/files/media/1_metier/5_international/actualite/fiches-relais/fiche_les-particularites-de-la-fiscalite-des-nr_vd_03-2026.pdf) (30% above €29,579 for 2025 income) unless your average rate is lower; Greece credits |
 | French social security (CNAV) and private-sector pensions | Greece only |
 | Public-service pensions | France only, unless you are a Greek national without French nationality |
 | French dividends | France, capped at 15% under the treaty; Greece credits only up to its own 5% dividend tax |
@@ -83,9 +83,9 @@ Greece relieves double taxation under Article 21 by crediting French tax, capped
 
 You close your micro-entreprise or entreprise individuelle, register as a sole trader in Greece and invoice from there.
 
-- **French business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT; the French franchise en base no longer applies ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
-- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA, from about €150 per month for new freelancers ([EFKA guide](/guides/efka-social-security-freelancers-greece/)). An [A1](https://www.cleiss.fr/reglements/a1.html) from the URSSAF international mobility service only covers temporary work abroad of up to 24 months, or work in several EU countries.
-- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to French clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) halved only in your first year with business income.
+- **French business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT. Your French franchise en base ends with your French business; your Greek sole proprietorship follows Greek VAT rules ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
+- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA: €150.46 a month (plus €10 for most freelancers) in your first five years, otherwise from €250.77 ([EFKA guide](/guides/efka-social-security-freelancers-greece/)). An [A1](https://www.cleiss.fr/reglements/a1.html) from the URSSAF international mobility service only covers temporary work abroad of up to 24 months, or work in several EU countries.
+- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to French clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) of 55%, halved only in your first year with business income and cut to 50% from the tax year 2027 return ([Law 5355/2026](https://www.taxheaven.gr/law/5355/2026), art. 12).
 
 Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/guides/freelancer-setup-greece/), [freelancer taxes 2026](/guides/freelancer-taxes-greece-2026/).
 
@@ -95,11 +95,11 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 
 - **Tax:** your CNAV state pension and private-sector pensions are taxed only in Greece. A civil servant's pension stays taxed only in France if you are a French national. The French tax office advises asking each pension body [which type of pension it pays](https://www.impots.gouv.fr/international-particulier/questions/comment-declarer-mes-traitements-salaires-et-pensions-et-comment) (private, social security or public) before applying the treaty.
 - **Health:** you request [form S1](https://www.cleiss.fr/particuliers/partir/retraite/ue-eee-suisse_4.html) from your basic pension fund (CNAV, CARSAT, MSA) or, for state civil and military pensions, from the Centre de gestion des retraites, ideally before you leave, and register it with EFKA for Greek care. With a French S1 and tax residence abroad, France deducts a health contribution of 3.2% on basic pensions and 4.2% on supplementary pensions (7.1% on self-employed pensions).
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Your CNAV and private-sector pensions are taxed only in Greece, so they fall fully under the 7%, with no French tax to credit. Income the treaty leaves to France alone, such as a French national's public-service pension, falls outside the 7%. Where both countries may tax, such as French rent or dividends, French tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off most for private-sector retirees ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year. Supporting documents can follow by 30 November of the year you apply ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 4). 5B cannot be combined with the non-dom regime of Article 5A. Your CNAV and private-sector pensions are taxed only in Greece, so they fall fully under the 7%, with no French tax to credit. Income the treaty leaves to France alone, such as a French national's public-service pension, falls outside the 7%. Where both countries may tax, such as French rent or dividends, French tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). 5B pays off most for private-sector retirees ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 ## 7. Article 5C: the 50% exemption
 
-If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (an IKE does not count, nor does a salary from your French SASU). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B. **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
+If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (business run through an IKE is not covered, though a salary from a Greek company, even your own, falls under the employment route; a salary from your French SASU does not count). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B ([AADE manual, v3.0](https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf)). **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
 
 ## How we can help
 
@@ -113,7 +113,7 @@ When you no longer meet any of the three criteria of article 4 B of the French t
 
 ### Is there a tax treaty between France and Greece?
 
-Yes. A new convention signed in Athens on 11 May 2022 entered into force on 30 December 2023 and applies from 1 January 2024. It replaced the 1963 convention and includes a principal purpose test against treaty abuse. As of October 2026 it is in force.
+Yes. A new convention signed in Athens on 11 May 2022 entered into force on 30 December 2023 and applies from 1 January 2024. It replaced the 1963 convention and includes a principal purpose test against treaty abuse. As of December 2026 it is in force.
 
 ### Is my French pension taxed in Greece or in France?
 
@@ -127,4 +127,4 @@ Generally no. Under EU Regulation 883/2004 you are insured where you work, so a 
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: CGI art. 4 B and 167 bis, France–Greece tax treaty 2022, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, A.1192/2026).*
+*Rules as of December 2026 (sources: CGI art. 4 B and 167 bis, France–Greece tax treaty of 11 May 2022 (arts. 4, 17, 18, 21, 27), BOI-INT-CVB-GRC-20240911, DGFiP non-resident factsheet of March 2026, CLEISS, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, AADE decisions A.1049/2025 and A.1192/2026, AADE manual on Articles 5A–5C v3.0 of 7 December 2026, e-EFKA circular 6/2026, Law 5355/2026 art. 12).*

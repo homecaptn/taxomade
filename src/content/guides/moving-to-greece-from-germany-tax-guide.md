@@ -2,7 +2,7 @@
 title: "Moving to Greece from Germany: Tax and Setup Guide (2026)"
 description: "Moving from Germany to Greece: deregistration, the year of departure, the 1966 tax treaty, social security, pensions and exit tax, plus the Greek setup."
 pubDate: 2026-10-10
-updatedDate: 2026-12-02
+updatedDate: 2026-12-20
 category: "tax"
 translationOf: "umzug-griechenland-aus-deutschland-steuern"
 faq:
@@ -15,10 +15,10 @@ faq:
   - question: "What is the German exit tax, and does it apply to me?"
     answer: "The exit tax (§6 AStG) applies if you hold at least 1% of a corporation such as a GmbH and were taxable in Germany for at least 7 of the last 12 years. When you leave, Germany taxes the gain on your shares as if you had sold them. Until 2021, moves within the EU got an indefinite interest-free deferral; for departures since 2022 the tax is due, and you can apply to pay in seven annual instalments, usually against security."
   - question: "Can I use the Greek 50% tax break (Article 5C) when moving from Germany?"
-    answer: "Yes, if you were not Greek tax resident in five of the last six years and either register a business in Greece or take a job with a Greek employer. Germany is an EU country, so the origin condition is met. Remote employees of a purely German employer don't qualify as employees; the self-employed route is the common solution."
+    answer: "Yes, if you were not Greek tax resident in five of the last six years and either register as a sole trader in Greece or take a job with a Greek employer (or the Greek branch of a foreign company), and declare that you will stay at least two years. Germany is an EU country, so the origin condition is met. Remote employees of a purely German employer don't qualify as employees; the self-employed route is the common solution. Digital Nomad Visa holders are not eligible."
 ---
 
-Moving from Germany to Greece is one of the most common cases we see: freelancers and remote workers, founders with a GmbH, and retirees. The Greek side is the same for everyone who moves here; what differs by country is the exit. This guide covers the German side and points you to the right Greek setup. Rules as of October 2026.
+Moving from Germany to Greece is one of the most common cases we see: freelancers and remote workers, founders with a GmbH, and retirees. The Greek side is the same for everyone who moves here; what differs by country is the exit. This guide covers the German side and points you to the right Greek setup.
 
 ## The short answer
 
@@ -28,7 +28,7 @@ Moving from Germany to Greece is one of the most common cases we see: freelancer
 - **Social security follows your work:** freelancers and employees working from Greece join EFKA, not the German system.
 - **GmbH owners** face the German exit tax before they leave.
 - **Retirees** keep their German pension (statutory pensions taxed in Greece, civil service pensions in Germany) and, if they were in the German pensioners' scheme, German health cover via form S1.
-- **Article 5C** (50% of income exempt from Greek income tax for 7 years) is open to anyone moving from Germany who meets the conditions.
+- **Article 5C** (50% of income exempt from Greek income tax for 7 years) and, for pensioners, **Article 5B** (7% on foreign income for 15 years) are open to anyone moving from Germany who meets the conditions.
 
 ## 1. Before you leave: deregistration and loose ends
 
@@ -70,9 +70,10 @@ If both countries see you as resident, the treaty's tie-breaker decides: permane
 As a freelancer, you register a sole proprietorship in Greece, join EFKA and invoice from your Greek business. Your German clients are still your clients:
 
 - **Invoices to German businesses** are issued without VAT under the reverse charge, with both VAT numbers; your Greek number has to be registered in VIES. See [VAT for freelancers with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
-- **The German Kleinunternehmerregelung** no longer applies, because you are no longer established in Germany. For business clients it doesn't matter anyway, because the reverse charge applies.
-- **Social security:** under [EU Regulation 883/2004](https://www.ihk.de/blueprint/servlet/resource/blob/4699626/f8b52df710e52ed806f2565e825f693b/ihk-merkblatt-zur-a1-bescheinigung-data.pdf), you are insured where you work, so with EFKA. An A1 certificate from Germany only covers temporary postings of up to 24 months, not a permanent move.
-- **Article 5C:** if you were not Greek tax resident in five of the last six years, 50% of your Greek business income can be exempt from income tax for seven years. See [how the 50% tax break works](/guides/50-percent-tax-break-article-5c/).
+- **The German Kleinunternehmerregelung** ends with your German business; your Greek sole proprietorship follows Greek VAT rules. For business clients the reverse charge applies either way.
+- **Social security:** under [EU Regulation 883/2004](https://www.ihk.de/blueprint/servlet/resource/blob/4699626/f8b52df710e52ed806f2565e825f693b/ihk-merkblatt-zur-a1-bescheinigung-data.pdf), you are insured where you work, so with EFKA: €150.46 a month (plus €10 for most freelancers) in your first five years, otherwise from €250.77 ([EFKA guide](/guides/efka-social-security-freelancers-greece/)). An A1 certificate from Germany only covers temporary postings of up to 24 months, not a permanent move.
+- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to German clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) of 55%, halved only in your first year with business income and cut to 50% from the tax year 2027 return ([Law 5355/2026](https://www.taxheaven.gr/law/5355/2026), art. 12).
+- **Article 5C:** if you were not Greek tax resident in five of the last six years, 50% of the income from your Greek sole proprietorship can be exempt from income tax for seven years. See [how the 50% tax break works](/guides/50-percent-tax-break-article-5c/).
 
 What the Greek setup looks like: [setting up as a freelancer in Greece](/guides/freelancer-setup-greece/) and [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/).
 
@@ -89,20 +90,20 @@ This is why most German remote employees who move here switch to the self-employ
 
 Two German rules matter before you move:
 
-**Exit tax (§6 AStG).** If you hold **at least 1%** of a corporation (GmbH, UG, AG) and were taxable in Germany for **7 of the last 12 years**, Germany taxes the gain on your shares when you leave, as if you had sold them ([EY overview](https://www.ey.com/de_de/technical/news-zum-internationalen-mitarbeitereinsatz/auslandseinsatz-und-wegzugsbesteuerung)). Until 2021, moves within the EU got an indefinite interest-free deferral; for departures since 2022 the tax is due. On application, it can be paid in **seven annual instalments**, interest-free but usually against security. If you return within seven years (extendable to twelve), the tax falls away, provided you didn't distribute more than 25% of the share value in the meantime. Every year by 31 July, you also have to confirm your address and your shareholding to the Finanzamt, using the official electronic form.
+**Exit tax (§6 AStG).** If you hold **at least 1%** of a corporation (GmbH, UG, AG) and were taxable in Germany for **7 of the last 12 years**, Germany taxes the gain on your shares when you leave, as if you had sold them ([EY overview](https://www.ey.com/de_de/technical/news-zum-internationalen-mitarbeitereinsatz/auslandseinsatz-und-wegzugsbesteuerung)). Until 2021, moves within the EU got an indefinite interest-free deferral; for departures since 2022 the tax is due. On application, it can be paid in **seven annual instalments**, interest-free but usually against security. If you return within seven years (extendable to twelve), the tax falls away, provided you didn't distribute more than 25% of the share value in the meantime. While instalments or a return deferral are running, you also have to confirm your address and your shareholding to the Finanzamt every year by 31 July, using the official electronic form.
 
-**Extended limited tax liability (§2 AStG).** German citizens who were taxable in Germany for at least five of the last ten years, move to a country with low taxation and keep substantial economic interests in Germany can remain taxable in Germany on a wider range of German income for ten years after leaving. "Low taxation" can include preferential regimes, so the Greek 7% (Article 5B) or the 50% exemption (Article 5C) may be relevant here; the rule only bites above a German-income threshold and can be avoided by showing that the Greek tax reaches at least two thirds of the German tax ([§2 AStG](https://lxgesetze.de/astg/2)). Have this checked before you rely on 5B or 5C with significant German income.
+**Extended limited tax liability (§2 AStG).** German citizens who were taxable in Germany for at least five of the last ten years, move to a country with low taxation and keep substantial economic interests in Germany can remain taxable in Germany on a wider range of German income until the end of the tenth year after the year they leave. Under its normal tax scale, Greece is not a low-tax country in this sense: the test compares the tax on €77,000 of income, and the Greek tax on that amount is not more than a third below the German one. "Low taxation" can also mean a preferential regime, though, so the Greek 7% (Article 5B) or the 50% exemption (Article 5C) can bring §2 into play; the rule only bites in years when the German income concerned exceeds €16,500 and can be avoided by showing that the Greek tax reaches at least two thirds of the German tax ([§2 AStG](https://lxgesetze.de/astg/2)). Have this checked before you rely on 5B or 5C with significant German income.
 
-**Place of management (§10 AO). If the sole managing director runs the GmbH from Greece, its place of effective management may move with them. The company can then become tax resident in Greece under the treaty. Talk to a German Steuerberater before the Abmeldung, not after.
+**Place of management (§10 AO).** If the sole managing director runs the GmbH from Greece, its place of effective management may move with them. The company can then become tax resident in Greece under the treaty. Talk to a German Steuerberater before the Abmeldung, not after.
 
-For a new company in Greece, see [setting up an IKE in Greece](/guides/ike-greece-setup-annual-costs/).
+For a new company in Greece, see [setting up an IKE in Greece](/guides/ike-greece-setup-annual-costs/). For Article 5C, business run through an IKE does not count as your own activity; a salary from a Greek company, even your own, falls under the employment route. A salary from your German GmbH does not count.
 
 ## 7. Retirees
 
 - **Your pension follows you.** The Deutsche Rentenversicherung pays to a Greek account; [once a year you confirm you are alive](https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260602-rente-im-ausland) (Lebensnachweis).
 - **Tax:** statutory and private pensions are taxed in Greece only; German civil service pensions stay in Germany. The [Finanzamt Neubrandenburg](https://www.vlh.de/krankheit-vorsorge/altersbezuege/diese-steuerregeln-gelten-auch-fuer-rentner-im-ausland.html) is responsible for pensioners abroad and may still request a return.
 - **Health insurance:** if you receive only a German pension and were compulsorily insured in Germany, you stay in the German pensioners' scheme after an EU move ([EU rules](https://europa.eu/youreurope/citizens/health/when-living-abroad/health-insurance-cover/faq/index_en.htm)). Ask your Krankenkasse for the **S1 form**; it registers you with the Greek system (EOPYY), while Germany bears the cost.
-- **Greek side:** you file an annual Greek tax return. Greece also offers a flat-tax regime for foreign pensioners who move their residency here (Article 5B, 7% on foreign income; if you arrive by 2 July, you apply by 31 October of that year or of the following year; if you arrive later, by 31 October of the following year, under A.1192/2026); whether it beats normal taxation depends on your income. Details in [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+- **Greek side:** you file an annual Greek tax return. Greece also offers a flat-tax regime for foreign pensioners who move their residency here (Article 5B, 7% on foreign income for 15 years, if you were not Greek tax resident in 5 of the previous 6 years). If you arrive by 2 July, you apply by 31 October of that year or of the following year; if you arrive later, by 31 October of the following year. Supporting documents can follow by 30 November of the year you apply ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 4). 5B cannot be combined with the non-dom regime of Article 5A. Income the treaty leaves to Germany alone, such as civil service pensions, is not taxed in Greece, so the 7% does not reach it. Whether 5B beats normal taxation depends on your income. Details in [retiring to Greece and the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 ## 8. Health insurance for working-age movers
 
@@ -124,7 +125,7 @@ If you moved months ago and never sorted out the German exit or the Greek regist
 
 ## What we charge
 
-At taxomade, we handle the Greek side in German: tax residency transfer, business registration, Article 5C application, and ongoing bookkeeping from **€89/month** with myDATA, VAT returns and your annual tax return included. We don't replace your German Steuerberater for the exit, but we coordinate with them. [See what's included](/greece/ongoing-bookkeeping/), or send us a message for a free check.
+At taxomade, we prepare and file the Greek side, in German if you like: tax residency transfer, business registration, the Article 5C or 5B application, and ongoing bookkeeping from **€89/month** with myDATA, VAT returns and your annual tax return included. We don't replace your German Steuerberater for the exit, but we coordinate with them. [See what's included](/greece/ongoing-bookkeeping/), or send us a message on WhatsApp or via the contact form for a free check.
 
 ## Frequently asked questions
 
@@ -146,6 +147,6 @@ The exit tax (§6 AStG) applies if you hold at least 1% of a corporation such as
 
 ### Can I use the Greek 50% tax break (Article 5C) when moving from Germany?
 
-Yes, if you were not Greek tax resident in five of the last six years and either register a business in Greece or take a job with a Greek employer. Germany is an EU country, so the origin condition is met. Remote employees of a purely German employer don't qualify as employees; the self-employed route is the common solution.
+Yes, if you were not Greek tax resident in five of the last six years and either register as a sole trader in Greece or take a job with a Greek employer (or the Greek branch of a foreign company), and declare that you will stay at least two years. Germany is an EU country, so the origin condition is met. Remote employees of a purely German employer don't qualify as employees; the self-employed route is the common solution. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: EStG, AStG §§2 and 6, Germany–Greece tax treaty 1966, Income Tax Code art. 5B/5C).*
+*Rules as of December 2026 (sources: BMG §17, EStG §§1, 2, 32b, AStG §§2 and 6, Germany–Greece tax treaty 1966 (arts. VI, XI, XII), EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, AADE decisions A.1049/2025 and A.1192/2026, AADE manual on Articles 5A–5C v3.0 of 7 December 2026, e-EFKA circular 6/2026, Law 5355/2026 art. 12, AADE relocation manual 2026).*
