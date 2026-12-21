@@ -2,7 +2,7 @@
 title: "Moving to Greece from the Netherlands: Tax Guide (2026)"
 description: "Moving from the Netherlands to Greece: BRP deregistration, the M return, the 1981 treaty, AOW, pensions, exit tax and the Greek setup."
 pubDate: 2026-10-19
-updatedDate: 2026-12-02
+updatedDate: 2026-12-21
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -15,7 +15,7 @@ faq:
   - question: "What is the Dutch conserverende aanslag when you emigrate?"
     answer: "A protective assessment on pension rights built up with tax relief and, for owners of a substantial interest in a BV, on a deemed sale of the shares. Within the EU, payment is deferred automatically; it becomes due on events such as buying out the pension, selling the shares or receiving dividends."
   - question: "Can I use the Greek 50% tax break (Article 5C) when moving from the Netherlands?"
-    answer: "Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register a business in Greece. Digital Nomad Visa holders are not eligible."
+    answer: "Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible."
 ---
 
 Freelancers, remote workers, BV owners and retirees moving from the Netherlands all land in the same Greek system. What differs is the Dutch exit. This guide covers the Dutch side and points you to the right Greek setup.
@@ -28,7 +28,7 @@ Freelancers, remote workers, BV owners and retirees moving from the Netherlands 
 - **AOW stops building up**, 2% less per year abroad, unless you take voluntary insurance within one year.
 - **BV owners and pension holders** receive a protective exit assessment (conserverende aanslag).
 - **Retirees** with a Dutch statutory pension who no longer work get Greek state healthcare through the CAK and an S1.
-- **Article 5C** (50% of income exempt from Greek income tax for 7 years) is open to Dutch movers who meet the conditions.
+- **Article 5C** (50% of Greek employment or business income exempt for 7 years) is open to Dutch movers who meet the conditions.
 
 ## 1. Before you leave: deregistration
 
@@ -59,7 +59,7 @@ The Netherlands and Greece use the [convention signed in Athens on 16 July 1981]
 | Director's fees from a Dutch BV | The Netherlands may tax them; Greece credits |
 | Dutch property | The Netherlands (box 3); Greece credits |
 | Private and occupational pensions | Greece (art. 19); lump sums for past Dutch work may also be taxed in the Netherlands |
-| AOW, WIA and other social benefits | Greece (art. 23, other income) |
+| AOW, WIA and other social benefits | Greece (the treaty has no separate rule for them; generally art. 23, other income) |
 | Government service pensions (e.g. civil servants, via ABP) | The Netherlands, unless you are a Greek national living in Greece (art. 20) |
 | Dutch dividends | The Netherlands may withhold up to 15% (art. 10); Greece credits |
 | Gains on Dutch company shares | The Netherlands may tax them for 5 years after you leave (art. 14); an exit assessment on gains built up before you left stays collectible (section 6) |
@@ -72,9 +72,9 @@ As a zzp'er, you register as a sole proprietor in Greece, join EFKA and invoice 
 
 If you [work permanently in another EU country](https://www.svb.nl/nl/id/u-werkt-buiten-nederland/bekijk-of-u-verzekerd-blijft-in-nederland), you are insured there, so with EFKA. In 2026, new freelancers can apply for a reduced class of €150.46 per month for their first five years, plus a €10 unemployment contribution; the regular lowest class is €250.77. You register by the 10th of the month after you start ([EFKA guide](/guides/efka-social-security-freelancers-greece/)).
 
-Expect a tax advance on next year's tax (27.5% in the year you first earn business income, then 55%; cut to 50% from the tax year 2027 return under Law 5355/2026, art. 12), and monthly VAT returns for the first 24 months. From 2 November 2026, invoices to Greek and non-EU business clients also need [B2B e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece). Invoices to Dutch clients are still reported to myDATA. The full setup is in [registering as a freelancer in Greece](/guides/freelancer-setup-greece/), starting with your [AFM](/guides/what-is-greek-afm-number/).
+Expect a tax advance on next year's tax (27.5% in the year you first earn business income, then 55%; cut to 50% from the tax year 2027 return under Law 5355/2026, art. 12), and monthly VAT returns for new businesses with simple books, quarterly only on request after 24 months (AADE A.1049/2025). From 2 November 2026, invoices to Greek and non-EU business clients also need [B2B e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece). Invoices to Dutch clients are still reported to myDATA. The full setup is in [registering as a freelancer in Greece](/guides/freelancer-setup-greece/), starting with your [AFM](/guides/what-is-greek-afm-number/).
 
-If you were not Greek tax resident in 5 of the last 6 years, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of your income from Greek income tax for 7 years. Digital Nomad Visa holders are not eligible.
+If you were not Greek tax resident in 5 of the last 6 years, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for 7 years. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (business run through an IKE is not covered, though a salary from a Greek company, even your own, falls under the employment route; a salary from your Dutch BV does not count). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B ([AADE manual, v3.0](https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf)). Digital Nomad Visa holders are not eligible ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
 
 ## 5. Employees of a Dutch employer
 
@@ -96,7 +96,7 @@ Working permanently from Greece normally puts you under EFKA, and your Dutch emp
 
 **Health insurance.** If you receive a Dutch statutory pension and no longer work, you [register with the CAK](https://hetcak.nl/en/health-insurance-abroad/pension-benefit/registering/procedure), up to 5 months ahead. You receive an S1, which you register in Greece to get state healthcare through EOPYY; the CAK deducts a monthly contribution from your pension.
 
-**Greek side.** Pensioners who were not Greek tax resident in 5 of the last 6 years can apply for a 7% flat tax on foreign income for 15 years. If you move by 2 July, you apply by 31 October of that year or of the following year; if you move later, by 31 October of the following year (AADE decision A.1192/2026 under [Income Tax Code art. 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β)). Otherwise the scale of 9% to 44% applies. Details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
+**Greek side.** Pensioners who were not Greek tax resident in 5 of the last 6 years can apply for a 7% flat tax on foreign income for 15 years. If you move by 2 July, you apply by 31 October of that year or of the following year; if you move later, by 31 October of the following year. Supporting documents can follow by 30 November of the year you apply (AADE decision A.1192/2026, art. 4, under [Income Tax Code art. 5B](https://www.taxheaven.gr/law/4172/2013/arthro/5Β)). 5B cannot be combined with the non-dom regime of Article 5A. Otherwise the scale of 9% to 44% applies. Details in [retiring to Greece: the 7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/).
 
 ## 8. AOW, benefits and health cover for working-age movers
 
@@ -130,6 +130,6 @@ A protective assessment on pension rights built up with tax relief and, for owne
 
 ### Can I use the Greek 50% tax break (Article 5C) when moving from the Netherlands?
 
-Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register a business in Greece. Digital Nomad Visa holders are not eligible.
+Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decision A.1192/2026; Law 5355/2026 art. 12; e-EFKA 2026 contribution classes).*
+*Rules as of December 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decisions A.1192/2026 and A.1049/2025; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; Law 5355/2026 art. 12; e-EFKA circular 6/2026).*
