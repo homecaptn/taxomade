@@ -58,7 +58,7 @@ Die deutsche Seite (Abmeldung, Wegzugsjahr, Doppelbesteuerungsabkommen, Wegzugst
 
 ### Angestellt beim deutschen Arbeitgeber
 
-Lohn für Arbeit auf Kreta ist in Griechenland steuerpflichtig. Wer dauerhaft von hier arbeitet, gehört nach EU-Recht außerdem in die griechische Sozialversicherung. Der Arbeitgeber müsste sich dafür in Griechenland registrieren und EFKA-Beiträge abführen, was viele deutsche Firmen ablehnen. Mehr: [Remote-Angestellte eines ausländischen Arbeitgebers](/guides/remote-employee-foreign-employer-greece/) (Englisch).
+Lohn für Arbeit auf Kreta ist in Griechenland steuerpflichtig. Wer dauerhaft von hier arbeitet, gehört nach EU-Recht außerdem in die griechische Sozialversicherung. Der Arbeitgeber müsste sich dafür in Griechenland registrieren und EFKA-Beiträge abführen, was viele deutsche Firmen ablehnen. Mehr: [Remote-Angestellte eines ausländischen Arbeitgebers](/de/ratgeber/remote-angestellt-auslaendischer-arbeitgeber-griechenland/).
 
 ### Selbstständig auf Kreta
 

@@ -4,6 +4,7 @@ description: "Employed abroad, living in Greece: when you become tax resident, w
 pubDate: 2026-11-16
 updatedDate: 2026-12-08
 category: "tax"
+translationOf: "remote-angestellt-auslaendischer-arbeitgeber-griechenland"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "Do I pay Greek tax if I work remotely in Greece for a foreign company?"

@@ -91,7 +91,7 @@ Für eine neue Gesellschaft in Griechenland: [IKE gründen in Griechenland](/de/
 
 ## 7. Angestellte eines österreichischen Arbeitgebers
 
-Behalten Sie Ihren österreichischen Vertrag und arbeiten dauerhaft aus Griechenland, wird der Lohn für diese Arbeitstage in Griechenland besteuert, und Sie fallen unter EFKA. Ihr Arbeitgeber müsste sich dafür in Griechenland registrieren. Viele wechseln deshalb in die Selbstständigkeit und stellen dem bisherigen Arbeitgeber Rechnungen. Details: [Remote angestellt bei einem ausländischen Arbeitgeber](/guides/remote-employee-foreign-employer-greece/) und [5C für EU-Remote-Worker](/guides/5c-for-eu-remote-workers/) (beide Englisch).
+Behalten Sie Ihren österreichischen Vertrag und arbeiten dauerhaft aus Griechenland, wird der Lohn für diese Arbeitstage in Griechenland besteuert, und Sie fallen unter EFKA. Ihr Arbeitgeber müsste sich dafür in Griechenland registrieren. Viele wechseln deshalb in die Selbstständigkeit und stellen dem bisherigen Arbeitgeber Rechnungen. Details: [Remote angestellt bei einem ausländischen Arbeitgeber](/de/ratgeber/remote-angestellt-auslaendischer-arbeitgeber-griechenland/) und [5C für EU-Remote-Worker](/guides/5c-for-eu-remote-workers/) (Englisch).
 
 ## 8. Pensionisten
 
