@@ -33,7 +33,7 @@ Sie behalten Ihre Stelle in München, Wien oder Zürich und ziehen nach Griechen
 
 ## Wann Griechenland Ihr Gehalt besteuert
 
-Sie werden in Griechenland steuerlich ansässig, wenn Sie sich innerhalb von 12 Monaten mehr als 183 Tage hier aufhalten; ansässig sind Sie dann ab dem ersten Tag. Liegen Ihr ständiger Wohnsitz oder Ihr Lebensmittelpunkt (Familie, Wohnung, wirtschaftliche Interessen) in Griechenland, kann das schon früher der Fall sein. Details: [die 183-Tage-Regel](/guides/tax-residency-greece-183-days/) (Englisch).
+Sie werden in Griechenland steuerlich ansässig, wenn Sie sich innerhalb von 12 Monaten mehr als 183 Tage hier aufhalten; ansässig sind Sie dann ab dem ersten Tag. Liegen Ihr ständiger Wohnsitz oder Ihr Lebensmittelpunkt (Familie, Wohnung, wirtschaftliche Interessen) in Griechenland, kann das schon früher der Fall sein. Details: [die 183-Tage-Regel](/de/ratgeber/steuerliche-ansaessigkeit-griechenland-183-tage/).
 
 Ab dann besteuert Griechenland Ihr Welteinkommen. Arbeitslohn wird dort besteuert, wo Sie physisch arbeiten. Im [Doppelbesteuerungsabkommen Deutschland–Griechenland](https://www.aade.gr/sites/default/files/2017-03/FEK_GERMANIA.pdf) von 1966 steht das in Art. XI Abs. 2. Die 183-Tage-Ausnahme in Abs. 3 gilt nur für kurze Einsätze und nur, wenn der Arbeitgeber nicht im Tätigkeitsstaat ansässig ist; für Ihre Arbeitstage in Deutschland greift sie deshalb nicht. Für Sie heißt das: Arbeitstage am Schreibtisch in Athen besteuert Griechenland, Arbeitstage im Büro in München weiterhin Deutschland. Die Abkommen mit Österreich und der Schweiz folgen beim Arbeitslohn derselben Logik.
 

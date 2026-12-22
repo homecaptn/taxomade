@@ -50,7 +50,7 @@ Die AMKA brauchen Sie für EFKA und das öffentliche Gesundheitssystem, auch als
 
 ## 2. Wann Sie in Griechenland steuerpflichtig werden
 
-Nach [Artikel 4 des Einkommensteuergesetzes](https://aade.gr/en/greeks-abroad-non-residents/income-taxation/tax-residence-natural-persons-itc) sind Sie steuerlich ansässig, wenn Sie sich **mehr als 183 Tage innerhalb von zwölf Monaten** in Griechenland aufhalten, und zwar ab dem ersten Tag. Auch mit weniger Tagen können Sie ansässig sein, wenn Ihre Hauptwohnung oder Ihr **Lebensmittelpunkt** auf Kreta liegt, etwa weil die Familie mitzieht. Dann versteuern Sie Ihr Welteinkommen in Griechenland. Die AFM allein macht Sie nicht steuerpflichtig. Details: [Steuerwohnsitz und die 183-Tage-Regel](/guides/tax-residency-greece-183-days/) (Englisch).
+Nach [Artikel 4 des Einkommensteuergesetzes](https://aade.gr/en/greeks-abroad-non-residents/income-taxation/tax-residence-natural-persons-itc) sind Sie steuerlich ansässig, wenn Sie sich **mehr als 183 Tage innerhalb von zwölf Monaten** in Griechenland aufhalten, und zwar ab dem ersten Tag. Auch mit weniger Tagen können Sie ansässig sein, wenn Ihre Hauptwohnung oder Ihr **Lebensmittelpunkt** auf Kreta liegt, etwa weil die Familie mitzieht. Dann versteuern Sie Ihr Welteinkommen in Griechenland. Die AFM allein macht Sie nicht steuerpflichtig. Details: [Steuerwohnsitz und die 183-Tage-Regel](/de/ratgeber/steuerliche-ansaessigkeit-griechenland-183-tage/).
 
 Die deutsche Seite (Abmeldung, Wegzugsjahr, Doppelbesteuerungsabkommen, Wegzugsteuer für GmbH-Gesellschafter) steht in [Auswandern nach Griechenland: Steuern und Anmeldung für Deutsche](/de/ratgeber/umzug-griechenland-aus-deutschland-steuern/).
 

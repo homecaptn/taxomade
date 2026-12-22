@@ -4,6 +4,7 @@ description: "The 183-day rule, centre of vital interests, double tax treaties a
 pubDate: 2026-04-22
 updatedDate: 2026-12-07
 category: "tax"
+translationOf: "steuerliche-ansaessigkeit-griechenland-183-tage"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "How many days can I stay in Greece without becoming tax resident?"
