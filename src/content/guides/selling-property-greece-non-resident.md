@@ -2,7 +2,7 @@
 title: "Selling Property in Greece as a Non-Resident: Taxes & Costs 2026"
 description: "Selling Greek property from abroad: the 15% capital gains tax suspended to end-2027, seller costs, certificates, getting paid and tax in your home country."
 pubDate: 2026-11-08
-updatedDate: 2026-12-15
+updatedDate: 2026-12-22
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -15,7 +15,7 @@ faq:
   - question: "Can I sell my property in Greece without travelling there?"
     answer: "Yes. You can sign through an attorney-in-fact, usually your lawyer, under a power of attorney signed at a Greek consulate or before a local notary with an apostille. Most certificates are issued online through myAADE or by the professionals you hire."
   - question: "Will my home country tax the gain on my Greek property?"
-    answer: "Often, yes. Greece keeps the right to tax the gain, but while its tax is suspended there is no Greek tax to credit. UK and US residents usually pay their own capital gains tax on the full gain. Germany exempts gains from Greek property under the treaty, but they can raise the rate on your other German income."
+    answer: "Often, yes. While the Greek tax is suspended, there is no Greek tax to credit. UK and US residents usually pay their own capital gains tax on the full gain; for UK residents without a permanent establishment in Greece, the 1953 treaty by its wording leaves the gain to the UK anyway. Germany exempts gains from Greek property under the treaty, but they can raise the rate on your other German income."
 ---
 
 Selling a Greek flat or house from abroad is mostly paperwork. The 15% capital gains tax is suspended, the buyer pays the transfer tax, and your costs are the agent and the certificates.
@@ -81,9 +81,9 @@ The money can go to a Greek or foreign account. There are no capital controls, b
 
 ## Tax in your country of residence
 
-Greece may tax gains on Greek property, but while its tax is suspended there is nothing to credit. Your home rules decide:
+Under most treaties Greece may tax gains on Greek property, but while its tax is suspended there is nothing to credit. Your home rules decide:
 
-- **UK:** UK residents pay capital gains tax on worldwide gains, currently 18% or 24%. The 1953 UK–Greece convention has no capital gains article ([UK guide](/guides/moving-to-greece-from-uk-tax-guide/)).
+- **UK:** UK residents pay capital gains tax on worldwide gains, currently 18% or 24%. Article VII of the 1953 UK–Greece convention, by its wording, exempts a UK resident without a permanent establishment in Greece from Greek tax on capital gains, with no exception for property. While the Greek tax is suspended this changes nothing: the UK taxes the full gain ([UK guide](/guides/moving-to-greece-from-uk-tax-guide/)).
 - **US:** citizens and residents report the gain; the main-home exclusion ($250,000, or $500,000 for couples) applies only if it was your main home for two of the last five years ([US guide](/guides/moving-to-greece-from-us-tax-guide/)).
 - **Germany:** under the 1966 treaty, gains on Greek property are exempt in Germany but taken into account for the rate on your other income ([German treaty guide](/guides/germany-greece-double-tax-treaty/)).
 
@@ -135,6 +135,6 @@ Yes. You can sign through an attorney-in-fact, usually your lawyer, under a powe
 
 ### Will my home country tax the gain on my Greek property?
 
-Often, yes. Greece keeps the right to tax the gain, but while its tax is suspended there is no Greek tax to credit. UK and US residents usually pay their own capital gains tax on the full gain. Germany exempts gains from Greek property under the treaty, but they can raise the rate on your other German income.
+Often, yes. While the Greek tax is suspended, there is no Greek tax to credit. UK and US residents usually pay their own capital gains tax on the full gain; for UK residents without a permanent establishment in Greece, the 1953 treaty by its wording leaves the gain to the UK anyway. Germany exempts gains from Greek property under the treaty, but they can raise the rate on your other German income.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 41 and 72(33); Law 5162/2024, art. 90; AADE guidance on transfer tax; AADE decisions A.1114/2024, A.1162/2023 (as amended by A.1072/2025) and A.1069/2024; circular E.2075/2024; Law 5306/2026, art. 368; Law 5076/2023, art. 33; Law 5314/2026, arts. 392–396 and 448; Germany–Greece treaty 1966, arts. XIII and XVII; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 13, 16 and 51; Law 5313/2026, art. 5, amending art. 111 of Law 4446/2016).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 41 and 72(33); Law 5162/2024, art. 90; AADE guidance on transfer tax; AADE decisions A.1114/2024, A.1162/2023 (as amended by A.1072/2025) and A.1069/2024; circular E.2075/2024; Law 5306/2026, art. 368; Law 5076/2023, art. 33; Law 5314/2026, arts. 392–396 and 448; Germany–Greece treaty 1966, arts. XIII and XVII; UK–Greece convention 1953, art. VII; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 13, 16 and 51; Law 5313/2026, art. 5, amending art. 111 of Law 4446/2016).*

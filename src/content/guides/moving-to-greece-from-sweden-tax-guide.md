@@ -2,14 +2,14 @@
 title: "Moving to Greece from Sweden: Tax and Setup Guide (2026)"
 description: "Moving from Sweden to Greece: ending Swedish tax residency, no tax treaty since 2022, SINK on pensions, the 10-year rule, social security and Greek setup."
 pubDate: 2026-10-25
-updatedDate: 2026-12-02
+updatedDate: 2026-12-22
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "When does my Swedish tax residency end if I move to Greece?"
     answer: "When you no longer live or stay permanently in Sweden and have no essential connection (väsentlig anknytning) to it. Swedish citizens and anyone who lived in Sweden for at least ten years must prove the lack of connection for five years after leaving. With no tax treaty, there is no tie-breaker if both countries claim you."
   - question: "Is there a tax treaty between Sweden and Greece?"
-    answer: "No. Sweden terminated the 1961 convention, and it stopped applying after 31 December 2021. As of November 2026 no new treaty is in force, so each country applies its own rules and double taxation is relieved only through domestic tax credits."
+    answer: "No. Sweden terminated the 1961 convention, and it stopped applying after 31 December 2021. As of December 2026 no new treaty is in force, so each country applies its own rules and double taxation is relieved only through domestic tax credits."
   - question: "Is my Swedish pension taxed in Greece or in Sweden?"
     answer: "In both. Sweden withholds SINK, 22.5% in 2026 and 20% from 2027, on pensions paid from Sweden. As a Greek resident you declare the pension in Greece too, and Greece credits the Swedish tax up to the Greek tax on it. In practice you pay the higher of the two."
   - question: "Do I keep paying Swedish self-employed contributions if I freelance from Greece?"
@@ -50,7 +50,7 @@ If you close an enskild firma, you [withdraw your F-tax and VAT registration](ht
 
 ## 3. No tax treaty since 2022
 
-The Sweden–Greece convention signed in Athens on 6 October 1961 [stopped applying after 31 December 2021](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/uppsagning-av-skatteavtalet-mellan-sverige-och_h801sku34/); the Swedish law giving it effect was repealed from 1 January 2022 (SFS 2021:573). Sweden ended it because, combined with the Greek 7% regime, the treaty stopped Sweden taxing pensions, dividends and capital gains of people who moved to Greece. As of November 2026, no replacement treaty is in force.
+The Sweden–Greece convention signed in Athens on 6 October 1961 [stopped applying after 31 December 2021](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/uppsagning-av-skatteavtalet-mellan-sverige-och_h801sku34/); the Swedish law giving it effect was repealed from 1 January 2022 (SFS 2021:573). Sweden ended it because, combined with the Greek 7% regime, the treaty stopped Sweden taxing pensions, dividends and capital gains of people who moved to Greece. As of December 2026, no replacement treaty is in force.
 
 Without a treaty, both countries apply their domestic rules:
 
@@ -78,9 +78,9 @@ Owning an AB with significant influence is itself a factor that can keep your es
 
 You close your enskild firma (F-tax, VAT, NE schedule), register as a sole trader in Greece and invoice from there.
 
-- **Swedish business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT; the Swedish small-business VAT exemption no longer applies ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
-- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA, from about €150 per month for new freelancers ([EFKA guide](/guides/efka-social-security-freelancers-greece/)), not through Swedish egenavgifter. A Swedish A1 only helps for temporary postings or if you also work substantially in Sweden.
-- **Greek routine:** VAT returns monthly for the first 24 months for new businesses with simple books, then quarterly on request, myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Swedish clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) halved only in your first year with business income.
+- **Swedish business clients** are invoiced without VAT under the reverse charge, private clients with Greek VAT. Any Swedish VAT exemption for small businesses ends with your enskild firma; your Greek sole proprietorship follows Greek rules ([VAT with foreign clients](/guides/vat-freelancers-greece-foreign-clients/)).
+- **Social security:** under EU Regulation 883/2004 you are insured where you work, so with EFKA: €150.46 a month (plus €10 for most freelancers) in your first five years, otherwise from €250.77 ([EFKA guide](/guides/efka-social-security-freelancers-greece/)), not through Swedish egenavgifter. A Swedish A1 only helps for temporary postings or if you also work substantially in Sweden.
+- **Greek routine:** VAT returns monthly for new businesses with simple books, quarterly only on request after 24 months (AADE A.1049/2025), myDATA for every invoice, e-invoicing for invoices to Greek and non-EU businesses from 2 November 2026, with a transition to 31 January 2027; invoices to Swedish clients are not covered ([e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece)), and a [tax advance](/guides/hidden-costs-moving-to-greece-advance-tax/) of 55%, halved only in your first year with business income and cut to 50% from the tax year 2027 return ([Law 5355/2026](https://www.taxheaven.gr/law/5355/2026), art. 12).
 
 Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/guides/freelancer-setup-greece/), [freelancer taxes 2026](/guides/freelancer-taxes-greece-2026/).
 
@@ -92,13 +92,13 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 - **Greek side:** you declare the pension in Greece as well, and Greece credits the Swedish tax up to the Greek tax on it. In practice you pay the higher of the two: SINK, or Greek tax on the pension.
 - **Payment:** income pension, premium pension and supplementary pension are [paid wherever you live](https://www.pensionsmyndigheten.se/for-pensionarer/pensionar-utanfor-sverige/du-som-ar-bosatt-utanfor-sverige); the guarantee pension is not. Send the yearly [life certificate](https://www.pensionsmyndigheten.se/for-pensionarer/pensionar-utanfor-sverige/levnadsintyg) on time.
 - **Health:** with a Swedish public pension, you can keep Swedish health cover and apply for form S1 on Mina sidor at Försäkringskassan to register for Greek care. An occupational pension alone does not qualify.
-- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year (A.1192/2026). Sweden still withholds SINK on Swedish pensions. With no treaty, that tax is credited against the Greek 7% up to the 7% (A.1192/2026, art. 5), so no Greek tax remains on those pensions, but the higher SINK is not refunded. 5B pays off mainly when most of your income is not Swedish ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
+- **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year. Supporting documents can follow by 30 November of the year you apply ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 4). 5B cannot be combined with the non-dom regime of Article 5A. Sweden still withholds SINK on Swedish pensions. With no treaty, that tax is credited against the Greek 7% up to the 7% (A.1192/2026, art. 5), so no Greek tax remains on those pensions, but the higher SINK is not refunded. 5B pays off mainly when most of your income is not Swedish ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
 Barnbidrag [usually ends](https://www.forsakringskassan.se/privatperson/flytta-jobba-studera-eller-fa-vard-utomlands/flytta-utomlands) when the family moves abroad; Försäkringskassan checks each case.
 
 ## 7. Article 5C: the 50% exemption
 
-If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (an IKE does not count, nor does a salary from your Swedish AB). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B. **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
+If you were not Greek tax resident in **5 of the previous 6 years**, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts 50% of Greek employment or business income for **7 years**. You need a Greek employer, a Greek establishment of a foreign employer, or your own sole proprietorship in Greece (business run through an IKE is not covered, though a salary from a Greek company, even your own, falls under the employment route; a salary from your Swedish AB does not count). Start by 2 July and you apply by 31 December of that year; later, by 31 December of the next. AADE allows it alongside 5A or 5B ([AADE manual, v3.0](https://www.aade.gr/sites/default/files/2026-12/Enallaktiki-manual.pdf)). **Digital Nomad Visa holders are not eligible** ([5C vs DNV](/guides/5c-vs-digital-nomad-visa/)).
 
 ## How we can help
 
@@ -112,7 +112,7 @@ When you no longer live or stay permanently in Sweden and have no essential conn
 
 ### Is there a tax treaty between Sweden and Greece?
 
-No. Sweden terminated the 1961 convention, and it stopped applying after 31 December 2021. As of November 2026 no new treaty is in force, so each country applies its own rules and double taxation is relieved only through domestic tax credits.
+No. Sweden terminated the 1961 convention, and it stopped applying after 31 December 2021. As of December 2026 no new treaty is in force, so each country applies its own rules and double taxation is relieved only through domestic tax credits.
 
 ### Is my Swedish pension taxed in Greece or in Sweden?
 
@@ -126,4 +126,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: Swedish Income Tax Act chapter 3, sections 3, 7 and 19; [Skatteverket: SINK on pensions](https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/workinginsweden/sinkspecialincometaxforforeignresidents/specialincometaxforforeignresidentssinkregardingpensions.4.676f4884175c97df4193094.html), SINK Act 1991:586; [Act 2019:1197 on the Sweden–Greece tax treaty](https://lagen.nu/2019:1197), repealed by SFS 2021:573; Pensionsmyndigheten fact sheet PM 7615 on guarantee pension; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decision A.1192/2026).*
+*Rules as of December 2026 (sources: Swedish Income Tax Act chapter 3, sections 3, 7 and 19; [Skatteverket: SINK on pensions](https://www.skatteverket.se/servicelankar/otherlanguages/inenglish/individualsandemployees/workinginsweden/sinkspecialincometaxforforeignresidents/specialincometaxforforeignresidentssinkregardingpensions.4.676f4884175c97df4193094.html), SINK Act 1991:586; [Act 2019:1197 on the Sweden–Greece tax treaty](https://lagen.nu/2019:1197), repealed by SFS 2021:573; Pensionsmyndigheten fact sheet PM 7615 (2026) on guarantee pension; EU Regulation 883/2004; Greek Income Tax Code art. 5B/5C; AADE decisions A.1192/2026 and A.1049/2025; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; e-EFKA circular 6/2026; Law 5355/2026 art. 12).*
