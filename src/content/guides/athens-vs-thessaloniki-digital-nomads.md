@@ -2,14 +2,14 @@
 title: "Athens vs Thessaloniki vs Islands for Digital Nomads (2026)"
 description: "Athens, Thessaloniki or Crete for remote work in 2026: rents per m², coworking, internet, transport, winters, and why your Greek taxes stay the same."
 pubDate: 2026-06-16
-updatedDate: 2026-12-03
+updatedDate: 2026-12-23
 category: "lifestyle"
 image: "/images/guides/athens_vs_islands_hero.png"
 faq:
   - question: "Is Thessaloniki cheaper than Athens for digital nomads?"
     answer: "On rent, yes. RE/MAX transaction data for 2026 puts average rents at €9.8 per square metre in the Municipality of Athens and neighbouring districts against €7.7 in the Thessaloniki area, although the historic centre of Thessaloniki (€11.4) is pricier than the Athens average. Food, coffee and transport are in the same range in both cities."
   - question: "How much does coworking cost in Athens?"
-    answer: "In 2026, a hot desk in Athens typically costs €90 to €200 per month and a day pass €10 to €25, with central spaces at the upper end. Dedicated desks run about €180 to €350 per month."
+    answer: "In 2026, a hot desk in an independent coworking space in Athens typically costs €90 to €200 per month, a dedicated desk about €180 to €350 and a day pass €10 to €25; premium spaces in central districts tend to sit at the upper end. Business-centre chains such as Spaces and Regus list monthly desks at roughly €190 to €400, before VAT."
   - question: "Is the internet in Greece good enough for remote work?"
     answer: "Yes in the cities. Greece's median fixed broadband download speed was about 72 Mbps at the end of 2025 (Ookla data via DataReportal), and fibre is available in central Athens and Thessaloniki. Speed depends on the building, so check which providers serve the exact address before you sign a lease."
   - question: "Can digital nomads live on Crete or Rhodes year-round?"
@@ -52,7 +52,7 @@ Athens is where most digital nomads land first. It has the best infrastructure, 
 
 - **The vibe:** busy, gritty, historic, loud. Koukaki, Psyri, Pangrati and Exarcheia are the neighbourhoods where remote workers cluster; Kolonaki is the expensive one (about €14/m² in 2026).
 - **Internet:** fibre to the home is available across much of the centre from Cosmote, Nova and Vodafone, and 5G coverage is good. Speeds depend on the building, not the city, so check which providers serve the address before you sign. Greece's national median fixed download speed was about 72 Mbps at the end of 2025 ([Ookla data via DataReportal](https://datareportal.com/reports/digital-2026-greece)).
-- **Coworking:** plenty of choice. [Impact Hub Athens](https://athens.impacthub.net) in Psyri is the community-focused option with regular events; Stone Soup and The Cube Athens are two other established spaces. In 2026 a hot desk in an independent space costs about **€90 to €200 per month**, a dedicated desk about €180 to €350 and a day pass **€10 to €25** ([overview, June 2026](https://claratravels.com/best-coworking-spaces-in-athens/)). Business-centre chains such as Spaces and Regus list monthly coworking desks at roughly €190 to €400, before VAT ([workin.space listings](https://workin.space/en/greece/athens?d=month&t=coworking)).
+- **Coworking:** plenty of choice. [Impact Hub Athens](https://athens.impacthub.net) in Psyri is the community-focused option with regular events; Stone Soup and The Cube Athens are two other established spaces. In 2026 a hot desk in an independent space costs about **€90 to €200 per month**, a dedicated desk about €180 to €350 and a day pass **€10 to €25**, with premium spaces in central districts at the upper end ([overview, June 2026](https://claratravels.com/best-coworking-spaces-in-athens/)). Business-centre chains such as Spaces and Regus list monthly coworking desks at roughly €190 to €400, before VAT ([workin.space listings](https://workin.space/en/greece/athens?d=month&t=coworking)).
 - **Transport:** three metro lines, including a direct line to the airport, plus trams and buses. Public transport is cheap; a monthly pass is in the tens of euros.
 - **Flights:** Athens International Airport (ATH) is the national hub with year-round connections across Europe and beyond, and every domestic island route starts here.
 - **Café culture:** you do not need a coworking space. Working from a café over a freddo espresso is normal, and nobody will move you on.
@@ -101,7 +101,7 @@ On rent, yes. RE/MAX transaction data for 2026 puts average rents at €9.8 per 
 
 ### How much does coworking cost in Athens?
 
-In 2026, a hot desk in Athens typically costs €90 to €200 per month and a day pass €10 to €25, with central spaces at the upper end. Dedicated desks run about €180 to €350 per month.
+In 2026, a hot desk in an independent coworking space in Athens typically costs €90 to €200 per month, a dedicated desk about €180 to €350 and a day pass €10 to €25; premium spaces in central districts tend to sit at the upper end. Business-centre chains such as Spaces and Regus list monthly desks at roughly €190 to €400, before VAT.
 
 ### Is the internet in Greece good enough for remote work?
 
@@ -115,4 +115,4 @@ Crete yes: Heraklion and Chania are real cities with coworking spaces and year-r
 
 No. Income tax, EFKA, VAT, the Article 5C tax break and the Digital Nomad Visa rules are national. You generally become Greek tax resident after more than 183 days in Greece within any 12-month period, wherever in Greece you live, and the same filings apply.
 
-*Rules as of December 2026 (sources: [Income Tax Code art. 4](https://www.taxheaven.gr/law/4172/2013/arthro/4) and [art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); rents from RE/MAX Greece 2026 transaction data; internet speeds from Ookla via DataReportal (end of 2025); Thessaloniki Metro opening dates; coworking prices are indicative 2026 ranges from operator listings).*
+*Rules as of December 2026 (sources: [Income Tax Code art. 4](https://www.taxheaven.gr/law/4172/2013/arthro/4) and [art. 5C](https://www.taxheaven.gr/law/4172/2013/arthro/5Γ); rents from RE/MAX Greece 2026 transaction data; internet speeds from Ookla via DataReportal (end of 2025); Thessaloniki Metro opening dates (30 November 2024; Kalamaria extension 27 August 2026); coworking prices are indicative 2026 ranges from operator listings).*

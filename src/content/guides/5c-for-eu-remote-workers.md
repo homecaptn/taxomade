@@ -2,7 +2,7 @@
 title: "Article 5C for Employees & Remote Workers (2026)"
 description: "Article 5C for employees: which employers qualify, remote jobs for foreign companies, payroll, public sector, the 2 July deadline and job changes."
 pubDate: 2026-07-02
-updatedDate: 2026-12-03
+updatedDate: 2026-12-23
 category: "tax"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
@@ -39,7 +39,7 @@ Article 5C halves the income tax on your Greek salary for seven years if you mov
 
 ### Employee of a Greek company
 
-Any Greek employer qualifies, including a company you own if it pays you a salary.
+Any Greek employer qualifies, including a company you own if it pays you a salary. The company's profits are not covered: business run through an IKE does not count as your own business activity under 5C. A salary paid by your own company back home (a German GmbH, a Dutch BV or a US LLC) does not count either, because that is not a Greek employer, unless it employs you through a Greek branch or permanent establishment.
 
 The employer no longer has to increase its headcount. [Law 5222/2025](https://kpmg.com/gr/en/insights/2025/08/tax-updates-06082025.html) (art. 206(7)) repealed the "new job position" paragraph from 28 July 2025. The repeal also applies to applications pending on that date.
 
@@ -56,7 +56,7 @@ Not if your contract is with a company abroad that has no Greek entity or perman
 What the sources support:
 
 - **Employment through a Greek entity.** A move to a Greek group company or branch qualifies. An Employer of Record that is itself a Greek company and employs you under a Greek contract may meet the wording, but there is no AADE guidance on EoR set-ups, so treat it as untested.
-- **The self-employed route.** You register as a sole proprietor in Greece, invoice your clients, and apply for 5C on your business profit. Setup is in [how to register as a freelancer in Greece](/guides/freelancer-setup-greece/), the taxes in [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/). On this route, 20% withholding on Greek clients' fees is calculated on the full gross fee; the exemption is applied when your annual return is assessed (E.2224/2021, paras 18–20).
+- **The self-employed route.** You register as a sole proprietor (an individual business, not an IKE) in Greece, invoice your clients, and apply for 5C on your business profit. Setup is in [how to register as a freelancer in Greece](/guides/freelancer-setup-greece/), the taxes in [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/). On this route, 20% withholding on Greek clients' fees is calculated on the full gross fee; the exemption is applied when your annual return is assessed (E.2224/2021, paras 18–20).
 
 **Disguised-employment risk.** Invoicing your former employer as its only client, on the same hours and instructions as before, can be challenged as disguised employment, in Greece or in the company's country. Several clients and genuinely independent terms reduce that risk. Check this before you resign.
 
