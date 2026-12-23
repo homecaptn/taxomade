@@ -4,6 +4,7 @@ description: "The year you move from Germany to Greece: who taxes which months, 
 pubDate: 2026-11-14
 updatedDate: 2026-12-11
 category: "tax"
+translationOf: "doppelbesteuerung-umzugsjahr-deutschland-griechenland"
 faq:
   - question: "Do I pay tax in Germany and Greece in the year I move?"
     answer: "You file in both, but each country taxes a different part of the year. Germany taxes your income up to the date you leave, plus German-source income afterwards; your Greek earnings after the move only raise the German rate. Greece taxes your worldwide income from your first day of residence and credits German tax on German-source income from that period, up to the Greek tax on it."

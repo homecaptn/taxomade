@@ -48,7 +48,7 @@ Die Einkommensteuer ist eine Jahressteuer. Im Jahr des Wegzugs geben Sie **eine 
 
 Ab dem Folgejahr besteuert Deutschland nur noch deutsche Einkünfte, etwa Mieten aus einer deutschen Immobilie, im Rahmen der beschränkten Steuerpflicht. Beschränkt Steuerpflichtige bekommen keinen Grundfreibetrag. Bleiben mindestens 90 % Ihrer Einkünfte in Deutschland steuerpflichtig, oder liegen Ihre nicht in Deutschland besteuerten Einkünfte unter dem Grundfreibetrag, können Sie auf Antrag als unbeschränkt steuerpflichtig behandelt werden ([§1 Abs. 3 EStG](https://dejure.org/gesetze/EStG/1.html)).
 
-Wie beide Staaten das Umzugsjahr aufteilen und wo Einkünfte doppelt besteuert werden können (eine behaltene deutsche Wohnung, späte Rechnungen, Boni, GmbH-Anteile), erklärt [Doppelbesteuerung im Umzugsjahr vermeiden](/guides/germany-greece-double-tax-year-of-move/) (Englisch).
+Wie beide Staaten das Umzugsjahr aufteilen und wo Einkünfte doppelt besteuert werden können (eine behaltene deutsche Wohnung, späte Rechnungen, Boni, GmbH-Anteile), erklärt [Steuern im Umzugsjahr: Deutschland und Griechenland](/de/ratgeber/doppelbesteuerung-umzugsjahr-deutschland-griechenland/).
 
 ## 3. Das Doppelbesteuerungsabkommen
 
