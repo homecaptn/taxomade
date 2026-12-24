@@ -1,8 +1,8 @@
 ---
 title: "Retiring to Greece: 7% Flat Tax Under Article 5B (2026)"
-description: "Greece's 7% flat tax for foreign pensioners as of 2026: who qualifies, the 31 October deadline, documents, payment, treaty pitfalls, residence and healthcare."
+description: "Greece's 7% flat tax for foreign pensioners (Article 5B, 2026): who qualifies, the 31 October deadline, payment, treaty pitfalls, residence, healthcare."
 pubDate: 2026-10-16
-updatedDate: 2026-12-04
+updatedDate: 2026-12-24
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -125,4 +125,4 @@ Once a year, in one payment, by the last working day of December. No instalments
 
 We check whether the 7% regime pays off in your case, prepare and file the Article 5B application and your annual Greek tax return, and handle the Greek side of the treaty paperwork, such as having your DT-Individual form certified by the Greek tax office. If you also earn income in Greece, see our [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Send us a message with your pension details for a free check.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9 and 16, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 and AADE press release of 25 September 2026; Migration Code (Law 5038/2023) and JMD 225679/2024; UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9 and 16, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 (Gov. Gazette B' 5767/24.09.2026), arts. 3–6, and AADE press release of 25 September 2026; Migration Code (Law 5038/2023), art. 163(8), and JMD 225679/2024 (Gov. Gazette B' 5223/17.09.2024), art. 1(1)(ι); UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026).*

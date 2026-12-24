@@ -2,7 +2,7 @@
 title: "Cost of Living in Greece for Remote Workers (2026)"
 description: "Monthly costs for remote workers in Greece in 2026: rent, food, utilities, transport, health insurance, EFKA and income tax, with realistic ranges."
 pubDate: 2026-06-05
-updatedDate: 2026-12-05
+updatedDate: 2026-12-24
 category: "lifestyle"
 image: "/images/guides/cost_of_living_hero.png"
 faq:
@@ -34,7 +34,7 @@ Expect your costs to fall between **€1,200 and €2,300 per month** all-in. Ar
 
 ### 1. Accommodation: €600 to €1,000
 
-Housing is your biggest variable. Unfurnished local leases run roughly €450 to €650 in 2026 (Thessaloniki or outside the Athens centre at the low end, central Athens around €600 and up; Spitogatos put the average asking rent in central Athens at €12.2 per m² in Q3 2026), but most remote workers look for furnished, move-in-ready apartments via Airbnb, Spotahome or local agents.
+Housing is your biggest variable. Unfurnished local leases run roughly €450 to €650 in 2026 (Thessaloniki or outside the Athens centre at the low end, central Athens around €600 and up; Spitogatos put the average asking rent in the Municipality of Athens at €12.2 per m² in Q3 2026), but most remote workers look for furnished, move-in-ready apartments via Airbnb, Spotahome or local agents.
 
 - In Athens, Crete or Thessaloniki, expect **€600 to €1,000** for a modern, furnished one-bedroom in a good neighbourhood.
 - Tourist hotspots like Mykonos or Santorini demand €1,300 and more and are heavily inflated in summer.
@@ -67,7 +67,7 @@ Electricity, water, building charges (*koinochrista*, the shared costs of the bl
 
 ### 6. Coworking spaces: €150 to €250
 
-A hot desk at an Athens coworking space typically costs €150 to €250 per month; smaller cities are cheaper. Prices vary by location and season.
+As a rough guide, a hot desk at an Athens coworking space costs €150 to €250 per month; smaller cities are cheaper. Prices vary by location and season.
 
 ### 7. Health insurance (visa requirement): €30 to €100
 
@@ -79,7 +79,7 @@ If you register as a freelancer (sole proprietor) in Greece, whether or not you 
 
 ### 9. Income tax: the part most budgets forget
 
-Income tax is not a monthly line, but it is real money. Freelance profit is taxed on a progressive scale from 9% to 44%, and an advance of 55% of next year's tax is collected with every return (27.5% in your first year with business income; 50% from the return for tax year 2027, filed in 2028, under Law 5355/2026, art. 12). If you moved your tax residency to Greece and were not a Greek tax resident in 5 of the last 6 years, [Article 5C](/guides/50-percent-tax-break-article-5c/) halves the taxable base. The full picture is in our [freelancer tax guide](/guides/freelancer-taxes-greece-2026/).
+Income tax is not a monthly line, but it is real money. Freelance profit is taxed on a progressive scale from 9% to 44%, and every return also charges an advance of 55% of the tax on your business income, credited against the following year's tax (27.5% in your first year with business income; 50% from the return for tax year 2027, filed in 2028, under Law 5355/2026, art. 12). If you moved your tax residency to Greece, were not Greek tax resident in 5 of the last 6 years, work here as a sole proprietor or for a Greek employer and stay at least two years, [Article 5C](/guides/50-percent-tax-break-article-5c/) exempts half of that income for seven tax years; you apply by 31 December of the year you start (of the following year if you start after 2 July), and Digital Nomad Visa holders are not eligible. The full picture is in our [freelancer tax guide](/guides/freelancer-taxes-greece-2026/).
 
 ## The reality of seasons
 
@@ -109,4 +109,4 @@ If you register as a freelancer (sole proprietor) in Greece, yes. New freelancer
 
 Greece offers good value, especially outside the tourist islands. Budget around €1,500 a month in Athens or Thessaloniki for a comfortable life; with a furnished flat, coworking and EFKA, plan closer to €2,000. If you are registering a business here, our [ongoing bookkeeping](/greece/ongoing-bookkeeping/) costs from €89/month, with myDATA, VAT returns and the annual tax return included, so the tax side of your budget is a fixed number too.
 
-*Rules as of December 2026 (sources: e-EFKA circular 6/2026; Income Tax Code arts. 5C and 69; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), art. 12; OASA fare decision 80212/2026 (ΦΕΚ Β' 3005/28.05.2026); Spitogatos asking-price report Q3 2026; living-cost, coworking and insurance prices are indicative 2026 ranges).*
+*Rules as of December 2026 (sources: e-EFKA circular 6/2026; Income Tax Code arts. 5C and 69; AADE decision A.1138/2025, art. 4; Law 5355/2026 (Gov. Gazette A' 188/13.11.2026), art. 12; OASA fare decision 80212/2026 (Gov. Gazette B' 3005/28.05.2026); Spitogatos average asking prices Q3 2026; living-cost, coworking and insurance prices are indicative 2026 ranges).*

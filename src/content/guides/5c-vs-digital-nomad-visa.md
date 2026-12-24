@@ -2,7 +2,7 @@
 title: "5C vs Digital Nomad Visa: Why They Don't Mix (2026)"
 description: "Why Digital Nomad Visa holders cannot use Greece's 50% Article 5C tax break as of 2026, how DNV income is taxed, and the routes that do qualify."
 pubDate: 2026-06-25
-updatedDate: 2026-12-04
+updatedDate: 2026-12-24
 category: "tax"
 image: "/images/guides/dnv_mistakes_hero.png"
 faq:
@@ -33,7 +33,7 @@ The DNV, now regulated in [Article 68 of the Migration Code (Law 5038/2023)](htt
 - health insurance and proof of accommodation;
 - a declaration that you will **not work for an employer based in Greece**, and that any self-employment serves clients outside Greece.
 
-It starts as a national (Type-D) visa of up to 12 months, applied for at a Greek consulate before you travel: Law 5275/2026 abolished the in-country route, so you can no longer apply in Greece after a visa-free or tourist entry. A two-year renewable digital nomad residence permit (type "Z.1") can follow, applied for in Greece before the visa expires.
+It starts as a national (Type-D) visa of up to 12 months, applied for at a Greek consulate before you travel. According to [PwC Greece's summary of Law 5275/2026](https://www.pwc.com/gr/en/Legalflash_NewImmigrationLaw_EN.pdf), the law removed the option to apply for the residence permit directly in Greece after a visa-free or tourist entry, so the national visa now has to come first. A two-year renewable digital nomad residence permit (type "Z.1") can follow, applied for in Greece before the visa expires.
 
 ## Why it rules out Article 5C
 
@@ -44,7 +44,7 @@ To qualify for [Article 5C](/guides/50-percent-tax-break-article-5c/), you must 
 3. declare that you will stay at least two years; and
 4. **work in Greece as an employee of a Greek legal entity (or a Greek permanent establishment of a foreign company), or carry on your own individual business in Greece**, registered with the tax office.
 
-The fourth condition is exactly what the DNV excludes. That is why DNV holders cannot use the 50% exemption.
+If they are met, 50% of that Greek employment or business income is exempt for seven tax years. The fourth condition is exactly what the DNV excludes. That is why DNV holders cannot use the 50% exemption.
 
 ## How DNV holders are taxed
 
@@ -52,7 +52,7 @@ A residence permit and tax residence are separate questions. You become Greek ta
 
 ## Remote work for a foreign employer
 
-Working from your laptop in Athens for a foreign company does not trigger Article 5C on its own, whatever your nationality. For EU citizens, the usual route is to register as a sole proprietor in Greece and invoice the former employer, ideally alongside other clients, from the Greek business. Non-EU citizens on a DNV cannot do this, because the permit gives no right to business activity in Greece. More in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/).
+Working from your laptop in Athens for a foreign company does not trigger Article 5C on its own, whatever your nationality. A salary from an employer with no Greek permanent establishment does not count, and that includes your own company back home. For EU citizens, the usual route is to register as a sole proprietor in Greece and invoice the former employer, ideally alongside other clients, from the Greek business. Non-EU citizens on a DNV cannot do this, because the permit gives no right to business activity in Greece. More in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/).
 
 ## Routes that can qualify for non-EU citizens
 
@@ -84,4 +84,4 @@ No. EU citizens can live and work in Greece without a visa and can use Article 5
 
 If you are an EU citizen, or already hold a status that allows work in Greece, the [Article 5C tax calculator](/greece/5c-tax-calculator/) shows what the exemption would save you. We prepare and file the 5C application and the ongoing filings as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/); send us a message for a free check of your situation.
 
-*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) art. 68 (permit "Z.1"), as amended by Law 5275/2026 (Gov. Gazette A' 17/06.02.2026); Income Tax Code arts. 4 and 5C; AADE circular E.2224/2021; AADE 5C FAQ of 2 October 2025, aade.gr).*
+*Rules as of December 2026 (sources: Migration Code (Law 5038/2023) art. 68 (permit "Z.1"), as amended by Law 5275/2026 (Gov. Gazette A' 17/06.02.2026), per PwC Greece legal flash of February 2026; Income Tax Code arts. 4 and 5C; AADE circular E.2224/2021; AADE 5C FAQ of 2 October 2025, aade.gr).*
