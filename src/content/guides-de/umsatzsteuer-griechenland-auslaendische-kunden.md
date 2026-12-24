@@ -95,7 +95,7 @@ Eine verspätete Umsatzsteuererklärung kostet auch ohne Zahllast oder mit Gutha
 
 ### Und die Kleinunternehmerregelung?
 
-Liegt Ihr Umsatz in Griechenland im laufenden und im Vorjahr bei höchstens **10.000 €**, können Sie die griechische [Kleinunternehmerregelung](/guides/vat-small-business-exemption-greece/) (Englisch) wählen ([Art. 44a Umsatzsteuergesetz](https://www.taxheaven.gr/law/5144/2024/arthro/44%CE%B1), AADE-Entscheidung A.1011/2026): keine griechische Umsatzsteuer auf Ihren Inlandsrechnungen, aber auch kein Vorsteuerabzug. Überschreiten Sie die Grenze im Laufe des Jahres, gilt ab der Rechnung, mit der Sie darüber kommen, die Regelbesteuerung. Ob sich das lohnt, hängt von Kunden und Kosten ab; mehr in [Steuern für Selbstständige in Griechenland 2026](/de/ratgeber/steuern-selbststaendige-griechenland-2026/).
+Liegt Ihr Umsatz in Griechenland im laufenden und im Vorjahr bei höchstens **10.000 €**, können Sie die griechische [Kleinunternehmerregelung](/de/ratgeber/kleinunternehmerregelung-griechenland-umsatzsteuer/) wählen ([Art. 44a Umsatzsteuergesetz](https://www.taxheaven.gr/law/5144/2024/arthro/44%CE%B1), AADE-Entscheidung A.1011/2026): keine griechische Umsatzsteuer auf Ihren Inlandsrechnungen, aber auch kein Vorsteuerabzug. Überschreiten Sie die Grenze im Laufe des Jahres, gilt ab der Rechnung, mit der Sie darüber kommen, die Regelbesteuerung. Ob sich das lohnt, hängt von Kunden und Kosten ab; mehr in [Steuern für Selbstständige in Griechenland 2026](/de/ratgeber/steuern-selbststaendige-griechenland-2026/).
 
 ## E-Rechnung: Pflicht seit November 2026, aber nicht für EU-Kunden
 

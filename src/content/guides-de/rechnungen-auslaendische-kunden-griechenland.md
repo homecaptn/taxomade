@@ -82,7 +82,7 @@ Bei gewöhnlichen Dienstleistungen an Privatpersonen (Coaching, Beratung, Nachhi
 
 Ausnahmen gibt es für elektronisch erbrachte Leistungen an EU-Verbraucher über 10.000 € im Jahr (OSS) und für bestimmte Leistungen an Privatkunden außerhalb der EU. Beides steht im [Umsatzsteuer-Ratgeber](/de/ratgeber/umsatzsteuer-griechenland-auslaendische-kunden/).
 
-Nutzen Sie die [Kleinunternehmerregelung](/guides/vat-small-business-exemption-greece/) (Englisch), tragen Ihre Inlandsrechnungen keine Umsatzsteuer und den Vermerk *„Χωρίς Φόρο Προστιθέμενης Αξίας – Απαλλαγή μικρών επιχειρήσεων“*. Für EU-Geschäftskunden gelten weiter die Reverse-Charge-Regeln oben, einschließlich VIES und Φ4.
+Nutzen Sie die [Kleinunternehmerregelung](/de/ratgeber/kleinunternehmerregelung-griechenland-umsatzsteuer/), tragen Ihre Inlandsrechnungen keine Umsatzsteuer und den Vermerk *„Χωρίς Φόρο Προστιθέμενης Αξίας – Απαλλαγή μικρών επιχειρήσεων“*. Für EU-Geschäftskunden gelten weiter die Reverse-Charge-Regeln oben, einschließlich VIES und Φ4.
 
 ## Währung, Umrechnungskurs und Sprache
 

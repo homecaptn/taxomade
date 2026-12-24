@@ -4,6 +4,7 @@ description: "Who qualifies for Greece's €10,000 VAT exemption (art. 44a), how
 pubDate: 2026-11-12
 updatedDate: 2026-12-15
 category: "bookkeeping"
+translationOf: "kleinunternehmerregelung-griechenland-umsatzsteuer"
 image: "/images/guides/timologio_hero.png"
 faq:
   - question: "What is the VAT threshold for small businesses in Greece?"
