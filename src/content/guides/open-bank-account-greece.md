@@ -2,7 +2,7 @@
 title: "Opening a Bank Account in Greece as a Non-Resident (2026)"
 description: "The four major Greek banks, the documents you need, how to open a Greek IBAN remotely, and what banking costs in Greece in 2026."
 pubDate: 2026-05-03
-updatedDate: 2026-12-05
+updatedDate: 2026-12-25
 category: "afm"
 image: "/images/guides/bank_account_hero.png"
 faq:
@@ -77,7 +77,7 @@ Transaction fees dropped sharply in 2025 after government intervention, while th
 
 - **Account maintenance:** Eurobank charges €0.60/month and Alpha and NBG €0.80/month for their account packages; Piraeus charges nothing on payment accounts. Alpha and Eurobank waive the fee if your salary or pension is paid in or you hold €10,000 or more. In 2026 Athens courts found that Alpha and NBG had not informed customers properly before switching them to these packages; both suspended the charge pending new notices, and appeals are pending, so check what applies to your account.
 - **ATM withdrawals:** since 11 August 2025, withdrawing at another Greek bank's ATM is free if your card was issued by a Greek bank, and independent ATMs (Euronet and similar) are capped at €1.50 for those cards. Foreign cards (Revolut, N26, Wise) are not covered by either rule.
-- **Transfers:** since 20 January 2025, fees for transfers to other Greek banks up to €5,000 are capped at €0.50 for the sender and €0.50 for the receiver; instant transfers carry the same cap.
+- **Transfers:** since 20 January 2025, fees for online transfers to other Greek banks of up to €5,000 a day are capped at €0.50 for the sender and €0.50 for the receiver; instant transfers carry the same cap.
 - **IRIS:** instant phone-number payments between individuals are free, with limits of [€1,000 per day and €5,000 per month](https://www.tovima.com/society/greece-raises-iris-payment-limits-for-individuals-and-businesses) since 15 January 2026 (payments to businesses: €1,000 per day, no monthly limit). If you run a business, the rules on accepting IRIS are in the [business bank account guide](/guides/business-bank-account-greece-freelancer-ike/).
 - Incoming wire transfers from outside the SEPA zone may still incur receiving fees.
 
@@ -85,7 +85,7 @@ Transaction fees dropped sharply in 2025 after government intervention, while th
 
 Revolut, N26 and Wise give Greek customers foreign IBANs (Revolut's are Lithuanian). They work for cards and most transfers, but not for IRIS, and occasionally get rejected by payroll or EFKA-related systems.
 
-Two things are changing. Snappi, a Greek digital bank licensed by the ECB, launched in September 2025 for Greek tax residents. And Revolut [received approval for a Greek branch in July 2026](https://www.skai.gr/en/news/business/revolut-gets-bank-of-greece-approval-for-local-branch-plans-greek-iban-rollout), with Greek IBANs announced for "the coming months". Greek press now expects them in early 2027, but Revolut had not confirmed a launch date as of December 2026. Until they arrive, a traditional bank is the safe choice for your tax and EFKA setup.
+Two things are changing. Snappi, a Greek digital bank licensed by the ECB, launched in September 2025 for Greek tax residents. And Revolut [received approval for a Greek branch in July 2026](https://www.skai.gr/en/news/business/revolut-gets-bank-of-greece-approval-for-local-branch-plans-greek-iban-rollout), with Greek IBANs announced for "the coming months". As of December 2026 Revolut had not confirmed a launch date, and customers in Greece still receive Lithuanian IBANs. Until they arrive, a traditional bank is the safe choice for your tax and EFKA setup.
 
 ## Frequently asked questions
 
@@ -109,4 +109,4 @@ Greek taxes can be paid from any SEPA account, and refunds can go to a foreign S
 
 Secure your [AFM](/guides/what-is-greek-afm-number/) first, then choose your route: Alpha's remote onboarding or Eurobank's international unit if you need an account before you arrive, a branch visit otherwise. Once your Greek IBAN is open and you start working, taxomade's [ongoing bookkeeping](/greece/ongoing-bookkeeping/) costs from €89/month: we prepare and file your myDATA submissions, VAT returns and annual tax return. Send us a message for a free compliance check.
 
-*Rules as of December 2026 (sources: Bank of Greece Banking and Credit Committee decision 281/2009; Hellenic Bank Association branch statistics 2025; bank-fee caps on transfers from 20 January 2025 and on ATM withdrawals from 11 August 2025; Alpha Bank and Eurobank onboarding pages; published fee terms of the four systemic banks; IRIS limits from 15 January 2026; Bank of Greece approval of Revolut's Greek branch, July 2026).*
+*Rules as of December 2026 (sources: Bank of Greece Banking and Credit Committee decision 281/2009; Hellenic Bank Association branch statistics 2025; Law 5167/2024, art. 48, on transfer fee caps from 20 January 2025, as amended by Law 5222/2025, art. 271, on ATM withdrawals from 11 August 2025; Alpha Bank and Eurobank onboarding pages; published fee terms of the four systemic banks; IRIS limits from 15 January 2026; Bank of Greece approval of Revolut's Greek branch, July 2026).*

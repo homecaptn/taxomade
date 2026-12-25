@@ -2,7 +2,7 @@
 title: "Setting up as a Freelancer in Greece: The Complete Guide"
 description: "What a new freelancer in Greece must set up: AFM, EFKA from €150.46/month, myDATA, VAT and income tax for 2026, plus the yearly deadline calendar."
 pubDate: 2026-05-14
-updatedDate: 2026-12-05
+updatedDate: 2026-12-25
 category: "bookkeeping"
 translationOf: "selbststaendig-machen-griechenland"
 image: "/images/guides/freelancer_setup_hero.png"
@@ -12,7 +12,7 @@ faq:
   - question: "How much does it cost to be a freelancer in Greece per month?"
     answer: "The fixed monthly cost is EFKA. For your first five years of insurance as a self-employed person you can apply for a reduced class of €150.46 per month; the lowest regular class is €250.77. For most freelancers a €10 unemployment contribution comes on top. Bookkeeping comes on top of that."
   - question: "Do freelancers in Greece have to charge VAT?"
-    answer: "The standard rate is 24%. Invoices to business clients in other EU countries (reverse charge) and to clients outside the EU are usually issued without Greek VAT, but they still go into your VAT returns. Freelancers with simple books who started on or after 1 January 2024 file monthly and can switch to quarterly on request after 24 months."
+    answer: "Generally yes, unless you use the small-business exemption; the standard rate is 24%. Invoices to business clients in other EU countries (reverse charge) and to clients outside the EU are usually issued without Greek VAT, but they still go into your VAT returns. Freelancers with simple books who started on or after 1 January 2024 file monthly and can switch to quarterly on request after 24 months."
   - question: "When is EFKA due for freelancers in Greece?"
     answer: "By the last working day of the month following the contribution month. January's contribution is due by the end of February. You pay by bank transfer using the RF payment code on your EFKA notice. Late payments accrue interest automatically."
   - question: "When is the annual income tax return due in Greece?"
@@ -38,14 +38,14 @@ It can be done alone, but most newcomers use an accountant for the first registr
 
 1. **AFM (tax number):** your foundational number in Greece, applied for online through myAADE. TAXISnet access (the tax portal login) is activated separately. See [what the AFM is](/guides/what-is-greek-afm-number/).
 2. **Business start (έναρξη εργασιών):** you register your activity with the tax authority (AADE) and select your activity codes (KAD), for example software development, consulting or marketing. Registration with the commercial registry (GEMI) is only required if your activity counts as commercial; most freelance professions don't need it. Developers find the right software codes, and how Upwork, Toptal or Deel payouts are invoiced, in our guide to [taxes for IT freelancers and developers](/guides/it-freelancer-developer-taxes-greece/).
-3. **AMKA and EFKA:** AMKA is your social security number. After the business start, apply to EFKA, the social insurance fund, **by the 10th of the following month**. If you miss it, EFKA registers you itself, normally in class 1. The reduced class is only granted on application and runs for five years from the start of your activity, so applying late shortens it.
+3. **AMKA and EFKA:** AMKA is your social security number. After the business start, apply to EFKA, the social insurance fund, **by the 10th of the following month**. If you miss it, EFKA registers you itself, normally in class 1. The reduced class is only granted on application and runs for five years from the start of your first self-employed activity, so applying late shortens it.
 
 ## Monthly costs: EFKA contributions
 
 EFKA contributions are not a percentage of income; you choose a class.
 
 - **Regular classes:** in 2026 the lowest is **€250.77 per month**, plus a €10 unemployment contribution for most freelancers.
-- **New-starter class:** for your first five years of insurance as a self-employed person, you can apply for a reduced class of **€150.46 per month** (2026). It is counted from your first self-employed insurance, not per business.
+- **New-starter class:** for your first five years of insurance as a self-employed person, you can apply for a reduced class of **€150.46 per month** (2026). The five years run from the start of your first self-employed activity and can be used only once, not per business.
 
 Contributions are paid monthly with an RF payment code, due by the last working day of the following month; a Greek bank account makes this easier. More in [EFKA for freelancers](/guides/efka-social-security-freelancers-greece/).
 
@@ -58,7 +58,7 @@ Greece reports every invoice electronically through **myDATA**, the tax authorit
 
 ## Taxes: VAT and income tax
 
-**VAT:** the standard rate is **24%**. Invoices to clients outside the EU, and to business clients in other EU countries under the reverse charge, are usually issued without Greek VAT, but they still go into your returns. Double-entry books, and simple books for businesses started on or after 1 January 2024, file monthly (simple books can switch to quarterly on request after 24 months). Older businesses with simple books file quarterly. If your Greek turnover stays at or below €10,000 in both the current and the previous year, you can opt for the [small-business VAT exemption](/guides/vat-small-business-exemption-greece/) (VAT Code art. 44a, AADE decision A.1011/2026). See [VAT for freelancers with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
+**VAT:** the standard rate is **24%**. Invoices to clients outside the EU, and to business clients in other EU countries under the reverse charge, are usually issued without Greek VAT, but they still go into your returns. Double-entry books, and simple books for businesses started on or after 1 January 2024, file monthly (simple books can switch to quarterly on request after 24 months). Older businesses with simple books file quarterly unless they opt in to monthly returns. If your Greek turnover stays at or below €10,000 in both the current and the previous year, you can opt for the [small-business VAT exemption](/guides/vat-small-business-exemption-greece/) (VAT Code art. 44a, AADE decision A.1011/2026). See [VAT for freelancers with foreign clients](/guides/vat-freelancers-greece-foreign-clients/).
 
 **Income tax** for sole proprietors is progressive. For income from 2026:
 
@@ -71,7 +71,7 @@ Greece reports every invoice electronically through **myDATA**, the tax authorit
 
 Lower rates apply to under-30s and parents. Details in [freelancer taxes in Greece 2026](/guides/freelancer-taxes-greece-2026/).
 
-If you were not Greek tax resident in five of the previous six years, you may qualify for the [Article 5C regime](/guides/50-percent-tax-break-article-5c/): 50% of your income from the registered activity is exempt from income tax. Digital Nomad Visa holders are not eligible. On top of income tax, budget for the [55% advance tax](/guides/hidden-costs-moving-to-greece-advance-tax/) on next year's bill (halved in your first year with business income; Law 5355/2026, art. 12, cuts it to 50% from the return for tax year 2027, filed in 2028) and, from your fourth year, the minimum presumptive income. The trade fee no longer applies to individuals.
+If you were not Greek tax resident in five of the previous six years, you may qualify for the [Article 5C regime](/guides/50-percent-tax-break-article-5c/): for seven tax years, 50% of your income from a Greek sole proprietorship is exempt from income tax, if you commit to staying at least two years. If your activity starts by 2 July, you apply by 31 December of that year; if it starts later, by 31 December of the following year, and your first 5C year is then the following one. Profits of a company such as an IKE are not covered, and Digital Nomad Visa holders are not eligible. On top of income tax, budget for the [55% advance tax](/guides/hidden-costs-moving-to-greece-advance-tax/) on next year's bill (halved in your first year with business income; Law 5355/2026, art. 12, cuts it to 50% from the return for tax year 2027, filed in 2028) and, from your fourth year, the presumptive minimum income (reduced in years four and five). The trade fee for individuals was abolished from tax year 2024 (Law 5162/2024).
 
 ## Your yearly calendar
 
@@ -98,7 +98,7 @@ Due by the last working day of the month after the period. For quarterly filers:
 
 Many expats read about the 5% dividend tax and assume they should open a company (IKE). **The 5% is a tax on company distributions, paid after 22% corporate tax, and has nothing to do with sole-proprietor income.**
 
-An IKE also carries higher fixed costs: the annual trade fee (under Law 5355/2026, arts. 14 and 31, companies pay none for premises outside Attica or on the Attica islands from tax year 2026, premises in the rest of Attica pay half for tax year 2027, and it is abolished from tax year 2028), double-entry bookkeeping and monthly VAT returns. In our experience, ongoing accounting for an IKE costs about twice as much as for a sole proprietorship. For most freelancers, a sole proprietorship, combined with 5C where available, is simpler and cheaper. Details in [setting up an IKE in Greece](/guides/ike-greece-setup-annual-costs/).
+An IKE also carries higher fixed costs: the annual trade fee (under Law 5355/2026, arts. 14 and 31, companies pay none for premises outside Attica or on the Attica islands from tax year 2026, premises in the rest of Attica pay half for tax year 2027, and it is abolished from tax year 2028), double-entry bookkeeping and monthly VAT returns. In our experience, ongoing accounting for an IKE costs about twice as much as for a sole proprietorship. Article 5C does not cover company profits either: the business route applies only to a sole proprietorship, and a salary from a Greek company, including your own IKE, falls under the employment route with its own conditions. For most freelancers, a sole proprietorship, combined with 5C where available, is simpler and cheaper. Details in [setting up an IKE in Greece](/guides/ike-greece-setup-annual-costs/).
 
 ## Frequently asked questions
 
@@ -112,7 +112,7 @@ The fixed monthly cost is EFKA. For your first five years of insurance as a self
 
 ### Do freelancers in Greece have to charge VAT?
 
-The standard rate is 24%. Invoices to business clients in other EU countries (reverse charge) and to clients outside the EU are usually issued without Greek VAT, but they still go into your VAT returns. Freelancers with simple books who started on or after 1 January 2024 file monthly and can switch to quarterly on request after 24 months.
+Generally yes, unless you use the small-business exemption; the standard rate is 24%. Invoices to business clients in other EU countries (reverse charge) and to clients outside the EU are usually issued without Greek VAT, but they still go into your VAT returns. Freelancers with simple books who started on or after 1 January 2024 file monthly and can switch to quarterly on request after 24 months.
 
 ### When is EFKA due for freelancers in Greece?
 
@@ -128,6 +128,6 @@ For most freelancers, a sole proprietorship is simpler and cheaper. An IKE pays 
 
 ## Getting help with the setup
 
-At taxomade, we prepare and file your business start, VAT returns and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89 per month, with myDATA included. Send us a message for a free check of your setup.
+At taxomade, we prepare and file your business start, VAT returns and annual tax return as part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA included. Send us a message for a free check of your setup.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 5C, 15, 29 and 69 (scale under Law 5246/2025); VAT Code art. 44a; Tax Procedure Code art. 53 as amended by Law 5301/2026, art. 37; Law 4387/2016 art. 39; e-EFKA circulars 6/2026 and 14/2022; AADE decisions A.1011/2026, A.1049/2025 and A.1197/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 12, 14 and 31; Law 5297/2026 art. 249; gov.gr process catalogue (mitos.gov.gr) on EFKA registration; deadlines are extended in some years).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5C, 15, 29 and 69 (scale under Law 5246/2025); VAT Code art. 44a; Tax Procedure Code art. 53 as amended by Law 5301/2026, art. 37; Law 4387/2016 art. 39; e-EFKA circulars 6/2026 and 14/2022; AADE decisions A.1011/2026, A.1049/2025, A.1197/2026 and A.1087/2021 as amended by A.1138/2025; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 12, 14 and 31; Law 5162/2024 on the trade fee; Law 5297/2026 art. 249; gov.gr process catalogue (mitos.gov.gr) on EFKA registration; deadlines are extended in some years).*

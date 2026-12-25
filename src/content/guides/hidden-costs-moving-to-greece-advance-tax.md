@@ -2,7 +2,7 @@
 title: "Advance Tax in Greece 2026: 55% Prepayment & Hidden Costs"
 description: "Greece's 55% advance tax explained: how the prepayment works, what changes with Law 5355/2026, plus apostilles, translations and presumptive income."
 pubDate: 2026-06-20
-updatedDate: 2026-12-06
+updatedDate: 2026-12-25
 category: "tax"
 image: "/images/guides/tax_break_hero.png"
 faq:
@@ -13,7 +13,7 @@ faq:
   - question: "When do I pay the advance tax in Greece?"
     answer: "Together with the income tax on your annual return: in full by the end of July, or in up to eight monthly instalments starting in July. Filing early and paying in full earns a small discount."
   - question: "Do I need an apostille and a certified translation for the Article 5C application?"
-    answer: "Usually yes. Foreign documents such as tax residency certificates need an apostille (typically up to about €50 per document, depending on the issuing country) and a certified Greek translation by a translator from the Ministry of Foreign Affairs' register or by a Greek lawyer, typically €15 to €30 per page."
+    answer: "Often, but not always. You only need foreign proof for the years Greek records do not already show you as non-resident. A residence form under the double tax treaty is accepted without an apostille or translation; other foreign documents may need an apostille (typically up to about €50 per document, depending on the issuing country) and a certified Greek translation by a translator from the Ministry of Foreign Affairs' register or by a Greek lawyer, typically €15 to €30 per page."
   - question: "What is the presumptive minimum income for freelancers in Greece?"
     answer: "A minimum taxable profit for freelancers based on the annual minimum wage: €12,320 for tax year 2025 and about €12,880 for 2026 (14 × €920). If you declare less, you are taxed on the minimum unless you contest it. The first three years of activity are exempt, the fourth year is reduced by two thirds, the fifth by one third, and from the sixth year it applies in full."
 ---
@@ -24,7 +24,7 @@ Moving to Greece as a freelancer comes with two well-advertised benefits: the [5
 
 - **Advance tax (prepayment):** with each annual return you also prepay next year's tax: **55%** of the tax on your business income, **27.5%** on the first return with business income. From tax year 2027 (returns filed in 2028) the rate drops to **50%**.
 - **It comes back:** the prepayment is credited against next year's bill, and any excess is refunded. But it has to be in the bank when the return is due.
-- **Documents:** apostilles (typically up to about €50 each) and certified translations (roughly €15 to €30 per page) for the 5C application.
+- **Documents:** apostilles (typically up to about €50 each) and certified translations (roughly €15 to €30 per page) for foreign documents in the 5C application; treaty residence forms need neither.
 - **GEMI and chamber fees:** only for commercial activities.
 - **Presumptive minimum income:** from year four, you can be taxed on a minimum profit based on the minimum wage, even if you declared less (reduced in years four and five).
 
@@ -63,10 +63,12 @@ The prepayment is part of the same payment as your income tax: in full by the en
 
 ## 2. Certified translations and apostilles
 
-To apply for Article 5C, you prove that you were not a Greek tax resident in 5 of the last 6 years, usually with tax residency certificates or equivalent evidence from your previous country. You cannot hand a [German](/guides/moving-to-greece-from-germany-tax-guide/), [British](/guides/moving-to-greece-from-uk-tax-guide/) or other foreign document to the Greek tax office as it is.
+To apply for Article 5C, you prove that you were not a Greek tax resident in 5 of the last 6 years, for the years Greek records do not already show you as non-resident, usually with a tax residence certificate or the treaty residence form from your previous country. Most other [German](/guides/moving-to-greece-from-germany-tax-guide/), [British](/guides/moving-to-greece-from-uk-tax-guide/) or other foreign documents cannot be handed to the Greek tax office as they are.
 
-- **Apostille stamps:** unless exempt under a bilateral or EU rule, foreign public documents need an apostille. Fees are set by the issuing country, typically up to about €50 per document, plus courier fees.
+- **Apostille stamps:** unless an international convention or EU rule exempts them, foreign public documents need an apostille. Fees are set by the issuing country, typically up to about €50 per document, plus courier fees.
 - **Certified translations:** foreign documents submitted to the Greek state are translated into Greek by a translator from the Ministry of Foreign Affairs' register of certified translators or by a Greek lawyer. Market rates are typically €15 to €30 per page, so budget €20 to €70 per document.
+
+Two things reduce the cost. A residence form under the double tax treaty is accepted without an apostille or translation, and tax residence certificates from Cyprus, or from a country that has ratified the convention dispensing with legalisation of certain documents (Law 4231/2014), need no apostille either. And if the application is rejected for missing documents, you can submit them by 31 March of the following year; the tax office then revokes the rejection for the original year ([A.1138/2025](https://www.taxheaven.gr/circulars/51291/a-1138-2025)).
 
 ## 3. GEMI registration and chamber fees
 
@@ -76,7 +78,7 @@ If you do register, expect a registration fee and an annual GEMI fee, plus chamb
 
 ## 4. The presumptive minimum income after year three
 
-The cost many relocation guides skip. Since tax year 2023, Greek freelancers are taxed on at least a presumptive minimum income (τεκμαρτό εισόδημα), even if the declared profit is lower. The basis is the annual minimum wage: €12,320 for tax year 2025 (14 × €880) and about €12,880 for 2026 (14 × €920). Add-ons for staff costs and above-average turnover can raise it; from tax year 2026, Law 5355/2026 (art. 8) drops them if you send your books digitally to AADE, meet the card-terminal rules, had no tax or labour fines and filed all income tax and VAT returns in the previous five years.
+The cost many relocation guides skip. Since tax year 2023, Greek freelancers are taxed on at least a presumptive minimum income (τεκμαρτό εισόδημα), even if the declared profit is lower. The basis is the annual minimum wage: €12,320 for tax year 2025 (14 × €880) and about €12,880 for 2026 (14 × €920). Add-ons for staff costs and above-average turnover can raise it; from tax year 2026, Law 5355/2026 (art. 8) drops them if you meet four conditions together: your accounting data for the year was transmitted to AADE (myDATA), your card terminal is linked and reporting where required, you had no tax, labour or card-acceptance fines in the previous five years, and you filed all income tax and VAT returns for those years.
 
 The phase-in for new businesses:
 
@@ -89,7 +91,7 @@ For a part-time freelancer on the 5C break, this can matter more than any aposti
 
 ## 5. AMKA and KEP visits
 
-If you are a remote employee of a foreign company rather than a freelancer, you do not register a business. You need an AFM (tax number) and an AMKA (social security number). Whether you stay insured at home depends on your setup: a formal posting with an A1 certificate or genuine multi-state work keeps you in your home system; a full-time remote employee living in Greece normally falls under Greek EFKA, which the employer has to arrange. Details in our [EFKA guide](/guides/efka-social-security-freelancers-greece/).
+If you are a remote employee of a foreign company rather than a freelancer, you do not register a business. You need an AFM (tax number) and an AMKA (social security number). Whether you stay insured at home depends on your setup: a formal posting with an A1 certificate or genuine multi-state work keeps you in your home system; a full-time remote employee living in Greece normally falls under Greek EFKA, which the employer has to arrange. Details in our [EFKA guide](/guides/efka-social-security-freelancers-greece/). Note for Article 5C: a salary from a foreign employer without a Greek branch does not qualify; the employment route needs a Greek employer or the Greek permanent establishment of a foreign company.
 
 An accountant can prepare and file your AFM application for you, but AMKA registration is not something accountants usually handle. AMKA is issued once you prove legal residence and becomes fully active once you also prove actual residence, for example with a lease; in practice this still usually means a visit to a KEP (Citizens' Service Centre) or EFKA office. The cost is time rather than money, and it helps to bring a Greek speaker.
 
@@ -113,7 +115,7 @@ Together with the income tax on your annual return: in full by the end of July, 
 
 ### Do I need an apostille and a certified translation for the Article 5C application?
 
-Usually yes. Foreign documents such as tax residency certificates need an apostille (typically up to about €50 per document, depending on the issuing country) and a certified Greek translation by a translator from the Ministry of Foreign Affairs' register or by a Greek lawyer, typically €15 to €30 per page.
+Often, but not always. You only need foreign proof for the years Greek records do not already show you as non-resident. A residence form under the double tax treaty is accepted without an apostille or translation; other foreign documents may need an apostille (typically up to about €50 per document, depending on the issuing country) and a certified Greek translation by a translator from the Ministry of Foreign Affairs' register or by a Greek lawyer, typically €15 to €30 per page.
 
 ### What is the presumptive minimum income for freelancers in Greece?
 
@@ -123,4 +125,4 @@ A minimum taxable profit for freelancers based on the annual minimum wage: €12
 
 Budgeting the prepayment, checking the 5C paperwork before you order translations, and keeping EFKA and VAT on schedule are part of our [ongoing bookkeeping](/greece/ongoing-bookkeeping/), from €89/month, with myDATA, VAT returns and the annual tax return included. We prepare and file your returns; send us a message for a free check of your setup.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 28A–28C (added by Law 5073/2023), 69 and 71, Law 4919/2022, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8 and 12 with the AADE circular notifying them (November 2026), Joint Ministerial Decision 8934/2026 on the 2026 minimum wage (ΦΕΚ Β' 1759/27.03.2026); apostille and translation fees vary by country and provider).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 28A–28C (added by Law 5073/2023), 69 and 71, Law 4919/2022, Income Tax Code art. 5C with AADE decision A.1087/2021 as amended by A.1138/2025 and the AADE 5C FAQ, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) arts. 8, 12 and 53 with the circular notifying them (19 November 2026), Joint Ministerial Decision 8934/2026 on the 2026 minimum wage (ΦΕΚ Β' 1759/27.03.2026); apostille and translation fees vary by country and provider).*
