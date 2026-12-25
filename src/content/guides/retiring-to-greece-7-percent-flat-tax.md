@@ -4,6 +4,7 @@ description: "Greece's 7% flat tax for foreign pensioners (Article 5B, 2026): wh
 pubDate: 2026-10-16
 updatedDate: 2026-12-24
 category: "tax"
+translationOf: "rentner-griechenland-7-prozent-steuer"
 image: "/images/guides/tax_residency_hero.png"
 faq:
   - question: "What is the 7% tax regime for pensioners in Greece?"

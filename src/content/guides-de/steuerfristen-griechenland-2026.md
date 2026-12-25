@@ -109,7 +109,7 @@ Voraussetzung: In 5 der letzten 6 Jahre waren Sie in Griechenland nicht steuerli
 
 ### Artikel 5B (7 % für ausländische Renten)
 
-Für [Artikel 5B](/guides/retiring-to-greece-7-percent-flat-tax/) (Englisch) gilt ebenfalls der Stichtag 2. Juli, die Antragsfrist ist aber der **31. Oktober** ([AADE-Pressemitteilung vom 25.09.2026](https://www.aade.gr/sites/default/files/2026-09/d.t._25.09.2026.pdf); [A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)):
+Für [Artikel 5B](/de/ratgeber/rentner-griechenland-7-prozent-steuer/) gilt ebenfalls der Stichtag 2. Juli, die Antragsfrist ist aber der **31. Oktober** ([AADE-Pressemitteilung vom 25.09.2026](https://www.aade.gr/sites/default/files/2026-09/d.t._25.09.2026.pdf); [A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf)):
 
 - **Umzug bis 2. Juli:** Sie wählen dieses oder das nächste Jahr. Für dieses Jahr Antrag bis 31. Oktober desselben Jahres; für das nächste Jahr Antrag bis 31. Oktober des nächsten Jahres, ab dem die Regelung dann gilt.
 - **Umzug nach dem 2. Juli:** Die Regelung beginnt erst im Folgejahr, Antrag bis 31. Oktober des Folgejahres.
