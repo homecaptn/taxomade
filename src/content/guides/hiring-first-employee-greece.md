@@ -2,14 +2,14 @@
 title: "Hiring Your First Employee in Greece 2026: Costs & ERGANI"
 description: "What it really costs to hire your first employee in Greece in 2026: employer EFKA, 14 salaries, ERGANI II, the digital work card and a worked example."
 pubDate: 2026-10-15
-updatedDate: 2026-12-06
+updatedDate: 2026-12-26
 category: "bookkeeping"
 image: "/images/guides/freelancer_setup_hero.png"
 faq:
   - question: "How much does an employee cost in Greece in 2026?"
     answer: "Roughly 17 times the monthly gross salary per year. An employee on €1,500 gross a month costs the employer about €25,600 a year: 14 salaries (12 months plus Christmas bonus, Easter bonus and leave allowance) plus 21.79% employer social security on each."
   - question: "What is the minimum wage in Greece in 2026?"
-    answer: "€920 gross per month for employees from 1 April 2026, paid 14 times a year. A further increase from 1 April 2027 has been announced, with a target of €1,000 by January 2028; the 2027 amount has not been set."
+    answer: "€920 gross per month for employees from 1 April 2026, paid 14 times a year. The government has announced €960 from 1 April 2027, with a target of €1,000 by January 2028; the amount is only fixed by the joint ministerial decision due in March 2027."
   - question: "What do I have to file before my first employee starts?"
     answer: "As a sole proprietor, register as an employer with e-EFKA to get an employer number (AME); an IKE formed through the GEMI one-stop-shop gets one automatically. Then file the digital hiring declaration in ERGANI II before the first working hour; the employee can then confirm the main terms in MyErgani. Starting without the declaration counts as undeclared work."
   - question: "Can I dismiss an employee during the first year in Greece?"
@@ -49,7 +49,7 @@ The digital work card records each employee's actual start and end of work in re
 
 ## 3. What you pay: wages and contributions
 
-**Minimum wage:** €920 gross a month for employees (€41.09 a day for manual workers) from 1 April 2026. A further increase from 1 April 2027 has been announced, with a target of €1,000 by January 2028; the 2027 amount has not been set yet.
+**Minimum wage:** €920 gross a month for employees (€41.09 a day for manual workers) from 1 April 2026. The government has announced €960 from 1 April 2027, with a target of €1,000 by January 2028; the amount is only fixed by the joint ministerial decision due in March 2027.
 
 **Social security (EFKA)**, standard private-sector rates for 2026:
 
@@ -103,7 +103,7 @@ A probation period of **up to six months** can be agreed. During the **first 12 
 
 ### Hiring someone under Article 5C
 
-If your new employee moves to Greece and qualifies for [Article 5C](/guides/50-percent-tax-break-article-5c/) (not Greek tax resident in 5 of the last 6 years), they give you a copy of their AADE approval decision, and payroll then withholds income tax on only 50% of their salary. EFKA stays on the full gross. That is a real recruiting argument, but only with the approval in hand; the employee side is explained in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/).
+If your new employee moves their tax residence to Greece from an EU/EEA country or a country with a tax cooperation agreement, was not Greek tax resident in 5 of the previous 6 years and declares they will stay at least two years, the job with you can qualify them for [Article 5C](/guides/50-percent-tax-break-article-5c/). They apply themselves in myAADE: by 31 December of the same year if the job starts on or before 2 July, otherwise by 31 December of the following year. Once they give you a copy of the AADE approval decision, payroll withholds income tax on only 50% of their salary, for up to seven tax years. EFKA stays on the full gross. That is a real recruiting argument, but only with the approval in hand; the employee side is explained in [5C for employees and remote workers](/guides/5c-for-eu-remote-workers/).
 
 ## Common mistakes
 
@@ -121,7 +121,7 @@ Roughly 17 times the monthly gross salary per year. An employee on €1,500 gros
 
 ### What is the minimum wage in Greece in 2026?
 
-€920 gross per month for employees from 1 April 2026, paid 14 times a year. A further increase from 1 April 2027 has been announced, with a target of €1,000 by January 2028; the 2027 amount has not been set.
+€920 gross per month for employees from 1 April 2026, paid 14 times a year. The government has announced €960 from 1 April 2027, with a target of €1,000 by January 2028; the amount is only fixed by the joint ministerial decision due in March 2027.
 
 ### What do I have to file before my first employee starts?
 
@@ -135,4 +135,4 @@ During the first 12 months of an open-ended contract, the employer can terminate
 
 We prepare and file the employer registration where needed, the ERGANI II declarations, monthly payroll, the APD and withholding returns, alongside your [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Bookkeeping for a sole proprietor starts from €89/month; IKE bookkeeping and payroll are priced on request. Send us a message before your first hire, not after it.
 
-*Rules as of December 2026 (sources: Joint Ministerial Decision 8934/2026 (ΦΕΚ Β' 1759/27.03.2026), Ministerial Decision 4364/2026 on ERGANI II (ΦΕΚ Β' 759/13.02.2026), Ministry of Labour circular 25291/23.09.2026 on the digital work card, Law 4554/2018, Law 5053/2023, Law 5239/2025, Law 5246/2025, Law 5275/2026, e-EFKA circular 4/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 21; the 2027 minimum wage is not yet set, and the worked example is simplified).*
+*Rules as of December 2026 (sources: Joint Ministerial Decision 8934/2026 (ΦΕΚ Β' 1759/27.03.2026), Ministerial Decision 4364/2026 on ERGANI II (ΦΕΚ Β' 759/13.02.2026), Ministry of Labour circular 25291/23.09.2026 on the digital work card, Law 4554/2018, Law 5053/2023, Law 5239/2025, Law 5246/2025, Law 5275/2026, e-EFKA circular 4/2026, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 21, amending art. 5 of Law 4997/2022; Income Tax Code art. 5C and AADE decision A.1138/2025; the 2027 minimum wage is announced but not yet set, and the worked example is simplified).*

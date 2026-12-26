@@ -2,7 +2,7 @@
 title: "Selling Property in Greece as a Non-Resident: Taxes & Costs 2026"
 description: "Selling Greek property from abroad: the 15% capital gains tax suspended to end-2027, seller costs, certificates, getting paid and tax in your home country."
 pubDate: 2026-11-08
-updatedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: "tax"
 image: "/images/guides/afm_hero.png"
 faq:
@@ -89,7 +89,7 @@ Under most treaties Greece may tax gains on Greek property, but while its tax is
 
 ## Short-term rentals in central Athens and Thessaloniki
 
-New short-term rental registrations are suspended in the 1st, 2nd and 3rd municipal districts of Athens and in the 1st municipal community of Thessaloniki. In these areas, article 5 of Law 5313/2026 adds a rule for sellers. If you sell or give away the property, its registration number in AADE's short-term rental register (ΑΜΑ) is deleted. Inheritance does not trigger this; only transfers during the owner's lifetime do.
+New short-term rental registrations are suspended in the 1st, 2nd and 3rd municipal districts of Athens and in the 1st municipal community of Thessaloniki, currently until 31 December 2027 (joint ministerial decision 216515 ΕΞ 2026). In these areas, article 5 of Law 5313/2026 adds a rule for sellers. If you sell or give away the property, its registration number in AADE's short-term rental register (ΑΜΑ) is deleted. Inheritance does not trigger this; only transfers during the owner's lifetime do.
 
 The new owner cannot register the property again while the suspension lasts. Until then they can live in it or rent it out long term, but not as a short-term rental. If you sell a flat there with an active ΑΜΑ, tell buyers before the preliminary contract and price it accordingly.
 
@@ -137,4 +137,4 @@ Yes. You can sign through an attorney-in-fact, usually your lawyer, under a powe
 
 Often, yes. While the Greek tax is suspended, there is no Greek tax to credit. UK and US residents usually pay their own capital gains tax on the full gain; for UK residents without a permanent establishment in Greece, the 1953 treaty by its wording leaves the gain to the UK anyway. Germany exempts gains from Greek property under the treaty, but they can raise the rate on your other German income.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 41 and 72(33); Law 5162/2024, art. 90; AADE guidance on transfer tax; AADE decisions A.1114/2024, A.1162/2023 (as amended by A.1072/2025) and A.1069/2024; circular E.2075/2024; Law 5306/2026, art. 368; Law 5076/2023, art. 33; Law 5314/2026, arts. 392–396 and 448; Germany–Greece treaty 1966, arts. XIII and XVII; UK–Greece convention 1953, art. VII; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 13, 16 and 51; Law 5313/2026, art. 5, amending art. 111 of Law 4446/2016).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 41 and 72(33); Law 5162/2024, art. 90; AADE guidance on transfer tax; AADE decisions A.1114/2024, A.1162/2023 (as amended by A.1072/2025) and A.1069/2024; circular E.2075/2024; Law 5306/2026, art. 368; Law 5076/2023, art. 33; Law 5314/2026, arts. 392–396 and 448; Germany–Greece treaty 1966, arts. XIII and XVII; UK–Greece convention 1953, art. VII; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 13, 16 and 51; Law 5313/2026, art. 5, amending art. 111 of Law 4446/2016; joint ministerial decision 216515 ΕΞ 2026 (ΦΕΚ Β' 7842/23.12.2026)).*

@@ -2,7 +2,7 @@
 title: "Holiday Home Rental Tax in Greece & Crete (2026)"
 description: "Letting your holiday home in Crete or elsewhere in Greece: AMA registration, stay declarations, climate fee, the 15–45% rent scale and tax at home in 2026."
 pubDate: 2026-11-23
-updatedDate: 2026-12-13
+updatedDate: 2026-12-26
 category: "tax"
 faq:
   - question: "Do I need to register my holiday home in Crete before renting it on Airbnb?"
@@ -61,7 +61,7 @@ Joint inspections by the tourism ministry and AADE bring fines from €5,000.
 
 ### Is Crete affected by the Airbnb registration freeze?
 
-No. New AMA registrations are suspended until 31 December 2026 only in the 1st, 2nd and 3rd municipal districts of Athens and the 1st municipal community of Thessaloniki ([housing ministry](https://stegasi.gov.gr/programs/prosorinoi-periorismoi-stis-vrachychronies-misthoseis/)). The government has announced an extension to 31 December 2027, which takes effect through a joint ministerial decision ([Law 5313/2026, art. 5](https://www.taxheaven.gr/law/5313/2026/arthro/5)). Extending the freeze to parts of Crete has been discussed in the Greek press, but no rule restricts new registrations anywhere on Crete.
+No. New AMA registrations are suspended only in the 1st, 2nd and 3rd municipal districts of Athens and the 1st municipal community of Thessaloniki ([housing ministry](https://stegasi.gov.gr/programs/prosorinoi-periorismoi-stis-vrachychronies-misthoseis/)). Joint ministerial decision [216515 ΕΞ 2026](https://www.taxheaven.gr/circulars/56576/216515-ex-23-12-2026) (ΦΕΚ Β' 7842/23.12.2026), issued under article 111 of Law 4446/2016 as amended by [Law 5313/2026, art. 5](https://www.taxheaven.gr/law/5313/2026/arthro/5), extended both freezes to 31 December 2027. Extending the freeze to parts of Crete has been discussed in the Greek press, but no rule restricts new registrations anywhere on Crete.
 
 ## During the season
 
@@ -146,4 +146,4 @@ Yes. Any rent from a Greek property is Greek-source income, so you file an incom
 
 No. Under the Germany–Greece tax treaty, rent from Greek property is taxed in Greece and exempt in Germany. As Greece is in the EU, it does not raise the rate on your other income either (§ 32b(1) sentence 2 no. 3 EStG).
 
-*Rules as of December 2026 (sources: AADE FAQs on short-term rentals and the climate resilience fee; Law 4446/2016 art. 111 as amended by Law 5313/2026, art. 5; joint ministerial decision 225563 ΕΞ 2025; Income Tax Code arts. 39 and 40 (Law 5246/2025); Laws 5170/2025, 5162/2024 and 5047/2023; AADE decision A.1069/2024; Germany–Greece treaty; § 32b EStG; GOV.UK).*
+*Rules as of December 2026 (sources: AADE FAQs on short-term rentals and the climate resilience fee; Law 4446/2016 art. 111 as amended by Law 5313/2026, art. 5; joint ministerial decisions 225563 ΕΞ 2025 and 216515 ΕΞ 2026 (ΦΕΚ Β' 7842/23.12.2026); Income Tax Code arts. 39 and 40 (Law 5246/2025); Laws 5170/2025, 5162/2024 and 5047/2023; AADE decision A.1069/2024; Germany–Greece treaty; § 32b EStG; GOV.UK).*

@@ -2,7 +2,7 @@
 title: "Greek IKE vs Cyprus Ltd vs UAE Company 2026: Tax Compared"
 description: "Greek IKE, Cyprus Ltd or UAE company in 2026? Corporate tax, dividends, substance, audit and VAT compared, and why living in Greece changes the answer."
 pubDate: 2026-11-03
-updatedDate: 2026-12-06
+updatedDate: 2026-12-26
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -41,9 +41,9 @@ Founders comparing a Greek IKE, a Cyprus Ltd and a UAE company usually start wit
 
 ## Greek IKE
 
-The IKE is taxed at [22% corporate income tax](https://www.taxheaven.gr/law/4172/2013/arthro/58). When profit is paid out, [5% dividend tax](https://www.aade.gr/sites/default/files/2020-02/e2012_2020pro.pdf) is withheld. Profit left in the company carries 22% only.
+The IKE is taxed at [22% corporate income tax](https://www.taxheaven.gr/law/4172/2013/arthro/58). When profit is paid out, [5% dividend tax](https://www.aade.gr/sites/default/files/2020-02/e2012_2020pro.pdf) is withheld. Profit left in the company carries 22% only. With each return the IKE also pays an advance of 80% of that year's corporate tax towards the next year, halved in its first three years (Income Tax Code art. 71); plan the cash flow for it.
 
-Formation takes a few days. The ongoing costs are what count: EFKA for the administrator, the trade fee (under Law 5355/2026, art. 14, no longer due outside Attica and on the Attica islands from tax year 2026, halved for the rest of Attica for tax year 2027 and abolished from tax year 2028), double-entry books and monthly VAT returns, all covered in our [IKE setup and annual costs guide](/guides/ike-greece-setup-annual-costs/). As a rule of thumb, ongoing accounting for an IKE costs about twice as much as for a sole proprietorship. A statutory audit applies only above [size thresholds](https://www.eea.gr/wp-content/uploads/2018/11/elteereyna-gia-ta-oria-ypagogis-ton-oikonomikon-katastaseon-se-elegxo-1.pdf) that a typical founder company stays well below.
+Formation takes a few days. The ongoing costs are what count: EFKA for the administrator, the trade fee (under Law 5355/2026, art. 14, no longer due outside Attica and on the Attica islands from tax year 2026, halved for the rest of Attica for tax year 2027 and abolished from tax year 2028), double-entry books, monthly VAT returns and, since 2 November 2026, [e-invoicing](/guides/mydata-greece-explained/#e-invoicing-b2b-in-greece) for invoices to Greek and non-EU businesses, all covered in our [IKE setup and annual costs guide](/guides/ike-greece-setup-annual-costs/). As a rule of thumb, ongoing accounting for an IKE costs about twice as much as for a sole proprietorship. A statutory audit applies only above [size thresholds](https://www.eea.gr/wp-content/uploads/2018/11/elteereyna-gia-ta-oria-ypagogis-ton-oikonomikon-katastaseon-se-elegxo-1.pdf) that a typical founder company stays well below.
 
 ## Cyprus Ltd
 
@@ -91,7 +91,7 @@ Income from active services is not on the passive list. For such businesses, the
 
 ## Which one fits?
 
-- **You live in Greece and run the business from here:** a Greek IKE often matches reality. Compare it with a sole proprietorship and, if you qualify, the 50% exemption under [Article 5C](/guides/50-percent-tax-break-article-5c/).
+- **You live in Greece and run the business from here:** a Greek IKE often matches reality. Compare it with a sole proprietorship and, if you qualify (not Greek tax resident in 5 of the previous 6 years), the 50% exemption under [Article 5C](/guides/50-percent-tax-break-article-5c/). 5C covers income from your own sole proprietorship or a salary from a Greek employer, not IKE profits or dividends; a salary from a Greek company, even your own IKE, falls under the employment route with its own conditions. A salary from your foreign company without a Greek permanent establishment does not count, and Digital Nomad Visa holders are not eligible.
 - **You plan to live in Cyprus or the UAE:** personal residence and real substance there decide, not the headline rate.
 - **You already own a Cyprus or UAE company and are moving to Greece:** check where it will be managed before you move, with your adviser in that country.
 
@@ -121,4 +121,4 @@ Not automatically. A Qualifying Free Zone Person pays 0% corporate tax on qualif
 
 15%. The Cyprus tax reform raised the rate from 12.5% for tax year 2026 and abolished the deemed dividend distribution rules for profits earned after 31 December 2025.
 
-*Rules as of December 2026 (sources: Greece: Income Tax Code arts. 4, 40, 58, 64 and 66, Law 4172/2013, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 14; Cyprus: 2026 tax reform laws (Official Gazette 31.12.2025), Companies Law Cap. 113 as amended by Law 2(I)/2026; UAE: Federal Decree-Law No. 47 of 2022 as amended, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 73 of 2023, No. 84 of 2025 and No. 131 (2026)).*
+*Rules as of December 2026 (sources: Greece: Income Tax Code arts. 4, 5C, 40, 58, 64, 66 and 71, Law 4172/2013, Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026) art. 14; Cyprus: 2026 tax reform laws (Official Gazette 31.12.2025), Companies Law Cap. 113 as amended by Law 2(I)/2026; UAE: Federal Decree-Law No. 47 of 2022 as amended, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 73 of 2023, No. 84 of 2025 and No. 131 (2026), Ministry of Finance announcement of 7 August 2026).*

@@ -2,7 +2,7 @@
 title: "Auswandern nach Kreta: Steuern & Anmeldung 2026"
 description: "Auswandern nach Kreta: AFM, Anmeldebescheinigung, Steuerwohnsitz, Selbstständigkeit, 5C, Firmengründung und Hauskauf – was Deutsche wissen müssen."
 pubDate: 2026-11-23
-updatedDate: 2026-12-02
+updatedDate: 2026-12-26
 category: "tax"
 faq:
   - question: "Wo beantrage ich auf Kreta eine griechische Steuernummer (AFM)?"
@@ -87,7 +87,7 @@ Gegründet wird digital über die zentrale Gründungsstelle mit Eintrag ins GEMI
 - **Grunderwerbsteuer:** 3 % plus 3 % Gemeindezuschlag auf die Steuer, also **3,09 %** vom höheren Wert aus Kaufpreis und Einheitswert. Wichtig für Schweizer: Wer beim Kauf außerhalb von EU/EWR steuerlich ansässig ist, zahlt bei Verträgen ab dem 1. Juli 2027 15 % statt 3 % ([Gesetz 5355/2026](https://www.taxheaven.gr/law/5355/2026), Art. 16). Entscheidend ist der Steuerwohnsitz, nicht der Pass.
 - **E9 und ENFIA:** Den Erwerb erklären Sie bis zum 31. Januar des Folgejahres auf dem Formular E9. Danach wird jährlich die Immobiliensteuer ENFIA festgesetzt.
 - **Dorfhäuser:** Für die **Hauptwohnung** von in Griechenland Steueransässigen in Orten mit bis zu 1.500 Einwohnern wird die ENFIA 2026 halbiert und entfällt ab 2027 ganz, sofern der Wert 400.000 € nicht übersteigt ([Gesetz 5246/2025](https://www.taxheaven.gr/law/5246/2025/arthro/10)). Auf Kreta betrifft das viele Dörfer, für Ferienhäuser gilt es nicht.
-- **Ferienvermietung:** Jede Kurzzeitvermietung braucht eine Registriernummer (AMA) im [Register der AADE](https://www.aade.gr/sites/default/files/2025-09/FAQs_braxixronias_mistosis_0.pdf), eine Meldung je Aufenthalt und die Klimaresilienzgebühr pro Nacht. Ab der dritten Wohnung gilt die Vermietung als Gewerbe mit Umsatzsteuer. Die Sperre für neue Registrierungen betrifft das Zentrum Athens, nicht Kreta.
+- **Ferienvermietung:** Jede Kurzzeitvermietung braucht eine Registriernummer (AMA) im [Register der AADE](https://www.aade.gr/sites/default/files/2025-09/FAQs_braxixronias_mistosis_0.pdf), eine Meldung je Aufenthalt und die Klimaresilienzgebühr pro Nacht. Ab der dritten Wohnung gilt die Vermietung als Gewerbe mit Umsatzsteuer. Die Sperre für neue Registrierungen gilt bis 31.12.2027 nur im Zentrum von Athen und Thessaloniki (gemeinsamer Ministerialbeschluss 216515 ΕΞ 2026), nicht auf Kreta.
 
 Worauf Sie bei Lage, Grundbuch und Baugenehmigung achten: [Haus kaufen auf Kreta](https://kreta-auswandern.de/leben/haus-kaufen/). Mehr in [AFM und Pflichten für Immobilienkäufer](/guides/afm-greece-property-buyers-non-residents/) und [Mieteinnahmen in Griechenland versteuern](/guides/rental-income-tax-greece-foreign-owners/) (beide Englisch).
 
@@ -125,4 +125,4 @@ Die Grunderwerbsteuer beträgt 3,09 % vom höheren Wert aus Kaufpreis und Einhei
 
 Ja. Die Pauschalsteuer nach Artikel 5B gilt in ganz Griechenland: 7 % auf alle ausländischen Einkünfte, bis zu 15 Jahre lang, wenn Sie eine ausländische Rente beziehen und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren. Den Antrag stellen Sie bis 31. Oktober des Zuzugsjahres oder des Folgejahres, bei Zuzug nach dem 2. Juli bis 31. Oktober des Folgejahres (A.1192/2026). Deutsche Beamtenpensionen bleiben in Deutschland steuerpflichtig.
 
-*Stand der Regeln: Dezember 2026 (Quellen: AADE-Entscheidungen A.1185/2023 und A.1049/2025, Liste der Finanzämter Juli 2026, AADE-Mitteilung zu Art. 5B vom 25.09.2026; Anmeldebescheinigung auf mitos.gov.gr; Einkommensteuergesetz Art. 4, 5B, 5C; Umsatzsteuergesetz Art. 38; EFKA-Rundschreiben 6/2026; Gesetze 5246/2025 und 5355/2026; AADE-FAQ zur Kurzzeitvermietung).*
+*Stand der Regeln: Dezember 2026 (Quellen: AADE-Entscheidungen A.1185/2023 und A.1049/2025, Liste der Finanzämter Juli 2026, AADE-Mitteilung zu Art. 5B vom 25.09.2026; Anmeldebescheinigung auf mitos.gov.gr; Einkommensteuergesetz Art. 4, 5B, 5C; Umsatzsteuergesetz Art. 38; EFKA-Rundschreiben 6/2026; Gesetze 5246/2025 und 5355/2026; AADE-FAQ zur Kurzzeitvermietung; gemeinsamer Ministerialbeschluss 216515 ΕΞ 2026, ΦΕΚ Β' 7842/23.12.2026).*
