@@ -86,7 +86,7 @@ Betroffen sind deutsche Staatsangehörige mit mindestens fünf Jahren unbeschrä
 1. **Abmeldebescheinigung**, datiert passend zur Ankunft in Griechenland.
 2. **Griechische Anmeldung** mit griechischer Adresse im Steuerregister und Beginn der Tätigkeit oder Anstellung.
 3. **Deutsche Ansässigkeitsbescheinigung** für frühere Jahre; die AADE kann sie beim Antrag nach Artikel 5C verlangen.
-4. **Griechische Ansässigkeitsbescheinigung** der AADE, online auf Griechisch und Englisch ([Greek tax residence certificate](/guides/greek-tax-residency-certificate/), Englisch).
+4. **Griechische Ansässigkeitsbescheinigung** der AADE, online auf Griechisch und Englisch ([Ansässigkeitsbescheinigung beantragen](/de/ratgeber/ansaessigkeitsbescheinigung-griechenland/)).
 5. **Deutscher Steuerbescheid und Lohnsteuerbescheinigung** für das Umzugsjahr, Ihr Beleg für jede Anrechnung in Griechenland.
 
 Bleibt es bei doppelter Besteuerung, können Sie bei der Finanzverwaltung des Staates, in dem Sie ansässig sind, ein Verständigungsverfahren nach Art. XX beantragen.

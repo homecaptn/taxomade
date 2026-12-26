@@ -2,7 +2,7 @@
 title: "Moving to Greece from the Netherlands: Tax Guide (2026)"
 description: "Moving from the Netherlands to Greece: BRP deregistration, the M return, the 1981 treaty, AOW, pensions, exit tax and the Greek setup."
 pubDate: 2026-10-19
-updatedDate: 2026-12-21
+updatedDate: 2026-12-26
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -90,7 +90,7 @@ Working permanently from Greece normally puts you under EFKA, and your Dutch emp
 
 ## 7. Retirees
 
-**Pensions.** Your occupational pension and AOW are taxed in Greece. Until you arrange otherwise, Dutch payers keep withholding wage tax. To stop this, you send the Belastingdienst an [exemption request (vrijstelling van loonheffing)](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/verzoek_vrijstelling_inhouding_loonbelasting_premie_volksverzekeringen) with a residence declaration stamped by your Greek tax office, once for each payer (SVB, pension fund, UWV). Tax already withheld is reclaimed through your Dutch non-resident return. If you live abroad when you reach AOW age, you [apply yourself](https://www.netherlandsworldwide.nl/retiring), ideally six months ahead.
+**Pensions.** Your occupational pension and AOW are taxed in Greece. Until you arrange otherwise, Dutch payers keep withholding wage tax. To stop this, you send the Belastingdienst an [exemption request (vrijstelling van loonheffing)](https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/themaoverstijgend/programmas_en_formulieren/verzoek_vrijstelling_inhouding_loonbelasting_premie_volksverzekeringen) once for each payer (SVB, pension fund, UWV), with proof that you are taxed in Greece on your worldwide income. AADE no longer fills in foreign forms such as the Belastingdienst's residence statement; the Belastingdienst also accepts other proof, such as your latest Greek tax assessment with the return. Whether it accepts the Greek [tax residence certificate](/guides/greek-tax-residency-certificate/) from myAADE, check beforehand. Tax already withheld is reclaimed through your Dutch non-resident return. If you live abroad when you reach AOW age, you [apply yourself](https://www.netherlandsworldwide.nl/retiring), ideally six months ahead.
 
 **Exit assessment.** Pension and annuity rights built up with tax relief also receive a conserverende aanslag. You pay nothing as long as you follow Dutch rules, for example by not buying out (afkopen) the pension or an annuity (lijfrente); after 10 years you can request remission.
 
@@ -132,4 +132,4 @@ A protective assessment on pension rights built up with tax relief and, for owne
 
 Yes, if you were not Greek tax resident in 5 of the last 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decisions A.1192/2026 and A.1049/2025; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; Law 5355/2026 art. 12; e-EFKA circular 6/2026).*
+*Rules as of December 2026 (sources: [Netherlands–Greece tax convention of 16 July 1981](https://zoek.officielebekendmakingen.nl/trb-1981-178.pdf), arts. 4, 10, 14–17, 19, 20, 23; Belastingdienst notes on the wage tax exemption request; AADE FAQ on the tax residence certificate of 23 December 2025; [Belastingdienst: conserverende aanslag](https://www.belastingdienst.nl/wps/wcm/connect/nl/buitenland/content/conserverende-aanslag-bij-emigratie) and M-aangifte; [government.nl: BRP deregistration](https://www.government.nl/faq/when-should-i-deregister-from-the-personal-records-database); SVB and CAK; Income Tax Code arts. 5B and 5C; AADE decisions A.1192/2026 and A.1049/2025; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; Law 5355/2026 art. 12; e-EFKA circular 6/2026).*

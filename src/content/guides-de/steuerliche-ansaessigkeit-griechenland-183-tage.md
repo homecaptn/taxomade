@@ -76,7 +76,7 @@ Wer seine Wohnung in Deutschland behält, kommt damit fast immer zur zweiten Stu
 
 ### Die Ansässigkeitsbescheinigung
 
-Ihre griechische Ansässigkeit weisen Sie im Ausland mit einer **Ansässigkeitsbescheinigung** nach, die die AADE online ausstellt. Ausländische Finanzämter, Kunden oder Banken verlangen sie häufig. Wie Sie sie beantragen: [Greek tax residence certificate](/guides/greek-tax-residency-certificate/) (Englisch).
+Ihre griechische Ansässigkeit weisen Sie im Ausland mit einer **Ansässigkeitsbescheinigung** nach, die die AADE online ausstellt. Ausländische Finanzämter, Kunden oder Banken verlangen sie häufig. Wie Sie sie beantragen: [Ansässigkeitsbescheinigung in Griechenland beantragen](/de/ratgeber/ansaessigkeitsbescheinigung-griechenland/).
 
 ## Wann sich die Ansässigkeit lohnt
 

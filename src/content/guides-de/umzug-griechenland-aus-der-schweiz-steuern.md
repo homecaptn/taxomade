@@ -2,7 +2,7 @@
 title: "Umzug nach Griechenland aus der Schweiz: Steuern 2026"
 description: "Von der Schweiz nach Griechenland: Abmeldung, Ende der Steuerpflicht, DBA 1983, AHV, Pensionskasse, Säule 3a, Quellensteuer und Anmeldung in Griechenland."
 pubDate: 2026-11-28
-updatedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "moving-to-greece-from-switzerland-tax-guide"
 faq:
@@ -11,7 +11,7 @@ faq:
   - question: "Wird meine AHV-Rente in Griechenland oder in der Schweiz besteuert?"
     answer: "AHV-Renten sowie Renten aus privatrechtlichen Pensionskassen und der Säule 3a an Personen mit Wohnsitz in Griechenland werden in der Schweiz nicht an der Quelle besteuert; Sie deklarieren sie in Griechenland. Renten aus einem öffentlich-rechtlichen Arbeitsverhältnis bleiben in der Schweiz steuerpflichtig, ausser Sie sind griechischer Staatsangehöriger."
   - question: "Wird beim Bezug der Säule 3a nach dem Wegzug Quellensteuer fällig?"
-    answer: "Ja. Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a an Personen im Ausland unterliegen immer der Quellensteuer. Weil das Abkommen mit Griechenland das Besteuerungsrecht Griechenland zuweist, können Sie die Steuer innert drei Jahren nach der Auszahlung zurückfordern, mit einer Bestätigung der griechischen Steuerbehörde."
+    answer: "Ja. Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a an Personen im Ausland unterliegen immer der Quellensteuer. Weil das Abkommen mit Griechenland das Besteuerungsrecht Griechenland zuweist, können Sie die Steuer innert drei Jahren nach der Auszahlung zurückfordern, mit einem Nachweis der griechischen Steuerbehörde. Weil die AADE ausländische Formulare nicht mehr ausfüllt, klären Sie vorab mit dem Kanton, welcher Nachweis genügt."
   - question: "Gibt es eine Wegzugssteuer, wenn ich von der Schweiz nach Griechenland ziehe?"
     answer: "Nicht auf Privatvermögen: Private Kapitalgewinne auf Aktien, Fonds oder Krypto sind in der Schweiz steuerfrei. Selbstständige, die Geschäftsvermögen ins Ausland überführen, können auf den stillen Reserven besteuert werden."
   - question: "Kann ich als Schweizerin oder Schweizer den griechischen 50-%-Steuervorteil (Artikel 5C) nutzen?"
@@ -79,7 +79,7 @@ Eine Krankenversicherung in der Schweiz ist nach dem Wegzug nicht mehr obligator
 
 **Säule 3a.** Das Guthaben können Sie bei der definitiven Ausreise vollständig beziehen; die EU-Sperre gilt nur für den obligatorischen BVG-Teil.
 
-**Quellensteuer auf Kapitalleistungen.** Beziehen Sie Kapital, solange Sie in der Schweiz wohnen, wird es dort getrennt vom übrigen Einkommen zu einem reduzierten Satz besteuert. Nach dem Wegzug zieht die Vorsorgeeinrichtung die Quellensteuer ihres Sitzkantons ab, bei Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a immer, auch wenn ein Abkommen etwas anderes vorsieht. Weil das Abkommen das Besteuerungsrecht Griechenland zuweist, erstattet der Kanton die Steuer zinslos zurück, wenn Sie das amtliche Formular **innert drei Jahren nach der Auszahlung** einreichen, mit einer Bestätigung der griechischen Steuerbehörde, dass sie von der Leistung Kenntnis hat und Sie bei Fälligkeit in Griechenland ansässig waren ([Merkblatt Kanton Aargau](https://ag.ch/media/kanton-aargau/dfr/dokumente/steuern/quellensteuer/quellensteuer-arbeitnehmende/qust-merkblaetter/qust-privatrecht-vorsorgeleistungen-2025.pdf)). Griechenland kann die Leistung dann besteuern. Kapital aus öffentlich-rechtlichen Vorsorgeeinrichtungen bleibt in der Schweiz besteuert, ausser Sie sind griechischer Staatsangehöriger.
+**Quellensteuer auf Kapitalleistungen.** Beziehen Sie Kapital, solange Sie in der Schweiz wohnen, wird es dort getrennt vom übrigen Einkommen zu einem reduzierten Satz besteuert. Nach dem Wegzug zieht die Vorsorgeeinrichtung die Quellensteuer ihres Sitzkantons ab, bei Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a immer, auch wenn ein Abkommen etwas anderes vorsieht. Weil das Abkommen das Besteuerungsrecht Griechenland zuweist, erstattet der Kanton die Steuer zinslos zurück, wenn Sie das amtliche Formular **innert drei Jahren nach der Auszahlung** einreichen, mit einer Bestätigung der griechischen Steuerbehörde, dass sie von der Leistung Kenntnis hat und Sie bei Fälligkeit in Griechenland ansässig waren ([Merkblatt Kanton Aargau](https://ag.ch/media/kanton-aargau/dfr/dokumente/steuern/quellensteuer/quellensteuer-arbeitnehmende/qust-merkblaetter/qust-privatrecht-vorsorgeleistungen-2025.pdf)). Die AADE füllt ausländische Formulare allerdings nicht mehr aus; welche griechischen Unterlagen der Kanton stattdessen akzeptiert, etwa die [Ansässigkeitsbescheinigung](/de/ratgeber/ansaessigkeitsbescheinigung-griechenland/) und den griechischen Steuerbescheid, klären Sie vorab. Griechenland kann die Leistung dann besteuern. Kapital aus öffentlich-rechtlichen Vorsorgeeinrichtungen bleibt in der Schweiz besteuert, ausser Sie sind griechischer Staatsangehöriger.
 
 Wie Griechenland eine bestimmte Kapitalleistung behandelt, auch unter 5B, braucht eine Einzelprüfung. Planen Sie den Zeitpunkt vor der Abmeldung.
 
@@ -122,7 +122,7 @@ Sind Sie vor Monaten umgezogen und haben weder den Wegzug noch die griechische A
 
 ## Unsere Preise
 
-Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/de/buchhaltung-griechenland/) ab **89 €/Monat**, inklusive myDATA, Mehrwertsteuerabrechnungen und Jahressteuererklärung, auf Deutsch, Englisch, Spanisch oder Griechisch. Den Schweizer Wegzug begleitet Ihr Treuhänder; wir liefern ihm die griechischen Unterlagen, etwa die Bestätigung für die Rückforderung der Quellensteuer. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
+Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/de/buchhaltung-griechenland/) ab **89 €/Monat**, inklusive myDATA, Mehrwertsteuerabrechnungen und Jahressteuererklärung, auf Deutsch, Englisch, Spanisch oder Griechisch. Den Schweizer Wegzug begleitet Ihr Treuhänder; wir liefern ihm die griechischen Unterlagen, etwa die Ansässigkeitsbescheinigung für die Rückforderung der Quellensteuer. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
 
 ## Häufige Fragen
 
@@ -136,7 +136,7 @@ AHV-Renten sowie Renten aus privatrechtlichen Pensionskassen und der Säule 3a a
 
 ### Wird beim Bezug der Säule 3a nach dem Wegzug Quellensteuer fällig?
 
-Ja. Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a an Personen im Ausland unterliegen immer der Quellensteuer. Weil das Abkommen mit Griechenland das Besteuerungsrecht Griechenland zuweist, können Sie die Steuer innert drei Jahren nach der Auszahlung zurückfordern, mit einer Bestätigung der griechischen Steuerbehörde.
+Ja. Kapitalleistungen aus privatrechtlicher Vorsorge und der Säule 3a an Personen im Ausland unterliegen immer der Quellensteuer. Weil das Abkommen mit Griechenland das Besteuerungsrecht Griechenland zuweist, können Sie die Steuer innert drei Jahren nach der Auszahlung zurückfordern, mit einem Nachweis der griechischen Steuerbehörde. Weil die AADE ausländische Formulare nicht mehr ausfüllt, klären Sie vorab mit dem Kanton, welcher Nachweis genügt.
 
 ### Gibt es eine Wegzugssteuer, wenn ich von der Schweiz nach Griechenland ziehe?
 
@@ -146,4 +146,4 @@ Nicht auf Privatvermögen: Private Kapitalgewinne auf Aktien, Fonds oder Krypto 
 
 Ja, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren und entweder bei einem griechischen Arbeitgeber anfangen oder in Griechenland ein Einzelunternehmen anmelden. Inhaber eines Digital Nomad Visa sind nicht berechtigt.
 
-*Stand der Regeln: Dezember 2026 (Quellen: DBG Art. 3, 8 und 40; DBA Schweiz–Griechenland vom 16. Juni 1983, SR 0.672.937.21, Art. 10, 11, 13, 18, 19 und 22, mit Protokoll vom 4. November 2010; ESTV-Tabelle der Steuerentlastungen 2026; Freizügigkeitsabkommen Schweiz–EU; EU-Verordnung 883/2004; AHV-Merkblatt 10.02, Stand 1. Januar 2025; BSV-FAQ zur Barauszahlung; Sicherheitsfonds BVG, Barauszahlung nach Ausreise; Merkblatt Quellenbesteuerung privatrechtlicher Vorsorgeleistungen, Kanton Aargau 2025; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; AADE-Handbuch zu Art. 5A–5C, Version 3.0 vom 7. Dezember 2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*
+*Stand der Regeln: Dezember 2026 (Quellen: DBG Art. 3, 8 und 40; DBA Schweiz–Griechenland vom 16. Juni 1983, SR 0.672.937.21, Art. 10, 11, 13, 18, 19 und 22, mit Protokoll vom 4. November 2010; ESTV-Tabelle der Steuerentlastungen 2026; Freizügigkeitsabkommen Schweiz–EU; EU-Verordnung 883/2004; AHV-Merkblatt 10.02, Stand 1. Januar 2025; BSV-FAQ zur Barauszahlung; Sicherheitsfonds BVG, Barauszahlung nach Ausreise; Merkblatt Quellenbesteuerung privatrechtlicher Vorsorgeleistungen, Kanton Aargau 2025; AADE-FAQ zur Ansässigkeitsbescheinigung vom 23. Dezember 2025; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; AADE-Handbuch zu Art. 5A–5C, Version 3.0 vom 7. Dezember 2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*

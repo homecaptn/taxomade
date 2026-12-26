@@ -2,7 +2,7 @@
 title: "Moving to Greece from Switzerland: Tax and Setup Guide 2026"
 description: "Moving from Switzerland to Greece: tax residence, the 1983 treaty, AHV and pension fund money, pillar 3a, health insurance and the Greek tax setup."
 pubDate: 2026-10-23
-updatedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "umzug-griechenland-aus-der-schweiz-steuern"
 image: "/images/guides/tax_residency_hero.png"
@@ -70,7 +70,7 @@ Private capital gains on shares, funds and crypto are tax-free in Switzerland, s
 
 **Pension fund (BVG).** Leaving for an EU state, you cannot take [the mandatory part in cash](https://sfbvg.ch/en/tasks/cash-payment-on-departure-abroad) if you are compulsorily insured there, as freelancers and employees in Greece are. It stays in a Swiss vested benefits account until you draw it, at the earliest five years before the reference age; the supra-mandatory part can be paid out. Whether you are compulsorily insured in Greece is confirmed by the Greek authority through the Sicherheitsfonds BVG, for Greece no earlier than 366 days after you leave Switzerland.
 
-**Lump sums and pillar 3a.** A lump sum taken while you still live in Switzerland is taxed there at the reduced rate for capital benefits. Taken after the move, Switzerland withholds tax at source. For private-law pension funds and pillar 3a, [Greek residents can reclaim it](https://www.sz.ch/public/upload/assets/84283/Merkblatt_Quellenbesteuerung_privatrechtlicher_Vorsorgeleistungen_an_Personen_ohne_Wohnsitz_oder_Aufenthalt_in_der_Schweiz_Stand_1_Januar_2025.pdf?fp=3) within three years, with a confirmation that the Greek tax office knows about the payment; Greece may then tax it. Lump sums from public-law pension funds stay taxed in Switzerland unless you are a Greek national. Pillar 3a can be withdrawn in full when you leave; the EU block applies only to the mandatory BVG part. How Greece treats a given lump sum, including under 5B, needs an individual check, so plan the timing before you deregister.
+**Lump sums and pillar 3a.** A lump sum taken while you still live in Switzerland is taxed there at the reduced rate for capital benefits. Taken after the move, Switzerland withholds tax at source. For private-law pension funds and pillar 3a, [Greek residents can reclaim it](https://www.sz.ch/public/upload/assets/84283/Merkblatt_Quellenbesteuerung_privatrechtlicher_Vorsorgeleistungen_an_Personen_ohne_Wohnsitz_oder_Aufenthalt_in_der_Schweiz_Stand_1_Januar_2025.pdf?fp=3) within three years, with a confirmation that the Greek tax office knows about the payment; Greece may then tax it. AADE no longer fills in foreign forms, so check with the canton beforehand which Greek documents it accepts instead, such as the [tax residence certificate](/guides/greek-tax-residency-certificate/) and your Greek tax assessment. Lump sums from public-law pension funds stay taxed in Switzerland unless you are a Greek national. Pillar 3a can be withdrawn in full when you leave; the EU block applies only to the mandatory BVG part. How Greece treats a given lump sum, including under 5B, needs an individual check, so plan the timing before you deregister.
 
 **Retirees with only a Swiss pension** generally [stay in Swiss health insurance](https://www.bag.admin.ch/de/krankenversicherung-bezueger-und-bezuegerinnen-einer-schweizerischen-rente-im-ausland) at country-specific premiums and register for Greek care with form S1. With **Article 5B**, your foreign income is taxed at 7% for 15 years if you were not Greek tax resident in 5 of the previous 6 years; see section 7 for the deadlines and how Swiss tax is credited ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
 
@@ -94,7 +94,7 @@ For **Article 5B**, if you receive a foreign pension and were not Greek tax resi
 
 ## How we can help
 
-At taxomade, we prepare and file the Greek side: tax and business registration, the 5C or 5B application, and [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month** with myDATA, VAT returns and your annual tax return included, in English, German, Spanish or Greek. The Swiss exit stays with your Treuhänder; we share the Greek documents they need, such as the confirmation for reclaiming withholding tax on a lump sum. Send us a message on WhatsApp or via the contact form for a free check.
+At taxomade, we prepare and file the Greek side: tax and business registration, the 5C or 5B application, and [ongoing bookkeeping](/greece/ongoing-bookkeeping/) from **€89/month** with myDATA, VAT returns and your annual tax return included, in English, German, Spanish or Greek. The Swiss exit stays with your Treuhänder; we share the Greek documents they need, such as the tax residence certificate for reclaiming withholding tax on a lump sum. Send us a message on WhatsApp or via the contact form for a free check.
 
 ## Frequently asked questions
 
@@ -118,4 +118,4 @@ No. Under the EU–Switzerland free movement agreement, Swiss citizens can live 
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: DBG art. 3, 8 and 40; Switzerland–Greece tax treaty of 16 June 1983, SR 0.672.937.21, arts. 10, 11, 13, 18, 19 and 22, with protocol of 4 November 2010; ESTV table of treaty relief 2026; EU–Switzerland Agreement on the Free Movement of Persons; EU Regulation 883/2004; FZG art. 5 and 25f; AHV leaflet 10.02; Sicherheitsfonds BVG, cash payment after departure; cantonal leaflets on withholding tax on private-law pension benefits, 2025; Greek Income Tax Code art. 5B/5C; AADE decisions A.1049/2025 and A.1192/2026; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; e-EFKA circular 6/2026; Law 5355/2026, art. 12).*
+*Rules as of December 2026 (sources: DBG art. 3, 8 and 40; Switzerland–Greece tax treaty of 16 June 1983, SR 0.672.937.21, arts. 10, 11, 13, 18, 19 and 22, with protocol of 4 November 2010; ESTV table of treaty relief 2026; EU–Switzerland Agreement on the Free Movement of Persons; EU Regulation 883/2004; FZG art. 5 and 25f; AHV leaflet 10.02; Sicherheitsfonds BVG, cash payment after departure; cantonal leaflets on withholding tax on private-law pension benefits, 2025; AADE FAQ on the tax residence certificate of 23 December 2025; Greek Income Tax Code art. 5B/5C; AADE decisions A.1049/2025 and A.1192/2026; AADE manual on Articles 5A–5C v3.0 of 7 December 2026; e-EFKA circular 6/2026; Law 5355/2026, art. 12).*

@@ -2,7 +2,7 @@
 title: "Moving to Greece from the UK: Tax and Setup Guide (2026)"
 description: "Moving from the UK to Greece: UK tax exit, the 1953 treaty, pensions, ISAs, National Insurance, visas and the Greek setup for freelancers and retirees."
 pubDate: 2026-10-14
-updatedDate: 2026-12-22
+updatedDate: 2026-12-26
 category: "tax"
 image: "/images/guides/tax_residency_hero.png"
 faq:
@@ -79,7 +79,7 @@ You become Greek tax resident with your main home or centre of life here, or onc
 
 ## 5. Pensions, ISAs and UK property
 
-**State Pension and private pensions.** Under Article X of the treaty, pensions paid to a Greek resident are exempt from UK tax if they are taxed in Greece. The State Pension keeps its [yearly increase](https://www.gov.uk/state-pension-if-you-retire-abroad/rates-of-state-pension) because Greece is in the EEA. You claim the exemption with HMRC's [DT-Individual form](https://www.gov.uk/tax-uk-income-live-abroad/taxed-twice), certified by the Greek tax office. In Greece they are taxed on the normal scale, or at 7% under Article 5B.
+**State Pension and private pensions.** Under Article X of the treaty, pensions paid to a Greek resident are exempt from UK tax if they are taxed in Greece. The State Pension keeps its [yearly increase](https://www.gov.uk/state-pension-if-you-retire-abroad/rates-of-state-pension) because Greece is in the EEA. You claim the exemption with HMRC's [DT-Individual form](https://www.gov.uk/tax-uk-income-live-abroad/taxed-twice). AADE no longer fills in foreign forms, but HMRC's notes allow a separate certificate instead, so you send the form with your Greek [tax residence certificate](/guides/greek-tax-residency-certificate/) from myAADE; check with your pension provider or HMRC beforehand that this is enough. In Greece they are taxed on the normal scale, or at 7% under Article 5B.
 
 **UK government pensions.** Under Article VIII, pensions paid by the UK government or out of funds it created (civil service, armed forces) remain taxable only in the UK, unless you are a Greek national and not a British one. NHS, teachers', police and local-government pensions need a scheme-by-scheme check.
 
@@ -152,4 +152,4 @@ You can keep it but you cannot pay in while you are non-UK resident, and you mus
 
 From 6 April 2026, voluntary Class 2 contributions for periods abroad are abolished; earlier tax years can still be filled. New Class 3 applicants need ten continuous years of UK residence or ten qualifying years, and pay a higher rate. Existing Class 3 payers continue unchanged; if you were already paying Class 2 from abroad, you can apply to move to Class 3 under the old eligibility rules before 6 April 2027.
 
-*Rules as of December 2026 (sources: HMRC RDR3 Statutory Residence Test guidance; UK–Greece double taxation convention of 1953, arts. II, VII, VIII, IX, X and XV, and HMRC DTRM DT8252–DT8253; HMRC guidance on P85, ISAs, non-resident CGT, the 4-year FIG regime and long-term UK residence for inheritance tax; HMRC policy paper on voluntary National Insurance abroad from 6 April 2026; DWP guidance on State Pension abroad; UK–EU Protocol on Social Security Coordination; Greek Income Tax Code art. 5A–5C; Law 5313/2026; AADE decisions A.1192/2026 and A.1049/2025; Migration Code (Law 5038/2023) as amended by Law 5275/2026; e-EFKA circular 6/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 16).*
+*Rules as of December 2026 (sources: HMRC RDR3 Statutory Residence Test guidance; UK–Greece double taxation convention of 1953, arts. II, VII, VIII, IX, X and XV, and HMRC DTRM DT8252–DT8253; HMRC form DT-Individual notes (note 4); AADE FAQ on the tax residence certificate of 23 December 2025; HMRC guidance on P85, ISAs, non-resident CGT, the 4-year FIG regime and long-term UK residence for inheritance tax; HMRC policy paper on voluntary National Insurance abroad from 6 April 2026; DWP guidance on State Pension abroad; UK–EU Protocol on Social Security Coordination; Greek Income Tax Code art. 5A–5C; Law 5313/2026; AADE decisions A.1192/2026 and A.1049/2025; Migration Code (Law 5038/2023) as amended by Law 5275/2026; e-EFKA circular 6/2026; Law 5355/2026 (ΦΕΚ Α' 188/13.11.2026), arts. 12 and 16).*

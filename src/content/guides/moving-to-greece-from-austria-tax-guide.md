@@ -2,7 +2,7 @@
 title: "Moving to Greece from Austria: Tax and Setup Guide (2026)"
 description: "Moving from Austria to Greece: ending Austrian tax residency, exit tax on shares and crypto, the 2007 treaty, pensions, social security and Greek setup."
 pubDate: 2026-10-22
-updatedDate: 2026-12-19
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "umzug-griechenland-aus-oesterreich-steuern"
 image: "/images/guides/tax_residency_hero.png"
@@ -12,7 +12,7 @@ faq:
   - question: "Does Austria charge exit tax when I move to Greece?"
     answer: "Yes, on shares and funds bought from 2011, crypto bought after February 2021 and company stakes of 1% or more, which Austria treats as sold when you leave. For a move to Greece, you can apply in your Austrian return for that year to have the tax assessed but not collected until you actually sell."
   - question: "Is my Austrian pension taxed in Greece or in Austria?"
-    answer: "Statutory pensions (PVA, SVS) and private or company pensions are taxed only in Greece once you live there. Civil service pensions are taxed only in Austria unless you are also a Greek national. To stop Austrian withholding, you give the PVA a Greek residence certificate on form ZS-QU1."
+    answer: "Statutory pensions (PVA, SVS) and private or company pensions are taxed only in Greece once you live there. Civil service pensions are taxed only in Austria unless you are also a Greek national. To stop Austrian withholding, you send the PVA form ZS-QU1 together with your Greek tax residence certificate from myAADE; check beforehand that the PVA accepts it."
   - question: "Do I keep paying SVS contributions if I freelance from Greece?"
     answer: "No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer living and working in Greece joins EFKA. An Austrian A1 only helps for temporary postings or if you also work substantially in Austria."
   - question: "Can I use the Greek 50% tax break (Article 5C) when moving from Austria?"
@@ -84,7 +84,7 @@ Steps in order: [AFM](/guides/what-is-greek-afm-number/), [freelancer setup](/gu
 
 ## 6. Retirees
 
-- **Tax:** statutory and private pensions are taxed in Greece. The PVA keeps withholding Austrian tax until you send a [Greek residence certificate on form ZS-QU1](https://pv.at/de/flipbooks/PV-504/flipbook.pdf). Once a year you return a proof of life.
+- **Tax:** statutory and private pensions are taxed in Greece. The PVA keeps withholding Austrian tax until you send [form ZS-QU1](https://pv.at/de/flipbooks/PV-504/flipbook.pdf) with proof of residence. AADE no longer fills in foreign forms, so you attach the Greek [tax residence certificate](/guides/greek-tax-residency-certificate/) from myAADE, which Austria's finance ministry allows as separate proof; check beforehand that the PVA accepts it. Once a year you return a proof of life.
 - **Civil servants:** a Beamtenpension is taxed only in Austria (treaty Art. 19), unless you are also a Greek national; Greece does not tax it.
 - **Health:** with only an Austrian pension, you stay insured through Austria and get Greek care via form S1; a health contribution is deducted from the pension.
 - **Article 5B:** if you receive a foreign pension and were not Greek tax resident in 5 of the previous 6 years, your foreign income is taxed at 7% for 15 years. Move by 2 July and you apply by 31 October of that year or of the following year; move later and the deadline is 31 October of the following year. Supporting documents can follow by 30 November of the year you apply ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), art. 4). 5B cannot be combined with the non-dom regime of Article 5A. Statutory, company and private pensions are taxed only in Greece, so the 7% applies to them in full. Income the treaty leaves to Austria alone (civil service pensions, unless you are also a Greek national) is not taxed in Greece, so the 7% does not reach it. Where both countries may tax, such as Austrian rent or dividends, Austrian tax is credited against the 7% up to the Greek tax on that income, and any excess is not refunded (A.1192/2026, art. 5). Whether 5B beats the normal 9–44% scale depends on your pension ([7% flat tax](/guides/retiring-to-greece-7-percent-flat-tax/)).
@@ -111,7 +111,7 @@ Yes, on shares and funds bought from 2011, crypto bought after February 2021 and
 
 ### Is my Austrian pension taxed in Greece or in Austria?
 
-Statutory pensions (PVA, SVS) and private or company pensions are taxed only in Greece once you live there. Civil service pensions are taxed only in Austria unless you are also a Greek national. To stop Austrian withholding, you give the PVA a Greek residence certificate on form ZS-QU1.
+Statutory pensions (PVA, SVS) and private or company pensions are taxed only in Greece once you live there. Civil service pensions are taxed only in Austria unless you are also a Greek national. To stop Austrian withholding, you send the PVA form ZS-QU1 together with your Greek tax residence certificate from myAADE; check beforehand that the PVA accepts it.
 
 ### Do I keep paying SVS contributions if I freelance from Greece?
 
@@ -121,4 +121,4 @@ No. Under EU Regulation 883/2004 you are insured where you work, so a freelancer
 
 Yes, if you were not Greek tax resident in 5 of the previous 6 years and take a job with a Greek employer or register as a sole trader in Greece. Digital Nomad Visa holders are not eligible.
 
-*Rules as of December 2026 (sources: EStG §§1, 6 Z 6 and 27, Budget Measures Act 2026 (BGBl. I Nr. 43/2026), Austria–Greece tax treaty 2007 (arts. 4, 13, 14, 18, 19, 21, 23), PVA information PV 504, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, AADE decision A.1192/2026, AADE manual on Articles 5A–5C v3.0 of 7 December 2026, e-EFKA circular 6/2026, Law 5355/2026 art. 12).*
+*Rules as of December 2026 (sources: EStG §§1, 6 Z 6 and 27, Budget Measures Act 2026 (BGBl. I Nr. 43/2026), Austria–Greece tax treaty 2007 (arts. 4, 13, 14, 18, 19, 21, 23), PVA information PV 504, BMF decree of 10 July 2026 (BMF-AV Nr. 124/2026), AADE FAQ on the tax residence certificate of 23 December 2025, EU Regulation 883/2004, Greek Income Tax Code art. 5B/5C, AADE decision A.1192/2026, AADE manual on Articles 5A–5C v3.0 of 7 December 2026, e-EFKA circular 6/2026, Law 5355/2026 art. 12).*

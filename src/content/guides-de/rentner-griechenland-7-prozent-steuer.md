@@ -2,7 +2,7 @@
 title: "7 % Steuer für Rentner in Griechenland (Art. 5B, 2026)"
 description: "7 % Pauschalsteuer für Rentner in Griechenland (Art. 5B): Voraussetzungen, Frist 31. Oktober, Zahlung, Break-even, Renten aus DE, AT und CH."
 pubDate: 2026-12-25
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "retiring-to-greece-7-percent-flat-tax"
 faq:
@@ -71,11 +71,11 @@ Die 7 % greifen nur, wo Griechenland nach dem Doppelbesteuerungsabkommen besteue
 
 **Deutschland.** Nach dem [Abkommen von 1966](https://rechtsanwalt-griechenland.de/wp-content/uploads/2026/07/Doppelbesteuerungsabkommen_Deutschland_Griechenland.pdf) (Art. XII Abs. 1) werden die gesetzliche Rente sowie Betriebs- und Privatrenten nur im Wohnsitzstaat Griechenland besteuert, mit 5B zu 7 %. **Beamtenpensionen** aus öffentlichen Kassen bleiben in Deutschland (Art. XII Abs. 3) und erreichen die 7 % nicht. Die Rentenversicherung zieht keine Steuer ab; für Betriebsrenten mit Lohnsteuerabzug beantragen Sie die Freistellung beim Betriebsstättenfinanzamt des früheren Arbeitgebers. Für Rentner im Ausland ist das Finanzamt Neubrandenburg zuständig; es kann trotz des Abkommens eine Steuererklärung anfordern. Das Umzugsjahr selbst behandelt [Steuern im Umzugsjahr](/de/ratgeber/doppelbesteuerung-umzugsjahr-deutschland-griechenland/).
 
-**§ 2 AStG:** Für Deutsche kann eine Vorzugsbesteuerung wie 5B als niedrige Besteuerung gelten. Behalten Sie wesentliche wirtschaftliche Interessen in Deutschland, kann Deutschland dann bis zum Ende des zehnten Jahres nach dem Wegzug mehr von den deutschen Einkünften besteuern, die es nach dem Abkommen besteuern darf, etwa Mieten; die Rente bleibt Griechenland zugewiesen. Schwellen stehen im Ratgeber zum Umzugsjahr; lassen Sie das vor dem Umzug von Ihrem deutschen Steuerberater prüfen.
+**§ 2 AStG:** Für Deutsche kann eine Vorzugsbesteuerung wie 5B als niedrige Besteuerung gelten. Behalten Sie wesentliche wirtschaftliche Interessen in Deutschland, kann Deutschland dann bis zum Ende des zehnten Jahres nach dem Wegzug mehr von den deutschen Einkünften besteuern, die es nach dem Abkommen besteuern darf, etwa Mieten; die Rente bleibt Griechenland zugewiesen. Lassen Sie das vor dem Umzug von Ihrem deutschen Steuerberater prüfen.
 
-**Österreich.** Gesetzliche (PVA, SVS), Firmen- und Privatpensionen werden nach dem DBA von 2007 nur in Griechenland besteuert, Pensionen aus dem öffentlichen Dienst in Österreich, außer Sie sind griechischer Staatsbürger. Die PVA behält Lohnsteuer ein, bis Sie eine von der griechischen Steuerbehörde bestätigte Ansässigkeitsbescheinigung (Formular ZS-QU1) einreichen. Mehr in [Auswandern nach Griechenland aus Österreich](/de/ratgeber/umzug-griechenland-aus-oesterreich-steuern/).
+**Österreich.** Gesetzliche (PVA, SVS), Firmen- und Privatpensionen werden nach dem DBA von 2007 nur in Griechenland besteuert, Pensionen aus dem öffentlichen Dienst in Österreich, außer Sie sind griechischer Staatsbürger. Die PVA behält Lohnsteuer ein, bis Sie das Formular ZS-QU1 mit der griechischen [Ansässigkeitsbescheinigung](/de/ratgeber/ansaessigkeitsbescheinigung-griechenland/) aus myAADE einreichen; ob die PVA sie als Anlage akzeptiert, klären Sie vorab. Mehr in [Auswandern nach Griechenland aus Österreich](/de/ratgeber/umzug-griechenland-aus-oesterreich-steuern/).
 
-**Schweiz.** AHV-Renten sowie Renten aus privatrechtlichen Pensionskassen und der Säule 3a werden nur in Griechenland besteuert; die Vorsorgeeinrichtung zahlt ohne Quellensteuer, wenn Sie periodisch Ihren Wohnsitz bestätigen. Renten aus öffentlich-rechtlichen Arbeitsverhältnissen bleiben in der Schweiz, außer Sie sind griechischer Staatsangehöriger. Auf Kapitalleistungen fällt Quellensteuer an, rückforderbar mit einer Bestätigung der griechischen Steuerbehörde; wie Griechenland sie behandelt, auch unter 5B, braucht eine Einzelprüfung. Mehr in [Auswandern nach Griechenland aus der Schweiz](/de/ratgeber/umzug-griechenland-aus-der-schweiz-steuern/).
+**Schweiz.** AHV-Renten sowie Renten aus privatrechtlichen Pensionskassen und der Säule 3a werden nur in Griechenland besteuert; die Vorsorgeeinrichtung zahlt ohne Quellensteuer, wenn Sie periodisch Ihren Wohnsitz bestätigen. Renten aus öffentlich-rechtlichen Arbeitsverhältnissen bleiben in der Schweiz, außer Sie sind griechischer Staatsangehöriger. Auf Kapitalleistungen fällt Quellensteuer an, rückforderbar mit einem Nachweis der griechischen Steuerbehörde; welcher genügt, klären Sie vorab mit dem Kanton; wie Griechenland sie behandelt, auch unter 5B, braucht eine Einzelprüfung. Mehr in [Auswandern nach Griechenland aus der Schweiz](/de/ratgeber/umzug-griechenland-aus-der-schweiz-steuern/).
 
 ## Krankenversicherung
 
@@ -92,7 +92,7 @@ Wer nur eine deutsche, österreichische oder Schweizer Rente bezieht und dort al
 
 ## Unsere Leistung
 
-Bei taxomade prüfen wir, ob sich die 7 % für Sie lohnen, bereiten den Antrag nach Artikel 5B vor und reichen ihn ein, und wir erstellen und reichen Ihre jährliche griechische Steuererklärung ein, auf Deutsch. Ansässigkeitsbescheinigungen für Ihren Rententräger, etwa das ZS-QU1 der PVA, bereiten wir vor und reichen sie beim griechischen Finanzamt zur Bestätigung ein. Haben Sie zusätzlich Einkünfte in Griechenland, gibt es die [laufende Buchhaltung](/de/buchhaltung-griechenland/) ab 89 €/Monat. Schreiben Sie uns per [WhatsApp](https://wa.me/491743426818) oder über das Kontaktformular mit Ihren Rentendaten für eine kostenlose Prüfung.
+Bei taxomade prüfen wir, ob sich die 7 % für Sie lohnen, bereiten den Antrag nach Artikel 5B vor und reichen ihn ein, und wir erstellen und reichen Ihre jährliche griechische Steuererklärung ein, auf Deutsch. Die griechische Ansässigkeitsbescheinigung für Ihren Rententräger beantragen wir für Sie und bereiten die Unterlagen vor, etwa das ZS-QU1 der PVA. Haben Sie zusätzlich Einkünfte in Griechenland, gibt es die [laufende Buchhaltung](/de/buchhaltung-griechenland/) ab 89 €/Monat. Schreiben Sie uns per [WhatsApp](https://wa.me/491743426818) oder über das Kontaktformular mit Ihren Rentendaten für eine kostenlose Prüfung.
 
 ## Häufige Fragen
 

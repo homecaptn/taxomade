@@ -2,7 +2,7 @@
 title: "Retiring to Greece: 7% Flat Tax Under Article 5B (2026)"
 description: "Greece's 7% flat tax for foreign pensioners (Article 5B, 2026): who qualifies, the 31 October deadline, payment, treaty pitfalls, residence, healthcare."
 pubDate: 2026-10-16
-updatedDate: 2026-12-24
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "rentner-griechenland-7-prozent-steuer"
 image: "/images/guides/tax_residency_hero.png"
@@ -124,6 +124,6 @@ Once a year, in one payment, by the last working day of December. No instalments
 
 ## How taxomade can help
 
-We check whether the 7% regime pays off in your case, prepare and file the Article 5B application and your annual Greek tax return, and handle the Greek side of the treaty paperwork, such as having your DT-Individual form certified by the Greek tax office. If you also earn income in Greece, see our [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Send us a message with your pension details for a free check.
+We check whether the 7% regime pays off in your case, prepare and file the Article 5B application and your annual Greek tax return, and handle the Greek side of the treaty paperwork: we request your [Greek tax residence certificate](/guides/greek-tax-residency-certificate/) and prepare the documents your pension payer needs. AADE no longer fills in foreign forms; HMRC's DT-Individual notes allow a separate certificate instead, and for other payers you check beforehand that they accept it. If you also earn income in Greece, see our [ongoing bookkeeping](/greece/ongoing-bookkeeping/). Send us a message with your pension details for a free check.
 
-*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9 and 16, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 (Gov. Gazette B' 5767/24.09.2026), arts. 3–6, and AADE press release of 25 September 2026; Migration Code (Law 5038/2023), art. 163(8), and JMD 225679/2024 (Gov. Gazette B' 5223/17.09.2024), art. 1(1)(ι); UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026).*
+*Rules as of December 2026 (sources: Income Tax Code arts. 5B, 9 and 16, as amended by Law 5313/2026, art. 94; AADE decision A.1192/2026 (Gov. Gazette B' 5767/24.09.2026), arts. 3–6, and AADE press release of 25 September 2026; Migration Code (Law 5038/2023), art. 163(8), and JMD 225679/2024 (Gov. Gazette B' 5223/17.09.2024), art. 1(1)(ι); UK–Greece convention of 1953, arts. VIII and X; Canada–Greece convention of 2009, art. 18; SSA POMS GN 05010.010; ATO treaty list 2026; AADE FAQ on the tax residence certificate of 23 December 2025).*

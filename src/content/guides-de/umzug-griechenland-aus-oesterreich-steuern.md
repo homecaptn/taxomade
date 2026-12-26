@@ -2,7 +2,7 @@
 title: "Umzug nach Griechenland aus Österreich: Steuern 2026"
 description: "Von Österreich nach Griechenland: Abmeldung, Ende der Steuerpflicht, Wegzugsbesteuerung, DBA 2007, Pension, SVS/EFKA und die Anmeldung in Griechenland."
 pubDate: 2026-11-27
-updatedDate: 2026-12-19
+updatedDate: 2026-12-26
 category: "tax"
 translationOf: "moving-to-greece-from-austria-tax-guide"
 faq:
@@ -11,7 +11,7 @@ faq:
   - question: "Gibt es eine Wegzugsbesteuerung, wenn ich von Österreich nach Griechenland ziehe?"
     answer: "Ja. Nach § 27 Abs. 6 EStG gilt der Verlust des österreichischen Besteuerungsrechts als Veräußerung, etwa bei Aktien und Fonds, die ab 2011 angeschafft wurden, bei Kryptowährungen, die nach dem 28. Februar 2021 angeschafft wurden, und bei Beteiligungen ab 1 %. Bei einem Umzug innerhalb der EU kann die Steuer auf Antrag in der Steuererklärung für das Wegzugsjahr festgestellt, aber erst bei einer tatsächlichen Veräußerung festgesetzt werden. Seit dem 1. Juli 2026 gilt dafür ab 100.000 Euro eine jährliche Nachweispflicht."
   - question: "Wird meine österreichische Pension in Griechenland oder in Österreich besteuert?"
-    answer: "Gesetzliche Pensionen (PVA, SVS) sowie Firmen- und Privatpensionen werden nach dem Abkommen nur in Griechenland besteuert, sobald Sie dort ansässig sind. Pensionen aus dem öffentlichen Dienst bleiben in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger. Damit die PVA keine Lohnsteuer mehr einbehält, reichen Sie eine von der griechischen Steuerbehörde bestätigte Ansässigkeitsbescheinigung auf dem Formular ZS-QU1 ein."
+    answer: "Gesetzliche Pensionen (PVA, SVS) sowie Firmen- und Privatpensionen werden nach dem Abkommen nur in Griechenland besteuert, sobald Sie dort ansässig sind. Pensionen aus dem öffentlichen Dienst bleiben in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger. Damit die PVA keine Lohnsteuer mehr einbehält, reichen Sie das Formular ZS-QU1 zusammen mit der griechischen Ansässigkeitsbescheinigung aus myAADE ein; ob die PVA sie als Nachweis akzeptiert, klären Sie vorab."
   - question: "Zahle ich weiter SVS-Beiträge, wenn ich als Selbstständiger aus Griechenland arbeite?"
     answer: "Nein. Nach der EU-Verordnung 883/2004 sind Sie dort versichert, wo Sie arbeiten. Wer in Griechenland lebt und von dort selbstständig arbeitet, ist bei EFKA versichert. Eine österreichische A1-Bescheinigung hilft nur bei vorübergehenden Entsendungen oder wenn Sie zu einem wesentlichen Teil weiter in Österreich arbeiten."
   - question: "Kann ich als Österreicher den griechischen 50-%-Steuervorteil (Artikel 5C) nutzen?"
@@ -95,7 +95,7 @@ Behalten Sie Ihren österreichischen Vertrag und arbeiten dauerhaft aus Griechen
 
 ## 8. Pensionisten
 
-- **Steuer:** Gesetzliche und private Pensionen werden in Griechenland besteuert. Die PVA behält Lohnsteuer ein, bis Sie eine von der griechischen Steuerbehörde bestätigte [Ansässigkeitsbescheinigung auf dem Formular ZS-QU1](https://pv.at/de/flipbooks/PV-504/flipbook.pdf) einreichen. Einmal im Jahr schicken Sie eine Lebensbestätigung.
+- **Steuer:** Gesetzliche und private Pensionen werden in Griechenland besteuert. Die PVA behält Lohnsteuer ein, bis Sie das [Formular ZS-QU1](https://pv.at/de/flipbooks/PV-504/flipbook.pdf) mit einer Ansässigkeitsbestätigung einreichen. Die AADE füllt ausländische Formulare nicht mehr aus; Sie legen stattdessen die griechische [Ansässigkeitsbescheinigung](/de/ratgeber/ansaessigkeitsbescheinigung-griechenland/) aus myAADE bei, die das BMF als gesonderten Nachweis zulässt. Ob die PVA sie so akzeptiert, klären Sie vorab. Einmal im Jahr schicken Sie eine Lebensbestätigung.
 - **Beamtenpension:** Sie bleibt nach Art. 19 des Abkommens in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger.
 - **Krankenversicherung:** Wer nur eine österreichische Pension bezieht, bleibt über Österreich versichert und wird mit dem Formular S1 im griechischen System registriert; von der Pension wird ein Krankenversicherungsbeitrag abgezogen.
 - **Artikel 5B:** Wer eine ausländische Pension bezieht und in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig war, zahlt 15 Jahre lang 7 % auf ausländische Einkünfte. Bei Umzug bis 2. Juli stellen Sie den Antrag bis 31. Oktober desselben Jahres oder des Folgejahres; bei Umzug nach dem 2. Juli bis 31. Oktober des Folgejahres. Fehlende Unterlagen können Sie bis 30. November des Antragsjahres nachreichen ([A.1192/2026](https://www.aade.gr/sites/default/files/2026-09/a1192_2026fek.pdf), Art. 4). Mit der Non-Dom-Regelung nach Artikel 5A lässt sich 5B nicht kombinieren. Was das Abkommen allein Österreich zuweist, etwa Beamtenpensionen, erreicht die 7 % nicht. Ob 5B günstiger ist als die normale Skala von 9 bis 44 %, hängt von Ihrer Pension ab ([7 % Pauschalsteuer](/de/ratgeber/rentner-griechenland-7-prozent-steuer/)).
@@ -110,7 +110,7 @@ Sind Sie vor Monaten umgezogen und haben weder den Wegzug noch die griechische A
 
 ## Unsere Preise
 
-Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/greece/ongoing-bookkeeping/) (Englisch) ab **89 €/Monat**, inklusive myDATA, Umsatzsteuererklärungen und Jahressteuererklärung, auf Deutsch, Englisch, Spanisch oder Griechisch. Den österreichischen Wegzug begleitet Ihr Steuerberater; wir liefern ihm die griechischen Unterlagen. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
+Bei taxomade bereiten wir die griechische Seite vor und reichen sie ein: steuerliche Anmeldung und Anmeldung der Tätigkeit, den Antrag nach Artikel 5C oder 5B und die [laufende Buchhaltung](/de/buchhaltung-griechenland/) ab **89 €/Monat**, inklusive myDATA, Umsatzsteuererklärungen und Jahressteuererklärung, auf Deutsch, Englisch, Spanisch oder Griechisch. Den österreichischen Wegzug begleitet Ihr Steuerberater; wir liefern ihm die griechischen Unterlagen. Die griechische Ansässigkeitsbescheinigung für die PVA beantragen wir für Sie und bereiten das ZS-QU1 vor. Schreiben Sie uns per WhatsApp oder über das Kontaktformular für eine kostenlose Prüfung.
 
 ## Häufige Fragen
 
@@ -124,7 +124,7 @@ Ja. Nach § 27 Abs. 6 EStG gilt der Verlust des österreichischen Besteuerungsre
 
 ### Wird meine österreichische Pension in Griechenland oder in Österreich besteuert?
 
-Gesetzliche Pensionen (PVA, SVS) sowie Firmen- und Privatpensionen werden nach dem Abkommen nur in Griechenland besteuert, sobald Sie dort ansässig sind. Pensionen aus dem öffentlichen Dienst bleiben in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger. Damit die PVA keine Lohnsteuer mehr einbehält, reichen Sie eine von der griechischen Steuerbehörde bestätigte Ansässigkeitsbescheinigung auf dem Formular ZS-QU1 ein.
+Gesetzliche Pensionen (PVA, SVS) sowie Firmen- und Privatpensionen werden nach dem Abkommen nur in Griechenland besteuert, sobald Sie dort ansässig sind. Pensionen aus dem öffentlichen Dienst bleiben in Österreich steuerpflichtig, außer Sie sind auch griechischer Staatsbürger. Damit die PVA keine Lohnsteuer mehr einbehält, reichen Sie das Formular ZS-QU1 zusammen mit der griechischen Ansässigkeitsbescheinigung aus myAADE ein; ob die PVA sie als Nachweis akzeptiert, klären Sie vorab.
 
 ### Zahle ich weiter SVS-Beiträge, wenn ich als Selbstständiger aus Griechenland arbeite?
 
@@ -134,4 +134,4 @@ Nein. Nach der EU-Verordnung 883/2004 sind Sie dort versichert, wo Sie arbeiten.
 
 Ja, wenn Sie in fünf der letzten sechs Jahre nicht in Griechenland steuerlich ansässig waren und entweder bei einem griechischen Arbeitgeber anfangen oder in Griechenland ein Einzelunternehmen anmelden. Inhaber eines Digital Nomad Visa sind nicht berechtigt.
 
-*Stand der Regeln: Dezember 2026 (Quellen: EStG §§ 1, 6 Z 6 und 27 Abs. 6; Budgetmaßnahmengesetz 2026, BGBl. I Nr. 43/2026; Zweitwohnsitzverordnung; LStR 2002 Rz 13; DBA Österreich–Griechenland 2007, BGBl. III Nr. 16/2009; PVA-Information PV 504, Jänner 2026; EU-Verordnung 883/2004; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; AADE-Handbuch zu Art. 5A–5C, Version 3.0 vom 7. Dezember 2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*
+*Stand der Regeln: Dezember 2026 (Quellen: EStG §§ 1, 6 Z 6 und 27 Abs. 6; Budgetmaßnahmengesetz 2026, BGBl. I Nr. 43/2026; Zweitwohnsitzverordnung; LStR 2002 Rz 13; DBA Österreich–Griechenland 2007, BGBl. III Nr. 16/2009; PVA-Information PV 504, Jänner 2026; BMF-Erlass vom 10. Juli 2026, BMF-AV Nr. 124/2026; AADE-FAQ zur Ansässigkeitsbescheinigung vom 23. Dezember 2025; EU-Verordnung 883/2004; griechisches Einkommensteuergesetz Art. 5B und 5C; AADE-Entscheidungen A.1049/2025 und A.1192/2026; AADE-Handbuch zu Art. 5A–5C, Version 3.0 vom 7. Dezember 2026; e-EFKA-Rundschreiben 6/2026; Gesetz 5355/2026, Art. 12).*

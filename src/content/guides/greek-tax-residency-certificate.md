@@ -4,6 +4,7 @@ description: "How to get a Greek tax residency certificate online from AADE, whi
 pubDate: 2026-11-15
 updatedDate: 2026-12-12
 category: "tax"
+translationOf: "ansaessigkeitsbescheinigung-griechenland"
 faq:
   - question: "How do I get a tax residency certificate in Greece?"
     answer: "Online only, through AADE's myAADE portal under Registry & Communication (Μητρώο & Επικοινωνία), Tax Residence Certificate, or via gov.gr, with your personal TAXISnet codes. You choose the year, the purpose and, for treaty use, the country. The certificate is issued immediately and free of charge."
