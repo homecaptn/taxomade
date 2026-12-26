@@ -23,8 +23,16 @@ const backUrl = serviceUrls[entry.data.category] || '/';
 const asOfDate = entry.data.updatedDate || entry.data.pubDate;
 const asOf = asOfDate.toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
 const checkUrl = `https://wa.me/491743426818?text=${encodeURIComponent(`Hallo taxomade, ich habe Ihren Ratgeber "${entry.data.title}" gelesen und hätte gern einen kostenlosen Check meiner Situation.`)}`;
+// Spanish version: the guides-es entry that translates the same English guide
+const esEntry = entry.data.translationOf
+  ? (await getCollection('guides-es')).find((g) => g.data.translationOf === entry.data.translationOf)
+  : undefined;
 const alternates = entry.data.translationOf
-  ? [{ lang: 'en', href: `/guides/${entry.data.translationOf}/` }, { lang: 'de', href: `/de/ratgeber/${entry.id}/` }]
+  ? [
+      { lang: 'en', href: `/guides/${entry.data.translationOf}/` },
+      { lang: 'de', href: `/de/ratgeber/${entry.id}/` },
+      ...(esEntry ? [{ lang: 'es', href: `/es/guias/${esEntry.id}/` }] : []),
+    ]
   : [];
 
 const articleSchema = {

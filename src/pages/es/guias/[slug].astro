@@ -1,0 +1,132 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('guides-es');
+  return entries.map(entry => ({
+    params: { slug: entry.id }, props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+
+const serviceUrls = {
+  dnv: '/es/visado-nomada-digital-grecia/',
+  afm: '/es/numero-fiscal-afm-grecia/',
+  tax: '/es/reduccion-50-por-ciento/',
+  bookkeeping: '/es/contabilidad-grecia/',
+};
+const categoryLabels = { dnv: 'Visado', afm: 'Número fiscal', tax: 'Impuestos', bookkeeping: 'Contabilidad', lifestyle: 'Vivir en Grecia' };
+const backUrl = serviceUrls[entry.data.category] || '/es/';
+// All ES service pages above carry the contact form (#contact-form); the homepage has #contact.
+const contactUrl = serviceUrls[entry.data.category] ? `${backUrl}#contact-form` : '/es/#contact';
+const asOfDate = entry.data.updatedDate || entry.data.pubDate;
+const asOf = asOfDate.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' });
+const checkUrl = `https://wa.me/491743426818?text=${encodeURIComponent(`Hola, taxomade: he leído vuestra guía "${entry.data.title}" y me gustaría una revisión gratuita de mi situación.`)}`;
+// Translations: English via translationOf (slug in guides), German via the guides-de entry of the same English guide
+const deEntry = entry.data.translationOf
+  ? (await getCollection('guides-de')).find((g) => g.data.translationOf === entry.data.translationOf)
+  : undefined;
+const alternates = entry.data.translationOf
+  ? [
+      { lang: 'en', href: `/guides/${entry.data.translationOf}/` },
+      ...(deEntry ? [{ lang: 'de', href: `/de/ratgeber/${deEntry.id}/` }] : []),
+      { lang: 'es', href: `/es/guias/${entry.id}/` },
+    ]
+  : [];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": entry.data.title,
+  "description": entry.data.description,
+  "inLanguage": "es",
+  "image": entry.data.image ? `https://taxomade.com${entry.data.image}` : "https://taxomade.com/og-default.jpg",
+  "author": { "@type": "Organization", "name": "taxomade" },
+  "publisher": { "@type": "Organization", "name": "taxomade", "logo": { "@type": "ImageObject", "url": "https://taxomade.com/logo.png" } },
+  "datePublished": entry.data.pubDate.toISOString(),
+  ...(entry.data.updatedDate && { "dateModified": entry.data.updatedDate.toISOString() })
+};
+const faqSchema = entry.data.faq && entry.data.faq.length > 0 ? {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "es",
+  "mainEntity": entry.data.faq.map(item => ({
+    "@type": "Question",
+    "name": item.question,
+    "acceptedAnswer": { "@type": "Answer", "text": item.answer }
+  }))
+} : null;
+---
+
+<Layout title={`${entry.data.title} | taxomade Guías`} description={entry.data.description} image={entry.data.image || '/og-default.jpg'} lang="es" alternates={alternates}>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)}></script>
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)}></script>}
+  <div class="pt-32 pb-16 bg-white min-h-screen">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <nav aria-label="Ruta de navegación" class="text-sm text-slate-500 mb-4">
+        <a href="/es/" class="hover:text-blue-800">Inicio</a> <span aria-hidden="true">/</span> <a href="/es/guias/" class="hover:text-blue-800">Guías</a>
+      </nav>
+      <a href={backUrl} class="inline-flex items-center text-sm font-bold text-blue-800 hover:text-blue-900 mb-8 transition-colors">
+        <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+        Ver el servicio
+      </a>
+      {entry.data.translationOf && (
+        <a href={`/guides/${entry.data.translationOf}/`} class="float-right text-sm font-bold text-slate-500 hover:text-blue-800 mb-8" lang="en">Read in English →</a>
+      )}
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <div class="inline-flex items-center text-sm font-bold text-blue-800 bg-blue-50 px-3 py-1 rounded-full mb-6 uppercase tracking-wider">
+          {categoryLabels[entry.data.category] || entry.data.category}
+        </div>
+        <h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight leading-tight">
+          {entry.data.title}
+        </h1>
+        <p class="text-xl text-slate-600 mb-8">
+          {entry.data.description}
+        </p>
+        <div class="text-sm font-medium text-slate-500">
+          Por el equipo de taxomade · Publicado el <time datetime={entry.data.pubDate.toISOString()}>
+            {entry.data.pubDate.toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' })}
+          </time>
+          {entry.data.updatedDate && (
+            <> · Actualizado el <time datetime={entry.data.updatedDate.toISOString()}>
+              {entry.data.updatedDate.toLocaleDateString('es-ES', { day: 'numeric', month: 'short', year: 'numeric' })}
+            </time></>
+          )}
+        </div>
+      </div>
+
+      {entry.data.image && (
+        <div class="max-w-4xl mx-auto mb-16 rounded-2xl overflow-hidden shadow-xl border border-slate-200">
+          <img src={entry.data.image} alt={entry.data.title} class="w-full h-auto object-cover aspect-[16/9]" />
+        </div>
+      )}
+
+      <article class="prose prose-slate prose-lg max-w-none prose-headings:font-bold prose-a:text-blue-800 hover:prose-a:text-blue-900 prose-img:rounded-xl">
+        <Content />
+      </article>
+
+      <p class="mt-12 text-slate-600 italic">
+        Información a {asOf}. Cada situación es distinta: <a href={checkUrl} target="_blank" rel="noopener noreferrer" class="text-blue-800 font-semibold not-italic hover:text-blue-900">revisamos la tuya gratis</a>.
+        <span class="block mt-2 text-sm not-italic text-slate-500">Cómo investigamos y actualizamos nuestras guías: <a href="/editorial-standards/" class="underline hover:text-slate-700">normas editoriales</a> (en inglés).</span>
+      </p>
+
+      <div class="mt-10 bg-slate-50 p-8 rounded-2xl border border-slate-100 text-center">
+        <h3 class="text-2xl font-bold text-slate-900 mb-3">¿Revisamos tu situación?</h3>
+        <p class="text-slate-600 mb-6">Escríbenos un mensaje breve por WhatsApp o desde el formulario de contacto: te respondemos el mismo día, en español, inglés, alemán o griego.</p>
+        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+          <a href={checkUrl} target="_blank" rel="noopener noreferrer" data-cta="guide-free-check" class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-white bg-slate-900 hover:bg-blue-800 transition-colors duration-200 shadow-md">
+            Revisión gratuita por WhatsApp
+          </a>
+          <a href={contactUrl} class="inline-flex items-center justify-center px-8 py-4 text-lg font-bold rounded-xl text-slate-900 bg-white border border-slate-200 hover:border-slate-400 transition-colors duration-200">
+            Formulario de contacto
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</Layout>
