@@ -51,6 +51,7 @@ export const LEBEN = [
   { href: '/leben/arbeiten/', label: 'Arbeiten & Remote Work', kurz: 'Jobs, Selbstständigkeit, Internet, Coworking' },
   { href: '/leben/auto-fuehrerschein/', label: 'Auto & Führerschein', kurz: 'Führerschein, Auto mitbringen, ummelden' },
   { href: '/leben/hund-katze-mitnehmen/', label: 'Hund & Katze mitnehmen', kurz: 'Einreise, Anmeldung im Register, Kastration, Leishmaniose' },
+  { href: '/leben/ueberwintern/', label: 'Überwintern', kurz: 'Kosten, beste Orte, Heizung und Regeln für November bis März' },
   { href: '/leben/wetter/', label: 'Wetter & Jahreszeiten', kurz: 'Sommer, Winter, Wind, Wassertemperatur' },
 ];
 
