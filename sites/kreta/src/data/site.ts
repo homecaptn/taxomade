@@ -43,6 +43,7 @@ export const LEBEN = [
   { href: '/leben/vor-und-nachteile/', label: 'Vor- und Nachteile', kurz: 'Was auf Kreta wirklich gut ist und was nervt' },
   { href: '/leben/wohnung-mieten/', label: 'Wohnung mieten', kurz: 'Mietpreise, Vertrag, Kaution, typische Fallen' },
   { href: '/leben/haus-kaufen/', label: 'Haus kaufen', kurz: 'Ablauf, Nebenkosten, Prüfungen vor dem Kauf' },
+  { href: '/immobilien/haus-bauen/', label: 'Haus bauen', kurz: 'Grundstück, Baukosten, Genehmigung und wie lange es dauert' },
   { href: '/leben/bankkonto/', label: 'Bankkonto eröffnen', kurz: 'Unterlagen, Ablauf, Kosten, Revolut und die 30-%-Regel' },
   { href: '/kostenrechner/', label: 'Kostenrechner', kurz: 'Was Ihr Leben auf Kreta kostet, in einer Minute ausgerechnet' },
   { href: '/leben/lebenshaltungskosten/', label: 'Lebenshaltungskosten', kurz: 'Was ein Monat auf Kreta kostet, mit Beispielbudget' },
@@ -62,5 +63,5 @@ export const EINSTIEG = [
   { icon: '🧭', titel: 'Ich plane den Umzug', text: 'AFM, Wohnung, Konto, Anmeldung: was zuerst kommt und was Sie schon von Deutschland aus erledigen.', href: '/checkliste/', link: 'Zur Checkliste' },
   { icon: '🌅', titel: 'Ich gehe in Rente', text: 'Rente, Krankenkasse mit S1, 7 % Pauschalsteuer und die richtige Gegend.', href: '/rentner/', link: 'Als Rentner nach Kreta' },
   { icon: '💻', titel: 'Ich arbeite von Kreta aus', text: 'Remote für Deutschland oder selbstständig: Steuern, Sozialversicherung, 50 % Steuervorteil.', href: '/leben/arbeiten/', link: 'Arbeiten auf Kreta' },
-  { icon: '🏡', titel: 'Ich will kaufen oder anlegen', text: 'Preise je Region, Nebenkosten, Neubau und was Vermieten wirklich bringt.', href: '/immobilien/', link: 'Immobilien auf Kreta' },
+  { icon: '🏡', titel: 'Ich will kaufen oder bauen', text: 'Preise je Region, Baukosten, Nebenkosten und was Vermieten wirklich bringt.', href: '/immobilien/', link: 'Immobilien auf Kreta' },
 ];

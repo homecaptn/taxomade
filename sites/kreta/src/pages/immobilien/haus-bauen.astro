@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import Kontaktformular from '../../components/Kontaktformular.astro';
+const faq = [
+  { q: 'Was kostet es, auf Kreta ein Haus zu bauen?', a: 'Rechnen Sie 2026 mit 2.500 bis 3.500 € pro m², mit Planung und 24 % Mehrwertsteuer, aber ohne Grundstück. Ein Haus mit 120 m² kostet mit Grundstück, Anschlüssen und Reserve etwa 455.000 bis 720.000 €.' },
+  { q: 'Ist Bauen auf Kreta billiger als Kaufen?', a: 'Meistens nicht. Gebrauchte Häuser kosten im Schnitt 2.000 bis 3.100 € pro m², das Grundstück ist dabei. Bauen lohnt sich, wenn Sie ein neues, gut gedämmtes Haus nach Ihrem Plan wollen und mindestens eineinhalb Jahre Zeit haben.' },
+  { q: 'Wie groß muss ein Baugrundstück auf Kreta sein?', a: 'Außerhalb der Orte in der Regel mindestens 4.000 m² mit 25 m an einer anerkannten öffentlichen Straße. Ein Wohnhaus darf dort meist rund 186 bis 200 m² groß werden. In Orten und Dörfern reichen viel kleinere Grundstücke.' },
+  { q: 'Wie lange dauert ein Hausbau auf Kreta?', a: 'Vom Grundstückskauf bis zum Einzug etwa eineinhalb bis drei Jahre. Planung und Genehmigung brauchen 4 bis 9 Monate, der Bau 10 bis 24 Monate, je nach Bauweise.' },
+  { q: 'Kann ich den Bau von Deutschland aus organisieren?', a: 'Ja, mit einer Vollmacht für Anwalt und Steuerthemen und einem Ingenieur, der die Baustelle in Ihrem Auftrag kontrolliert. Zwei bis vier Reisen sollten Sie trotzdem einplanen, vor allem vor dem Grundstückskauf.' },
+];
+---
+<Base
+  image="pacheia-ammos"
+  imageAlt="Bucht von Pacheia Ammos im Osten Kretas"
+  title="Haus bauen auf Kreta 2026: Kosten, Grundstück, Ablauf"
+  description="Selbst bauen auf Kreta: Baukosten pro m², welches Grundstück bebaubar ist, Genehmigung, Dauer und eine ehrliche Beispielrechnung für 120 m²."
+  h1="Haus bauen auf Kreta"
+  lead="Grundstück suchen, planen, bauen und dann selbst nutzen oder vermieten. So läuft es, das kostet es, und daran scheitern die meisten."
+  crumbs={[{ href: '/immobilien/', label: 'Immobilien' }, { href: '/immobilien/haus-bauen/', label: 'Haus bauen' }]}
+  article={false}
+  faq={faq}
+>
+  <div class="box"><p><strong>Kurz gesagt:</strong> Bauen kostet auf Kreta 2026 rund <strong>2.500 bis 3.500 € pro m²</strong>, dazu kommt das Grundstück. Für ein Haus mit 120 m² sollten Sie insgesamt <strong>455.000 bis 720.000 €</strong> einplanen und <strong>eineinhalb bis drei Jahre</strong> Zeit. Billiger als Kaufen ist das selten. Dafür gehört Ihnen am Ende ein neues, warmes Haus nach Ihrem Plan.</p></div>
+  <p><a class="btn" href="#anfrage">Bauvorhaben schildern</a></p>
+
+  <h2>Beispielrechnung: 120 m² mit eigenem Grundstück</h2>
+  <table>
+    <thead><tr><th>Posten</th><th>Betrag</th></tr></thead>
+    <tbody>
+      <tr><td>Grundstück</td><td>100.000 bis 200.000 €</td></tr>
+      <tr><td>Steuer, Notar, Anwalt und Makler beim Grundstück</td><td>10.000 bis 20.000 €</td></tr>
+      <tr><td>Hausbau mit Planung und MwSt.</td><td>300.000 bis 420.000 €</td></tr>
+      <tr><td>Strom, Wasser, Zufahrt, Außenanlagen</td><td>15.000 bis 40.000 €</td></tr>
+      <tr><td>Reserve, 10 % der Baukosten</td><td>30.000 bis 42.000 €</td></tr>
+      <tr><td><strong>Zusammen</strong></td><td><strong>ca. 455.000 bis 720.000 €</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Ein Pool mit 32 m² kostet noch einmal rund 40.000 bis 50.000 €. Wer mit weniger auskommen will, baut kleiner, geht ein paar Kilometer weg vom Meer oder nimmt ein Grundstück im Dorf.</p>
+  <p><strong>Die Mehrwertsteuer nicht vergessen:</strong> Auf Bauleistungen zahlen Sie 24 %. Die Befreiung bis Ende 2027 gilt nur, wenn Sie ein fertiges Haus vom Bauträger kaufen, nicht wenn Sie selbst bauen lassen. Fragen Sie bei jedem Angebot, ob die Steuer schon drin ist.</p>
+
+  <h2>Das Grundstück entscheidet alles</h2>
+  <p>Auf Kreta wird viel Land als „Baugrundstück“ angeboten, auf dem niemand bauen darf. Die wichtigsten Regeln:</p>
+  <ul>
+    <li><strong>Im Ort oder Dorf:</strong> Kleine Grundstücke reichen, Strom und Wasser sind meist da. Für die meisten der einfachste Weg.</li>
+    <li><strong>Außerhalb der Orte:</strong> In der Regel mindestens 4.000 m² und 25 m Front an einer anerkannten öffentlichen Straße. Ein Feldweg zählt oft nicht. Das Wohnhaus darf dort meist rund 186 bis 200 m² haben.</li>
+    <li><strong>Straßen werden gerade neu geprüft:</strong> Welche Gemeindestraßen anerkannt sind, wird erst noch festgelegt. Kaufen Sie nichts, nur weil der Verkäufer sagt, das komme bald.</li>
+    <li><strong>Wald, Küste, Archäologie:</strong> Jede dieser Zonen kann das Bauen verbieten oder um Monate verzögern.</li>
+    <li><strong>Wasser:</strong> Lassen Sie sich den Anschluss schriftlich bestätigen. Ein Brunnen nebenan ist keine Zusage.</li>
+  </ul>
+  <div class="box warn"><p><strong>Unsere Regel:</strong> Erst prüft ein eigener Ingenieur schriftlich, wie viele Quadratmeter Sie bauen dürfen. Dann wird angezahlt. Nie umgekehrt.</p></div>
+
+  <h2>Ablauf in 7 Schritten</h2>
+  <ol class="steps">
+    <li><h3>AFM und Konto</h3><p>Ohne griechische Steuernummer kein Grundstück, kein Bauvertrag und kein Stromanschluss. Das geht schon von Deutschland aus.</p></li>
+    <li><h3>Grundstück suchen und prüfen</h3><p>Anwalt für Eigentum und Lasten, Ingenieur für Baurecht und Boden. Planen Sie dafür einige Monate ein.</p></li>
+    <li><h3>Grundstück kaufen</h3><p>Grunderwerbsteuer von 3,09 %, Notar, Eintrag im Kataster.</p></li>
+    <li><h3>Haus planen</h3><p>Architekt und Statiker zeichnen, Sie legen Größe, Material und Technik fest. Jede spätere Änderung kostet Geld.</p></li>
+    <li><h3>Baugenehmigung</h3><p>Der Ingenieur reicht den Antrag online ein. Mit Planung dauert das 4 bis 9 Monate. Die Genehmigung gilt vier Jahre.</p></li>
+    <li><h3>Bauen</h3><p>Beton ist üblich und braucht meist 14 bis 24 Monate. Stahlrahmen geht schneller, oft in 10 bis 12 Monaten mit Außenanlagen.</p></li>
+    <li><h3>Abnahme und Anmeldung</h3><p>Fertigstellung, Energieausweis, Strom und Wasser. Danach melden Sie das Haus beim Finanzamt an, sonst stimmt die Immobiliensteuer nicht.</p></li>
+  </ol>
+
+  <h2>Selbst nutzen oder vermieten?</h2>
+  <p>Beides zusammen klappt gut: Sie sind im Frühling und Herbst da, im Sommer kommen Gäste. Ein neues Haus mit Pool lässt sich leichter vermieten als ein altes. Planen Sie das von Anfang an ein, mit abschließbarem Schrank, pflegeleichtem Garten und jemandem vor Ort.</p>
+  <p>Rechnen Sie nüchtern. Nach Kosten und griechischer Steuer bleiben meist 3 bis 4 % im Jahr, bei teuren Häusern eher weniger. Die Beispiele stehen auf der Seite <a href="/immobilien/">Immobilien auf Kreta</a>.</p>
+  <p><strong>Bauen und gleich weiterverkaufen</strong> klingt besser, als es ist. Die Baukosten liegen oft nah am Verkaufspreis, und bei einem schnellen Verkauf mit hohem Gewinn kann das Finanzamt Sie wie einen Gewerbetreibenden besteuern. Bauen Sie, weil Sie das Haus behalten wollen.</p>
+
+  <h2>So behalten Sie die Kosten im Griff</h2>
+  <ul>
+    <li><strong>Festpreis mit genauer Liste:</strong> Fenster, Dämmung, Heizung, Fliesen, Küche. „Schlüsselfertig“ heißt bei jedem etwas anderes.</li>
+    <li><strong>Raten nach Baufortschritt:</strong> Sie zahlen, wenn der Abschnitt fertig und geprüft ist, nicht vorher.</li>
+    <li><strong>Eigener Bauleiter:</strong> Er arbeitet für Sie und nicht für die Baufirma. Wer nicht vor Ort ist, braucht ihn unbedingt.</li>
+    <li><strong>Rechnungen und Überweisung:</strong> Kein Bargeld ohne Beleg. Sie brauchen die Nachweise für die Steuer und für einen späteren Verkauf.</li>
+    <li><strong>Fester Termin:</strong> Mit einer Vertragsstrafe, wenn er nicht gehalten wird.</li>
+  </ul>
+
+  <h2 id="anfrage">Erzählen Sie uns von Ihrem Haus</h2>
+  <p>Sie bekommen per E-Mail eine ehrliche Einschätzung, ob Budget und Zeitplan zusammenpassen, und was steuerlich auf Sie zukommt. AFM, Konto, Steuern beim Grundstück, die Anmeldung zum Vermieten und die Steuererklärung danach übernehmen wir auf Deutsch.</p>
+  <Kontaktformular art="bauen" />
+  <p>Weiterlesen: <a href="/immobilien/">Kaufen oder bauen: Preise und Rendite</a> · <a href="/leben/haus-kaufen/">Haus kaufen in 7 Schritten</a> · <a href="/regionen/">Regionen im Vergleich</a> · <a href="/leben/strom-nebenkosten/">Strom, Wasser und Heizen</a></p>
+</Base>
