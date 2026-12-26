@@ -26,6 +26,8 @@ const { title, description, h1, lead, crumbs = [], faq = [], article = true, noi
 const ogImage = new URL(`/img/og/${image ?? 'balos'}.jpg`, SITE.url).href;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const path = Astro.url.pathname;
+// Nur den genauesten Menüpunkt markieren (/immobilien/haus-bauen/ liegt unter /immobilien/)
+const aktiv = NAV.filter((n) => path.startsWith(n.href)).sort((a, b) => b.href.length - a.href.length)[0];
 
 const schemas: any[] = [];
 if (path === '/') {
@@ -100,7 +102,7 @@ if (faq.length) {
         </a>
         <nav class="desk-nav" aria-label="Hauptnavigation">
           <ul>
-            {NAV.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+            {NAV.filter((n) => !n.nurMobil).map((n) => <li><a href={n.href} aria-current={n === aktiv ? 'page' : undefined}>{n.kurz ?? n.label}</a></li>)}
           </ul>
         </nav>
         <a class="head-cta" href={KONTAKT.formular}>Hilfe bei AFM &amp; Umzug</a>
@@ -108,7 +110,7 @@ if (faq.length) {
           <summary aria-label="Menü öffnen">Menü</summary>
           <nav aria-label="Hauptnavigation mobil">
             <ul>
-              {NAV.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+              {NAV.map((n) => <li><a href={n.href} aria-current={n === aktiv ? 'page' : undefined}>{n.label}</a></li>)}
               <li><a href={KONTAKT.formular}><strong>Hilfe bei AFM &amp; Umzug</strong></a></li>
             </ul>
           </nav>

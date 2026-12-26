@@ -1,0 +1,28 @@
+---
+// Wer dahinter steht: Team von taxomade. Fotos, Namen und Zulassungen wie auf taxomade.com.
+// Bewusst ohne Link zu taxomade.com, der steht schon im Footer.
+interface Props { titel?: string; mehr?: boolean }
+const { titel = 'Hinter kreta-auswandern.de steht taxomade', mehr = true } = Astro.props;
+---
+<section class="team" aria-labelledby="team-h">
+  <h2 id="team-h">{titel}</h2>
+  <p>Ihre Anfrage landet nicht in einem Callcenter, sondern bei uns. Wir sind selbst ausgewandert, mehrmals, und machen für unsere Kunden Anmeldung, Steuern und Buchhaltung in Griechenland. Sie schreiben uns auf Deutsch, mit den Ämtern reden wir Griechisch.</p>
+  <ul>
+    <li>
+      <img src="/img/team/leonard-manoli.webp" alt="Leonard und Manoli von taxomade" width="1200" height="800" loading="lazy" />
+      <strong>Leonard &amp; Manoli</strong>
+      <span>Geschäftsführung, Ihre Ansprechpartner von der ersten Nachricht an</span>
+    </li>
+    <li>
+      <img src="/img/team/ioanna.webp" alt="Ioanna, Buchhalterin bei taxomade" width="560" height="560" loading="lazy" />
+      <strong>Ioanna</strong>
+      <span>Buchhaltung und Steuern, eingetragen bei der Wirtschaftskammer Griechenlands</span>
+    </li>
+    <li>
+      <img src="/img/team/paraskevi.webp" alt="Paraskevi, Rechtsanwältin bei taxomade" width="560" height="560" loading="lazy" />
+      <strong>Paraskevi</strong>
+      <span>Rechtsanwältin, zugelassen bei der Rechtsanwaltskammer Athen</span>
+    </li>
+  </ul>
+  {mehr && <p><a href="/ueber-uns/">Mehr über uns</a></p>}
+</section>
