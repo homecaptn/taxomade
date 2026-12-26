@@ -26,10 +26,13 @@ export const KONTAKT = {
 export const NAV = [
   { href: '/checkliste/', label: 'Checkliste' },
   { href: '/regionen/', label: 'Regionen' },
-  { href: '/leben/', label: 'Leben auf Kreta' },
+  { href: '/leben/', label: 'Leben auf Kreta', kurz: 'Leben' },
   { href: '/immobilien/', label: 'Immobilien' },
+  { href: '/immobilien/haus-bauen/', label: 'Haus bauen' },
+  { href: '/kostenrechner/', label: 'Kostenrechner' },
   { href: '/behoerden-steuern/', label: 'Behörden & Steuern' },
-  { href: '/faq/', label: 'FAQ' },
+  // FAQ nur im Handy-Menü und im Footer, damit die Leiste am Desktop einzeilig bleibt
+  { href: '/faq/', label: 'FAQ', nurMobil: true },
 ];
 
 export const REGIONEN = [
