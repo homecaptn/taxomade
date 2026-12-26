@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Kostenrechner from '../components/Kostenrechner.astro';
+import { START, berechne, spanne, type Eingabe } from '../data/kosten';
+
+const fall = (e: Partial<Eingabe>) => { const r = berechne({ ...START, ...e }); return spanne(r.von, r.bis); };
+const beispiele = [
+  { wer: 'Single, Stadtwohnung in Heraklion, 50 m², ohne Auto', summe: fall({ erw: 1, qm: 50, autos: 0 }) },
+  { wer: 'Rentnerpaar in Lasithi, 70 m², ein Auto', summe: fall({ region: 'lasithi' }) },
+  { wer: 'Paar am Meer bei Chania, 80 m², möbliert, ein Auto', summe: fall({ region: 'chania', lage: 'meer', qm: 80, moebliert: true }) },
+  { wer: 'Familie mit zwei Kindern in Rethymno, 100 m², zwei Autos', summe: fall({ region: 'rethymno', kinder: 2, qm: 100, autos: 2 }) },
+  { wer: 'Paar im eigenen Haus in Lasithi, 100 m², ein Auto', summe: fall({ region: 'lasithi', wohnen: 'eigen', qm: 100 }) },
+];
+const faq = [
+  { q: 'Kann ich auf Kreta von 1.500 € im Monat leben?', a: 'Allein ja, wenn die Miete stimmt. In einer Stadtwohnung mit 50 m² ohne Auto kommen Sie damit hin. Zu zweit wird es mit Miete und Auto sehr eng. Mit einem eigenen, abbezahlten Haus reicht es bei sparsamem Leben auch für zwei.' },
+  { q: 'Reichen 2.500 € im Monat für ein Paar auf Kreta?', a: 'Ja, für ein normales Leben mit Mietwohnung und Auto reicht das in den meisten Orten. Direkt am Meer bei Chania, in einem großen Haus oder mit privater Krankenversicherung wird es knapp.' },
+  { q: 'Sind Steuern im Kostenrechner enthalten?', a: 'Nein. Der Rechner zeigt, was Sie ausgeben. Vergleichen Sie das Ergebnis mit Ihrem Netto nach griechischen Steuern. Wer neu nach Griechenland zieht, kann oft eine Vergünstigung nutzen: 7 % Pauschalsteuer für Rentner oder 50 % weniger Einkommensteuer für Berufstätige.' },
+];
+---
+<Base
+  image="cafe"
+  imageAlt="Café in einer Altstadtgasse auf Kreta"
+  title="Kostenrechner Kreta 2026: Was kostet mein Leben auf Kreta?"
+  description="Lebenshaltungskosten auf Kreta selbst ausrechnen: Miete nach Region, Strom, Auto, Krankenversicherung und Essen. Ergebnis sofort, ohne Anmeldung."
+  h1="Was kostet mein Leben auf Kreta?"
+  lead="Stellen Sie ein, wie Sie leben wollen. Der Rechner zeigt sofort, was ein Monat kostet und wo das Geld hingeht."
+  crumbs={[{ href: '/kostenrechner/', label: 'Kostenrechner' }]}
+  faq={faq}
+>
+  <Kostenrechner />
+  <p class="small">Richtwerte für 2026 ohne Steuern und Rücklagen. Bei „am Meer“ rechnen wir mit 25 % mehr Miete, im Dorf mit 20 % weniger, möbliert mit 15 % mehr. Einzelne Angebote können deutlich abweichen.</p>
+
+  <h2>Fünf Beispiele zum Vergleich</h2>
+  <table>
+    <thead><tr><th>Wer und wo</th><th>Pro Monat</th></tr></thead>
+    <tbody>{beispiele.map((b) => <tr><td>{b.wer}</td><td><strong>{b.summe}</strong></td></tr>)}</tbody>
+  </table>
+
+  <h2>Was am meisten ausmacht</h2>
+  <ul>
+    <li><strong>Die Lage.</strong> Dieselbe Wohnung kostet am Meer schnell 300 € mehr als ein paar Dörfer weiter. Wer flexibel ist, spart hier am meisten.</li>
+    <li><strong>Das zweite Auto.</strong> Es kostet 150 bis 250 € im Monat. In Chania, Rethymno und Heraklion geht es oft mit einem oder ganz ohne.</li>
+    <li><strong>Die Krankenversicherung.</strong> Mit deutscher Rente und dem Formular S1 zahlen Sie nichts extra. Privat versichert sind es ab 60 schnell 250 bis 450 € pro Person.</li>
+    <li><strong>Der Winter.</strong> In einem schlecht gedämmten Haus kann sich die Stromrechnung verdoppeln. Fragen Sie vor dem Unterschreiben nach der Rechnung vom letzten Januar.</li>
+  </ul>
+
+  <p>Weiterlesen: <a href="/leben/lebenshaltungskosten/">Lebenshaltungskosten im Detail</a> · <a href="/leben/wohnung-mieten/">Wohnung mieten</a> · <a href="/leben/strom-nebenkosten/">Strom & Nebenkosten</a> · <a href="/leben/aerzte-krankenversicherung/">Krankenversicherung</a> · <a href="/immobilien/">Kaufen statt mieten</a></p>
+</Base>

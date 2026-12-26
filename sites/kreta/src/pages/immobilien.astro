@@ -1,0 +1,108 @@
+---
+import Base from '../layouts/Base.astro';
+import Kontaktformular from '../components/Kontaktformular.astro';
+const faq = [
+  { q: 'Lohnt sich eine Immobilie auf Kreta als Kapitalanlage?', a: 'Ja, wenn Sie langfristig denken. Nach Kosten und griechischer Steuer bleiben realistisch 3 bis 4 % im Jahr, dazu kommt eine mögliche Wertsteigerung. Die Preise sind zuletzt um rund 7 % im Jahr gestiegen, das muss aber nicht so weitergehen.' },
+  { q: 'Darf ich mein Haus auf Kreta über Airbnb vermieten?', a: 'Ja. Der Stopp für neue Registrierungen gilt nur im Zentrum von Athen und Thessaloniki, nicht auf Kreta. Sie brauchen eine Registriernummer (AMA) und müssen Sicherheitsstandards erfüllen, zum Beispiel Haftpflichtversicherung, Rauchmelder und Feuerlöscher.' },
+  { q: 'Muss ich Mieteinnahmen aus Kreta in Deutschland versteuern?', a: 'Nein. Wohnen Sie in Deutschland, versteuern Sie die Miete in Griechenland. In Deutschland ist sie steuerfrei und erhöht auch nicht den Steuersatz auf Ihr übriges Einkommen.' },
+  { q: 'Fällt bei Neubauten auf Kreta Mehrwertsteuer an?', a: 'Bis 31. Dezember 2027 in der Regel nicht. Die 24 % Mehrwertsteuer auf neue Wohnungen vom Bauträger sind so lange ausgesetzt, Sie zahlen 3,09 % Grunderwerbsteuer. Lassen Sie sich das vor der Anzahlung schriftlich bestätigen.' },
+  { q: 'Zahlen Schweizer mehr Grunderwerbsteuer?', a: 'Ab 1. Juli 2027 ja, wenn Sie beim Kauf noch in der Schweiz steuerlich ansässig sind. Dann steigt die Steuer auf Wohnimmobilien von 3,09 auf 15,45 %. Es zählt der Steuerwohnsitz, nicht der Pass, und das Datum des endgültigen Kaufvertrags.' },
+];
+---
+<Base
+  image="agios-nikolaos-abend"
+  imageAlt="Agios Nikolaos auf Kreta am Abend"
+  title="Immobilien auf Kreta kaufen 2026: Preise, Neubau, Rendite"
+  description="Immobilien auf Kreta: Preise je Region, Nebenkosten, Neubau vom Bauträger und was Vermieten nach Steuern bringt. Für Selbstnutzer und Kapitalanleger."
+  h1="Immobilien auf Kreta kaufen"
+  lead="Zum Wohnen, als Ferienhaus oder als Geldanlage: was Häuser je Region kosten, was am Ende übrig bleibt und wo Käufer Geld verlieren."
+  crumbs={[{ href: '/immobilien/', label: 'Immobilien' }]}
+  article={false}
+  faq={faq}
+>
+  <div class="box"><p><strong>Kurz gesagt:</strong> Im Schnitt zahlen Sie auf Kreta rund <strong>2.300 € pro m²</strong>, in Chania über 3.100 €, in Heraklion und Lasithi rund 2.000 €. Dazu kommen <strong>8 bis 10 % Nebenkosten</strong>. Beim Vermieten bleiben nach Kosten und Steuern realistisch <strong>3 bis 4 % im Jahr</strong>. Wer Ihnen 10 % verspricht, will verkaufen.</p></div>
+  <p><a class="btn" href="#anfrage">Kaufwunsch schildern</a></p>
+
+  <h2>Was haben Sie vor?</h2>
+  <ul class="leistungen">
+    <li><strong>Selbst darin wohnen</strong><span>Mieten Sie zuerst einen Winter lang in der Gegend. Achten Sie auf Heizung, Dämmung, Arzt und Supermarkt, nicht nur auf den Blick.</span></li>
+    <li><strong>Ferienhaus für die Familie</strong><span>Rechnen Sie mit 80 bis 200 € im Monat für Steuer, Versicherung und Reparaturen bei 100 m². Vermieten in der freien Zeit deckt das meist.</span></li>
+    <li><strong>Vermieten an Urlauber</strong><span>Die Saison läuft von Mai bis Oktober. Ohne jemanden vor Ort für Schlüssel, Putzen und Pannen geht es nicht.</span></li>
+    <li><strong>Dauerhaft vermieten</strong><span>Weniger Arbeit, planbare Miete, gute Nachfrage in den Städten. Heraklion und Rethymno haben Unis und Mieter das ganze Jahr.</span></li>
+  </ul>
+
+  <h2>Preise und Mieten je Region</h2>
+  <table>
+    <thead><tr><th>Region</th><th>Kaufpreis pro m²</th><th>Anstieg pro Jahr</th><th>Rendite brutto</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/regionen/chania/">Chania</a></td><td>3.125 €</td><td>+8,6 %</td><td>4,1 %</td></tr>
+      <tr><td><a href="/regionen/rethymno/">Rethymno</a></td><td>2.243 €</td><td>+9,4 %</td><td>5,3 %</td></tr>
+      <tr><td><a href="/regionen/heraklion/">Heraklion</a></td><td>1.955 €</td><td>+8,2 %</td><td>6,4 %</td></tr>
+      <tr><td><a href="/regionen/lasithi/">Lasithi</a></td><td>2.023 €</td><td>+1,2 %</td><td>5,1 %</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Durchschnitt aus Inseraten, Herbst 2026. Die Bruttorendite teilt die Jahreskaltmiete durch den Kaufpreis, vor Kosten und Steuern.</p>
+  <p><strong>Was das heißt:</strong> Chania ist am beliebtesten und am teuersten, die Dauermiete bringt dort im Verhältnis am wenigsten. Wer vor allem rechnet, sollte sich Heraklion ansehen. Wer Ruhe sucht, bekommt im Osten mehr Haus fürs Geld.</p>
+
+  <h2>Was am Ende übrig bleibt: zwei Beispiele</h2>
+  <table>
+    <thead><tr><th>Kaufpreis 200.000 €</th><th>Urlauber in Chania, 64 m²</th><th>Dauermieter in Heraklion, 100 m²</th></tr></thead>
+    <tbody>
+      <tr><td>Kaufpreis mit 8 % Nebenkosten</td><td>216.000 €</td><td>216.000 €</td></tr>
+      <tr><td>Einnahmen im Jahr</td><td>18.000 € (150 Nächte zu 120 €)</td><td>12.000 € (1.000 € im Monat)</td></tr>
+      <tr><td>Laufende Kosten</td><td>7.200 € (40 %)</td><td>1.800 € (15 %)</td></tr>
+      <tr><td>Griechische Steuer</td><td>3.075 €</td><td>1.710 €</td></tr>
+      <tr><td><strong>Bleibt übrig</strong></td><td><strong>7.725 € (3,6 %)</strong></td><td><strong>8.490 € (3,9 %)</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Das überrascht viele: Die Ferienwohnung nimmt mehr ein, aber Reinigung, Portalgebühren und Verwaltung fressen den Vorsprung auf. Dafür können Sie sie selbst nutzen. Möbel, Leerstand und größere Reparaturen kommen in beiden Fällen dazu.</p>
+  <p><strong>So wird Miete besteuert:</strong> 15 % bis 12.000 € im Jahr, 25 % bis 24.000 €, 35 % bis 36.000 € und 45 % darüber. Pauschal werden vorher 5 % abgezogen, echte Kosten zählen nicht. Ab der dritten Ferienunterkunft gelten Sie als Gewerbe mit Mehrwertsteuer und Buchhaltung.</p>
+
+  <h2>Neubau vom Bauträger</h2>
+  <p>Neubauten sind gedämmt, haben eine moderne Heizung und saubere Papiere. Das ist auf Kreta viel wert. Dafür zahlen Sie mehr pro Quadratmeter, und beim Kauf vor Fertigstellung tragen Sie ein Risiko: Geht der Bauträger pleite, sind Anzahlungen ohne Absicherung oft weg.</p>
+  <p>Üblich sind 5 bis 10 % bei Reservierung, danach Raten nach Baufortschritt und 10 bis 20 % bei der Übergabe. Vor der ersten Zahlung sollten diese Punkte geklärt sein:</p>
+  <ul>
+    <li><strong>Baugenehmigung:</strong> Sie liegt vor, ist gültig und passt zu den Plänen, die Sie gesehen haben.</li>
+    <li><strong>Grundstück:</strong> Es gehört dem Bauträger, und Ihr Anwalt kennt alle Hypotheken darauf.</li>
+    <li><strong>Raten:</strong> Sie zahlen erst, wenn ein unabhängiger Ingenieur den Bauabschnitt bestätigt hat.</li>
+    <li><strong>Sicherheit:</strong> Eine Bankbürgschaft für Anzahlungen ist in Griechenland keine Pflicht. Verlangen Sie sie trotzdem.</li>
+    <li><strong>Termin:</strong> Im Vertrag stehen ein festes Übergabedatum und eine Strafe für jeden Monat Verspätung.</li>
+    <li><strong>Referenzen:</strong> Sie haben mindestens zwei fertige Häuser des Bauträgers gesehen und mit Käufern gesprochen.</li>
+  </ul>
+
+  <h2>Nebenkosten: Beispiel für 250.000 €</h2>
+  <table>
+    <thead><tr><th>Posten</th><th>Betrag</th></tr></thead>
+    <tbody>
+      <tr><td>Grunderwerbsteuer 3,09 %</td><td>7.725 €</td></tr>
+      <tr><td>Makler, 2 % plus MwSt.</td><td>6.200 €</td></tr>
+      <tr><td>Anwalt, 1 bis 1,5 % plus MwSt.</td><td>3.100 bis 4.650 €</td></tr>
+      <tr><td>Notar</td><td>2.000 bis 3.100 €</td></tr>
+      <tr><td>Kataster</td><td>1.250 bis 1.500 €</td></tr>
+      <tr><td>Ingenieur</td><td>500 bis 1.500 €</td></tr>
+      <tr><td><strong>Zusammen</strong></td><td><strong>ca. 21.000 bis 25.000 €</strong></td></tr>
+    </tbody>
+  </table>
+  <p>Den Ablauf vom Vorvertrag bis zum Notar finden Sie Schritt für Schritt unter <a href="/leben/haus-kaufen/">Haus kaufen auf Kreta</a>.</p>
+
+  <h2>Drei Termine, die 2027 wichtig sind</h2>
+  <ul>
+    <li><strong>1. Juli 2027:</strong> Wer außerhalb der EU und des EWR steuerlich ansässig ist, zahlt beim Kauf einer Wohnimmobilie 15,45 statt 3,09 % Grunderwerbsteuer. Das trifft auch Käufer mit Steuerwohnsitz in der Schweiz. Ein Vorvertrag vorher reicht nicht, der endgültige Vertrag zählt. Ausnahmen gibt es beim ersten Eigenheim, wenn Sie wirklich nach Griechenland ziehen.</li>
+    <li><strong>31. Dezember 2027:</strong> Bis dahin fällt auf Neubauten vom Bauträger keine Mehrwertsteuer von 24 % an. Die Regel wurde schon mehrmals verlängert, sicher ist das nicht.</li>
+    <li><strong>31. Dezember 2027:</strong> Bis dahin zahlen Privatleute in Griechenland keine Steuer auf den Gewinn, wenn sie eine Immobilie verkaufen. Danach wären es 15 %, falls nicht wieder verlängert wird.</li>
+  </ul>
+
+  <h2>Klartext: Wann Sie besser nicht kaufen</h2>
+  <div class="box warn">
+    <ul>
+      <li><strong>Sie kennen die Gegend nur aus dem Urlaub.</strong> Viele Küstenorte sind im Winter zu. Kommen Sie im Februar wieder.</li>
+      <li><strong>Sie brauchen das Geld in fünf Jahren.</strong> Verkaufen dauert auf Kreta oft lange, und die Nebenkosten müssen erst wieder drin sein.</li>
+      <li><strong>Das Haus ist auffällig billig.</strong> Oft fehlen Genehmigungen, eine Zufahrt oder die Unterschrift von Miterben.</li>
+      <li><strong>Wasser ist nicht geklärt.</strong> Im Süden und Osten wird es in trockenen Sommern knapp. Ein Pool ohne sicheren Anschluss ist ein teures Loch.</li>
+    </ul>
+  </div>
+
+  <h2 id="anfrage">Sagen Sie uns, was Sie vorhaben</h2>
+  <p>Sie bekommen per E-Mail eine ehrliche Einschätzung zu Budget, Nebenkosten und Steuern. AFM, Bankkonto, Grunderwerbsteuer, die Anmeldung zum Vermieten und die Steuererklärung danach übernehmen wir auf Deutsch, auch wenn Sie noch in Deutschland, Österreich oder der Schweiz wohnen. Haus und Kaufvertrag gehören in die Hände eines zugelassenen Maklers und Ihres eigenen Anwalts.</p>
+  <Kontaktformular art="immobilie" />
+</Base>

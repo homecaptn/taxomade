@@ -1,0 +1,167 @@
+---
+// Interaktiver Kostenrechner. Rechnet nur im Browser, es werden keine Eingaben verschickt.
+// Der Stand steckt im URL-Hash, damit man das Ergebnis als Link teilen kann.
+import { START, REGION_NAME, berechne, spanne } from '../data/kosten';
+import { KONTAKT } from '../data/site';
+const r = berechne(START);
+const max = Math.max(...r.posten.map((p) => p.bis));
+const gruppen = [
+  { name: 'erw', titel: 'Erwachsene', opt: [['1', '1'], ['2', '2']] },
+  { name: 'kinder', titel: 'Kinder', opt: [['0', 'keine'], ['1', '1'], ['2', '2'], ['3', '3']] },
+  { name: 'region', titel: 'Region', opt: Object.entries(REGION_NAME) },
+  { name: 'lage', titel: 'Lage', opt: [['stadt', 'Stadt'], ['meer', 'Am Meer, Altstadt'], ['dorf', 'Dorf im Hinterland']] },
+  { name: 'wohnen', titel: 'Wohnen', opt: [['miete', 'Miete'], ['eigen', 'Eigenes Haus, abbezahlt']] },
+];
+const gruppen2 = [
+  { name: 'klima', titel: 'Klimaanlage und Heizung', opt: [['wenig', 'sparsam'], ['normal', 'normal'], ['viel', 'immer angenehm']] },
+  { name: 'autos', titel: 'Autos', opt: [['0', 'keins'], ['1', '1'], ['2', '2']] },
+  { name: 'stil', titel: 'Einkaufen und Ausgehen', opt: [['sparsam', 'sparsam'], ['normal', 'normal'], ['gross', 'großzügig']] },
+  { name: 'kv', titel: 'Krankenversicherung', opt: [['gesetzlich', 'Über Rente oder Arbeit'], ['privat', 'Privat']] },
+];
+const start = START as unknown as Record<string, unknown>;
+---
+<div class="rechner" id="rechner">
+  <form class="r-form" aria-label="Angaben zum Kostenrechner">
+    {gruppen.map((g) => (
+      <fieldset>
+        <legend>{g.titel}</legend>
+        <div class="r-opt">{g.opt.map(([v, l]) => <label><input type="radio" name={g.name} value={v} checked={String(start[g.name]) === v} /><span>{l}</span></label>)}</div>
+      </fieldset>
+    ))}
+    <label class="r-feld"><span class="r-zeile">Wohnfläche <output data-qm>{START.qm} m²</output></span>
+      <input type="range" name="qm" min="30" max="200" step="5" value={START.qm} />
+    </label>
+    <label class="r-check" data-nur="miete"><input type="checkbox" name="moebliert" /> <span>Möbliert mieten</span></label>
+    {gruppen2.map((g) => (
+      <fieldset>
+        <legend>{g.titel}</legend>
+        <div class="r-opt">{g.opt.map(([v, l]) => <label><input type="radio" name={g.name} value={v} checked={String(start[g.name]) === v} /><span>{l}</span></label>)}</div>
+      </fieldset>
+    ))}
+    <fieldset data-nur="privat" hidden>
+      <legend>Ihr Alter</legend>
+      <div class="r-opt">{[['u40', 'unter 40'], ['u60', '40 bis 59'], ['ab60', 'ab 60']].map(([v, l]) => <label><input type="radio" name="alter" value={v} checked={START.alter === v} /><span>{l}</span></label>)}</div>
+    </fieldset>
+    <div class="r-zwei">
+      <label class="r-feld">Heimflüge pro Person im Jahr
+        <select name="fluege">{[0, 1, 2, 3, 4, 6].map((n) => <option value={n} selected={n === START.fluege}>{n === 0 ? 'keine' : n}</option>)}</select>
+      </label>
+      <label class="r-feld">Ihr Netto im Monat (freiwillig)
+        <input type="number" name="budget" min="0" step="50" inputmode="numeric" placeholder="z. B. 2500" />
+      </label>
+    </div>
+    <a class="r-leiste" href="#ergebnis"><span>Ihr Monat</span> <b data-summe-kurz>{spanne(r.von, r.bis)}</b></a>
+  </form>
+
+  <div class="r-ergebnis" id="ergebnis">
+    <p class="r-label">Ihr Monat auf Kreta kostet etwa</p>
+    <p class="r-summe" data-summe aria-live="polite">{spanne(r.von, r.bis)}</p>
+    <p class="r-urteil" data-urteil hidden></p>
+    <ul class="r-posten" data-posten>
+      {r.posten.map((p) => (
+        <li><span>{p.name}</span><b>{spanne(p.von, p.bis)}</b><i style={`width:${(p.bis / max) * 100}%`}></i></li>
+      ))}
+    </ul>
+    <p class="r-start" data-start>{r.start && `Zum Einzug brauchen Sie zusätzlich etwa ${spanne(r.start.von, r.start.bis)} für erste Miete und Kaution.`}</p>
+    <p class="r-btns">
+      <a class="btn" data-anfrage href={KONTAKT.formular}>Mit diesem Ergebnis anfragen</a>
+      <button class="btn ghost" type="button" data-teilen>Ergebnis teilen</button>
+    </p>
+  </div>
+</div>
+
+<script>
+  import { START, REGION_NAME, berechne, spanne, euro, type Eingabe } from '../data/kosten';
+
+  const box = document.getElementById('rechner')!;
+  const form = box.querySelector('form')!;
+  const $ = <T extends HTMLElement>(s: string) => box.querySelector<T>(s)!;
+  const ZAHL = ['erw', 'kinder', 'qm', 'autos', 'fluege', 'budget'];
+
+  function lies(): Eingabe {
+    const fd = new FormData(form);
+    const e: Record<string, unknown> = { ...START };
+    for (const k of Object.keys(START)) {
+      if (k === 'moebliert') e[k] = fd.has(k);
+      else if (ZAHL.includes(k)) e[k] = Math.max(0, Number(fd.get(k)) || 0);
+      else e[k] = fd.get(k) ?? e[k];
+    }
+    return e as unknown as Eingabe;
+  }
+
+  // Geteilten Link übernehmen. Unbekannte Werte werden ignoriert, weil es dafür kein Feld gibt.
+  const hash = new URLSearchParams(location.hash.slice(1));
+  hash.forEach((wert, name) => {
+    form.querySelectorAll<HTMLInputElement | HTMLSelectElement>(`[name="${CSS.escape(name)}"]`).forEach((f) => {
+      if (f instanceof HTMLSelectElement) { if ([...f.options].some((o) => o.value === wert)) f.value = wert; }
+      else if (f.type === 'radio') { if (f.value === wert) f.checked = true; }
+      else if (f.type === 'checkbox') f.checked = wert === '1';
+      else f.value = wert;
+    });
+  });
+
+  function link(e: Eingabe) {
+    const p = new URLSearchParams();
+    for (const [k, v] of Object.entries(e)) {
+      if (k === 'budget') continue; // Einkommen gehört nicht in einen Link zum Teilen
+      p.set(k, typeof v === 'boolean' ? (v ? '1' : '0') : String(v));
+    }
+    return `${location.origin}${location.pathname}#${p}`;
+  }
+
+  function zeige() {
+    const e = lies();
+    const r = berechne(e);
+    $('[data-qm]').textContent = `${e.qm} m²`;
+    $('[data-nur=miete]').hidden = e.wohnen !== 'miete';
+    $('[data-nur=privat]').hidden = e.kv !== 'privat';
+    $('[data-summe]').textContent = $('[data-summe-kurz]').textContent = spanne(r.von, r.bis);
+
+    const max = Math.max(...r.posten.map((p) => p.bis));
+    $('[data-posten]').replaceChildren(...r.posten.map((p) => {
+      const li = document.createElement('li');
+      const name = document.createElement('span'); name.textContent = p.name;
+      const wert = document.createElement('b'); wert.textContent = spanne(p.von, p.bis);
+      const balken = document.createElement('i'); balken.style.width = `${(p.bis / max) * 100}%`;
+      li.append(name, wert, balken);
+      return li;
+    }));
+
+    const start = $('[data-start]');
+    start.hidden = !r.start;
+    if (r.start) start.textContent = `Zum Einzug brauchen Sie zusätzlich etwa ${spanne(r.start.von, r.start.bis)} für erste Miete und Kaution.`;
+
+    const urteil = $('[data-urteil]');
+    urteil.hidden = !e.budget;
+    if (e.budget) {
+      const [art, text] =
+        e.budget >= r.bis ? ['gut', `Mit ${euro(e.budget)} kommen Sie gut hin. Es bleiben mindestens ${euro(e.budget - r.bis)} übrig.`]
+        : e.budget >= r.von ? ['knapp', `Mit ${euro(e.budget)} geht es, aber ohne viel Luft. Ein kleinerer Ort oder eine kleinere Wohnung hilft am meisten.`]
+        : ['nein', `Mit ${euro(e.budget)} reicht es so nicht. Es fehlen mindestens ${euro(r.von - e.budget)} im Monat.`];
+      urteil.dataset.art = art;
+      urteil.textContent = text;
+    }
+
+    const text = `Mein Ergebnis aus dem Kostenrechner: ${spanne(r.von, r.bis)} im Monat (${e.erw} Erwachsene, ${e.kinder} Kinder, ${REGION_NAME[e.region]}, ${e.qm} m², ${e.wohnen === 'miete' ? 'Miete' : 'eigenes Haus'}).\n\nMeine Frage: `;
+    $<HTMLAnchorElement>('[data-anfrage]').href = `/kontakt/#nachricht=${encodeURIComponent(text)}`;
+  }
+
+  form.addEventListener('input', zeige);
+  form.addEventListener('submit', (ev) => ev.preventDefault());
+  zeige();
+
+  const teilen = $<HTMLButtonElement>('[data-teilen]');
+  teilen.addEventListener('click', async () => {
+    const url = link(lies());
+    try {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) return void (await navigator.share({ title: 'Was kostet mein Leben auf Kreta?', url }));
+      await navigator.clipboard.writeText(url);
+      teilen.textContent = 'Link kopiert';
+    } catch (err) {
+      if ((err as Error).name === 'AbortError') return;
+      location.hash = url.split('#')[1];
+      teilen.textContent = 'Link steht in der Adresszeile';
+    }
+    setTimeout(() => { teilen.textContent = 'Ergebnis teilen'; }, 2500);
+  });
+</script>
