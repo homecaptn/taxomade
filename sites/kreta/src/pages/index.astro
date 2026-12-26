@@ -5,6 +5,7 @@ import KretaKarte from '../components/KretaKarte.astro';
 import Wetterleiste from '../components/Wetterleiste.astro';
 import Kontaktformular from '../components/Kontaktformular.astro';
 import Team from '../components/Team.astro';
+import Bewertungen from '../components/Bewertungen.astro';
 import { REGIONEN, LEBEN, EINSTIEG, TAXOMADE, KONTAKT } from '../data/site';
 
 const faq = [
@@ -60,6 +61,7 @@ const faq = [
   <p class="mehr-btn"><a class="btn" href={KONTAKT.formular}>Anfrage senden</a> <a class="btn ghost" href={KONTAKT.whatsapp} rel="noopener" target="_blank">Per WhatsApp schreiben</a></p>
 
   <Team />
+  <Bewertungen />
 
   <h2>Kreta in Kürze</h2>
   <ul>

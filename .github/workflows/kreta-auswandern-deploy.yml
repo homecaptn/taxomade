@@ -23,6 +23,9 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npx astro build --root sites/kreta
+        env:
+          # Google-Bewertungen von taxomade, nur lesen (sites/kreta/src/data/bewertungen.ts)
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: '${{ secrets.GITHUB_TOKEN }}'

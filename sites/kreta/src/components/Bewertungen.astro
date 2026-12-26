@@ -1,0 +1,24 @@
+---
+// Google-Bewertungen von taxomade, nur sichtbar, ohne strukturierte Daten (siehe data/bewertungen.ts).
+import { holeBewertungen } from '../data/bewertungen';
+const b = await holeBewertungen();
+const zahl = (n: number) => n.toFixed(1).replace('.', ',');
+const sterne = (n: number) => '★'.repeat(Math.round(n)) + '☆'.repeat(5 - Math.round(n));
+---
+{b && (
+  <section class="bewertungen" aria-labelledby="bewertungen-h">
+    <h2 id="bewertungen-h">So wird taxomade auf Google bewertet</h2>
+    <p><span class="b-sterne" role="img" aria-label={`${zahl(b.schnitt)} von 5 Sternen`}>{sterne(b.schnitt)}</span> <strong>{zahl(b.schnitt)} von 5</strong> bei {b.anzahl} Bewertungen</p>
+    <ul tabindex="0" aria-label="Google-Bewertungen">
+      {b.liste.map((r) => (
+        <li>
+          <span class="b-sterne" role="img" aria-label={`${r.sterne} von 5 Sternen`}>{sterne(r.sterne)}</span>
+          <blockquote>{r.text}</blockquote>
+          <a href={r.url} rel="noopener nofollow" target="_blank">{r.autor}</a>
+          <span class="small">{r.wann}{r.uebersetzt && ', von Google übersetzt'}</span>
+        </li>
+      ))}
+    </ul>
+    <p><a href={b.mapsUrl} rel="noopener nofollow" target="_blank">Alle Bewertungen auf Google lesen</a></p>
+  </section>
+)}
