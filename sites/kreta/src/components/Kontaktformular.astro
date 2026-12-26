@@ -1,11 +1,12 @@
 ---
 // Anfrage-Formular. Schickt an die bestehende taxomade-Funktion (gleiche wie auf taxomade.com),
 // die Anfrage landet als E-Mail bei info@taxomade.com, der Absender bekommt eine Bestätigung.
-// art="immobilie" fragt statt des Umzugs nach Kaufwunsch, Region und Budget.
+// art="immobilie" fragt statt des Umzugs nach Kaufwunsch, Region und Budget, art="bauen" nach Grundstück und Hausgröße.
 import { KONTAKT } from '../data/site';
-interface Props { art?: 'umzug' | 'immobilie' }
+interface Props { art?: 'umzug' | 'immobilie' | 'bauen' }
 const { art = 'umzug' } = Astro.props;
-const immo = art === 'immobilie';
+const bauen = art === 'bauen';
+const immo = art === 'immobilie' || bauen;
 const THEMEN = immo ? ['Selbst darin wohnen', 'Ferienhaus für uns', 'Vermieten und anlegen'] : ['AFM (Steuernummer)', 'Anmeldung & Steuern', 'Haus oder Wohnung kaufen', 'Selbstständig oder Firma', 'Rente auf Kreta', 'Etwas anderes'];
 const autoresponse = `Hallo,
 
@@ -33,7 +34,27 @@ info@taxomade.com`;
     <label>Ihr Name *<input type="text" name="name" required autocomplete="name" /></label>
     <label>E-Mail *<input type="email" name="email" required autocomplete="email" /></label>
     <label><span>Telefon oder WhatsApp <span class="k-opt">(optional)</span></span><input type="tel" name="telefon" autocomplete="tel" /></label>
-    {immo && <>
+    {bauen && <>
+      <label>Haben Sie schon ein Grundstück?
+        <select name="grundstueck" data-label="Grundstück">
+          <option value="">Bitte wählen</option>
+          <option>Ja, es gehört mir schon</option>
+          <option>Ich habe eins im Blick</option>
+          <option>Nein, ich suche noch</option>
+        </select>
+      </label>
+      <label>Wie groß soll das Haus werden?
+        <select name="groesse" data-label="Hausgröße">
+          <option value="">Bitte wählen</option>
+          <option>bis 80 m²</option>
+          <option>80 bis 120 m²</option>
+          <option>120 bis 180 m²</option>
+          <option>über 180 m² oder mehrere Häuser</option>
+          <option>Noch offen</option>
+        </select>
+      </label>
+    </>}
+    {immo && !bauen && <>
       <label>Was suchen Sie?
         <select name="objekt" data-label="Objekt">
           <option value="">Bitte wählen</option>
@@ -44,6 +65,8 @@ info@taxomade.com`;
           <option>Noch offen</option>
         </select>
       </label>
+    </>}
+    {immo && <>
       <label>Welche Region?
         <select name="region" data-label="Region">
           <option value="">Bitte wählen</option>
@@ -54,7 +77,7 @@ info@taxomade.com`;
           <option>Noch offen</option>
         </select>
       </label>
-      <label>Budget mit Nebenkosten
+      <label>{bauen ? 'Budget mit Grundstück' : 'Budget mit Nebenkosten'}
         <select name="budget" data-label="Budget">
           <option value="">Bitte wählen</option>
           <option>bis 150.000 €</option>
@@ -65,8 +88,8 @@ info@taxomade.com`;
         </select>
       </label>
     </>}
-    <label>{immo ? 'Wann möchten Sie kaufen?' : 'Wann ziehen Sie um?'}
-      <select name="wann" data-label={immo ? 'Kauf' : 'Umzug'}>
+    <label>{bauen ? 'Wann möchten Sie anfangen?' : immo ? 'Wann möchten Sie kaufen?' : 'Wann ziehen Sie um?'}
+      <select name="wann" data-label={bauen ? 'Baubeginn' : immo ? 'Kauf' : 'Umzug'}>
         <option value="">Bitte wählen</option>
         {!immo && <option>Ich bin schon auf Kreta</option>}
         <option>In den nächsten 3 Monaten</option>
@@ -75,7 +98,7 @@ info@taxomade.com`;
       </select>
     </label>
   </div>
-  <label><span>Ihre Nachricht <span class="k-opt">(optional)</span></span><textarea name="message" rows="4" placeholder={immo ? 'Zum Beispiel: Wir suchen ein Haus mit Garten bei Rethymno und wollen es im Sommer vermieten.' : 'Zum Beispiel: Wir ziehen im Frühjahr nach Chania und brauchen beide eine AFM.'}></textarea></label>
+  <label><span>Ihre Nachricht <span class="k-opt">(optional)</span></span><textarea name="message" rows="4" placeholder={bauen ? 'Zum Beispiel: Wir möchten ein Haus mit drei Schlafzimmern bauen und es vermieten, wenn wir nicht da sind.' : immo ? 'Zum Beispiel: Wir suchen ein Haus mit Garten bei Rethymno und wollen es im Sommer vermieten.' : 'Zum Beispiel: Wir ziehen im Frühjahr nach Chania und brauchen beide eine AFM.'}></textarea></label>
   {immo && <label class="k-check"><input type="checkbox" name="angebote" value="ja" /> <span>Ich interessiere mich auch für Angebote von Maklern und Bauträgern auf Kreta. Sie fragen mich, bevor Sie meine Daten weitergeben.</span></label>}
   <label class="k-check"><input type="checkbox" name="ok" required /> <span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verarbeitet werden. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>.</span></label>
 
