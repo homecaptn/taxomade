@@ -315,3 +315,12 @@ h1, h2, h3 { letter-spacing: -0.02em; }
   .team li:first-child { grid-column: auto; }
   .team img, .team li:first-child img { aspect-ratio: auto; height: 230px; }
 }
+
+/* Google-Bewertungen */
+.bewertungen { margin: 2.6rem 0; }
+.b-sterne { margin-right: .3rem; color: #d9971a; letter-spacing: .08em; }
+.prose .bewertungen ul { display: flex; gap: .9rem; overflow-x: auto; scroll-snap-type: x proximity; list-style: none; padding: 0 0 .6rem; margin: 1rem 0; scrollbar-width: thin; }
+.prose .bewertungen li { flex: 0 0 min(85%, 300px); scroll-snap-align: start; margin: 0; background: var(--soft); border-radius: var(--radius); padding: 1.1rem 1.2rem; display: flex; flex-direction: column; }
+.bewertungen blockquote { margin: .4rem 0 .8rem; font-size: .95rem; line-height: 1.6; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 9; line-clamp: 9; overflow: hidden; }
+.bewertungen li a { margin-top: auto; font-weight: 600; color: var(--ink); text-decoration: none; }
+.bewertungen li a:hover { text-decoration: underline; }
