@@ -7,7 +7,7 @@ interface Props { art?: 'umzug' | 'immobilie' | 'bauen' }
 const { art = 'umzug' } = Astro.props;
 const bauen = art === 'bauen';
 const immo = art === 'immobilie' || bauen;
-const THEMEN = immo ? ['Selbst darin wohnen', 'Ferienhaus für uns', 'Vermieten und anlegen'] : ['AFM (Steuernummer)', 'Anmeldung & Steuern', 'Haus oder Wohnung kaufen', 'Selbstständig oder Firma', 'Rente auf Kreta', 'Etwas anderes'];
+const THEMEN = immo ? ['Selbst darin wohnen', 'Ferienhaus für uns', 'Vermieten und anlegen'] : ['AFM (Steuernummer)', 'Anmeldung & Steuern', 'Wohnung mieten', 'Haus kaufen oder bauen', 'Selbstständig oder Firma', 'Rente auf Kreta', 'Etwas anderes'];
 const autoresponse = `Hallo,
 
 vielen Dank für Ihre Anfrage über kreta-auswandern.de. Wir haben sie erhalten und melden uns in Kürze persönlich per E-Mail bei Ihnen.
